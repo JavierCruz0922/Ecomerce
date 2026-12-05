@@ -126,3 +126,6 @@ Para la instalación, crear un commit documental con las cinco rutas del paquete
 ## 11. Estado de preparación
 
 Repositorios identificados por el usuario; integración y configuración todavía no verificadas. La convención de ramas y el flujo de integración canónica son la estrategia acordada para evitar divergencias. Falta verificar los historiales reales, los permisos, el segundo inspector de cada plataforma y las reglas administrativas. La instrucción maestra del paquete explica la conciliación y la actualización de la tarea del PR #9; no reemplaza este procedimiento permanente ni el plan de pruebas existente.
+## 12. Ejecución humana y validación de aceptación
+
+Antes de aprobar, los dos inspectores independientes ejecutan el código cuando aplique, reproducen las pruebas automatizadas aplicables y validan cada criterio de aceptación en el SHA propuesto. Cada uno registra pasos, entorno, comando, resultado, evidencia, tiempo real y defectos; las correcciones requieren reinspección. La aprobación no se basa solo en el merge ni en los resultados del agente/CI. Para cambios exclusivamente documentales, se puede justificar que la ejecución funcional y las pruebas no aplican, pero se mantiene la inspección humana del diff, enlaces, criterios y evidencia documental.
