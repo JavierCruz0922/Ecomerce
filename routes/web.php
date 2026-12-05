@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminProductController;
 use App\Http\Controllers\AuthController;
 use App\Models\Product;
 use Illuminate\Support\Facades\Route;
@@ -23,6 +24,13 @@ Route::view('/creditos-imagenes', 'catalog.image-credits')->name('images.credits
 Route::get('/catalogo/{product:sku}', function (Product $product) {
     return view('catalog.show', ['product' => $product->loadMissing('category')]);
 })->name('catalog.show');
+
+Route::prefix('administracion')->name('admin.')->middleware(['auth', 'can:manage-products'])->group(function () {
+    Route::resource('productos', AdminProductController::class)
+        ->only(['index', 'store', 'destroy'])
+        ->parameters(['productos' => 'product'])
+        ->names('products');
+});
 
 Route::get('/demo/livewire', function () {
     abort_unless(app()->environment(['local', 'testing']), 404);
