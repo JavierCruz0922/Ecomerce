@@ -74,6 +74,18 @@
         {{ $products->total() }} {{ $products->total() === 1 ? 'producto' : 'productos' }}
     </p>
 
+    @if (session('status'))
+        <p role="status" class="mb-4 rounded-lg border border-paper-line bg-white p-3 text-sm font-semibold text-pine-dark">
+            {{ session('status') }}
+        </p>
+    @endif
+
+    @if ($errors->hasAny(['quantity', 'product_id']))
+        <p role="alert" class="mb-4 rounded-lg border border-[#a84c33] bg-white p-3 text-sm font-semibold text-[#783e29]">
+            {{ $errors->first('quantity') ?: $errors->first('product_id') }}
+        </p>
+    @endif
+
     @if ($products->isNotEmpty())
         <ul class="grid grid-cols-1 gap-4 min-[540px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" aria-label="Productos">
             @foreach ($products as $product)
@@ -97,6 +109,20 @@
                                 <p class="font-semibold tabular-nums">$ {{ number_format($product->price_cop, 0, ',', '.') }} <span class="text-xs">COP</span></p>
                                 <x-product-stock :stock="$product->stock" />
                             </div>
+                            @if ($product->stock > 0)
+                                <form method="POST" action="{{ route('cart.store') }}" class="mt-4 grid grid-cols-[6rem_minmax(0,1fr)] items-end gap-2">
+                                    @csrf
+                                    <input type="hidden" name="product_id" value="{{ $product->id }}">
+                                    <div>
+                                        <label for="quantity-{{ $product->id }}" class="mb-1 block text-xs font-semibold">Cantidad</label>
+                                        <input id="quantity-{{ $product->id }}" type="number" name="quantity" value="1" min="1" max="{{ $product->stock }}" step="1" required
+                                            class="min-h-11 w-full rounded-lg border border-control-line bg-paper px-2 text-sm text-ink">
+                                    </div>
+                                    <button type="submit" class="min-h-11 rounded-lg bg-pine px-3 text-sm font-semibold text-white hover:bg-pine-dark">
+                                        Agregar
+                                    </button>
+                                </form>
+                            @endif
                         </div>
                     </article>
                 </li>

@@ -1,5 +1,5 @@
 @php
-    $links = ['home' => 'Inicio', 'catalog.index' => 'Catálogo'];
+    $links = ['home' => 'Inicio', 'catalog.index' => 'Catálogo', 'cart.index' => 'Carrito'];
 
     if (app()->environment(['local', 'testing'])) {
         $links['demo.livewire'] = 'Demo Livewire';
@@ -23,7 +23,7 @@
                 <a href="{{ route($name) }}"
                     @if ($active) aria-current="{{ request()->routeIs($name) ? 'page' : 'location' }}" @endif
                     @class([
-                        'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold',
+                        'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine',
                         'bg-pine text-white' => $active,
                         'text-ink hover:bg-paper-shade' => ! $active,
                     ])>
