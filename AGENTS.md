@@ -128,3 +128,21 @@ El sistema debe implementar:
 Aplicar la metodología TSP definida en el documento principal de requisitos.
 
 Respetar los roles del equipo, los entregables y el cronograma del proyecto.
+
+## 9. Sincronización, inspección e integración
+
+- GitLab es la fuente oficial de tareas, riesgos, defectos, tiempos e integración canónica.
+- GitHub recibe `main` mediante Push Mirroring desde GitLab. No fusionar ni publicar `main` de forma independiente en ambas plataformas.
+- No usar `git push --force`, `git push --mirror`, `git reset --hard` ni `git clean -fd`.
+- Conservar el historial y todas las ramas históricas e independientes. No ejecutar conciliaciones repetidas una vez completado el MR inicial.
+- Cada integrante usa una rama individual por tarea y plataforma:
+  - GitHub: `github/usuario/issue-N-descripcion`
+  - GitLab: `gitlab/usuario/issue-N-descripcion`
+- Las ramas equivalentes deben apuntar al mismo commit de trabajo. No compartir una rama de desarrollo entre integrantes.
+- Crear PR en GitHub y MR en GitLab únicamente con la plantilla correspondiente y con el mismo alcance revisable.
+- Solicitar formalmente dos inspectores independientes. No atribuir aprobaciones retroactivas ni reemplazar inspecciones humanas.
+- Registrar defectos, tiempos e inspecciones en GitLab y conservar los comentarios de línea en la plataforma correspondiente.
+- Integrar en GitLab después de pruebas y aprobaciones. GitHub se actualiza por mirror y no se vuelve a fusionar `main` en GitHub.
+- Mantener una tarea abierta mientras falten criterios, sincronización, inspecciones o aprobaciones.
+- Usar `Related to #IID` para trabajo parcial o dependiente del mirror. Usar `Closes #IID` únicamente con IID real, evidencia completa y autorización.
+- No inferir el IID de una tarea por el número de PR, el ID académico o el título. Verificar siempre la entidad real.
