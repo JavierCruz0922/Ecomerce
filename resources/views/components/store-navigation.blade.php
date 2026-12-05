@@ -8,6 +8,9 @@
         $links['login'] = 'Iniciar sesión';
         $links['register'] = 'Crear cuenta';
     }
+    if (auth()->user()?->can('manage-products')) {
+        $links['admin.products.index'] = 'Administración';
+    }
 @endphp
 
 <header class="border-b border-paper-line bg-paper">
@@ -23,7 +26,7 @@
                 <a href="{{ route($name) }}"
                     @if ($active) aria-current="{{ request()->routeIs($name) ? 'page' : 'location' }}" @endif
                     @class([
-                        'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold',
+                        'inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine',
                         'bg-pine text-white' => $active,
                         'text-ink hover:bg-paper-shade' => ! $active,
                     ])>

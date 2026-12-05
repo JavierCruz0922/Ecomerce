@@ -94,7 +94,7 @@
                                 <p class="mt-2 text-sm leading-relaxed text-muted-ink">{{ Str::limit($product->description, 100) }}</p>
                             @endif
                             <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-2 pt-4">
-                                <p class="font-semibold tabular-nums">$ {{ number_format($product->price_cop, 0, ',', '.') }} <span class="text-xs">COP</span></p>
+                                <p class="font-semibold tabular-nums">$ <x-cop-amount :amount="$product->price_cop" /> <span class="text-xs">COP</span></p>
                                 <x-product-stock :stock="$product->stock" />
                             </div>
                         </div>
