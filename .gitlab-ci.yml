@@ -1,0 +1,36 @@
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $CI_DEFAULT_BRANCH'
+    - if: '$CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+
+stages:
+  - verify
+
+phpunit:
+  stage: verify
+  image: composer:2
+  variables:
+    APP_ENV: testing
+    DB_CONNECTION: sqlite
+    DB_DATABASE: ':memory:'
+    DB_URL: 'null'
+  script:
+    - php -r 'exit((int) (PHP_MAJOR_VERSION !== 8 || PHP_MINOR_VERSION !== 5));'
+    - php --ri pdo_sqlite
+    - composer validate --no-check-publish
+    - composer install --no-interaction --prefer-dist --no-progress
+    - composer check-platform-reqs
+    - php vendor/bin/pint --test
+    - php artisan test --compact --log-junit phpunit-results.xml
+  artifacts:
+    when: always
+    expire_in: 7 days
+    reports:
+      junit: phpunit-results.xml
+
+assets:
+  stage: verify
+  image: node:24-bookworm
+  script:
+    - npm ci --no-audit
+    - npm run build
