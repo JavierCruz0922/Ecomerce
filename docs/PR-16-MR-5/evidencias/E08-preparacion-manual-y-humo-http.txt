@@ -1,0 +1,37 @@
+# E08 Preparación manual verificada y prueba de humo HTTP — 2026-12-05T19:17:44-05:00
+SHA 622c42f9dbf79410d328747a26ef47c525b602d9. Base SQLite nueva en database/database.sqlite (archivo ignorado por Git).
+$ Copy-Item .env.example .env
+exit=0
+$ php artisan key:generate
+   INFO  Application key set successfully.
+exit=0
+$ New-Item database/database.sqlite
+exit=0
+$ php artisan migrate --seed
+  2026_11_21_000001_create_catalog_and_orders_tables ................................................... 144.67ms DONE
+  2026_12_05_235411_add_checkout_token_to_orders_table .................................................. 24.25ms DONE
+   INFO  Seeding database.
+exit=0
+$ php artisan db:seed --class=KicfCatalogSeeder
+  Database\Seeders\KicfCatalogSeeder ......................................................................... RUNNING
+Catálogo KICF. Insertados: 20. Existentes: 0. Rechazados: 0.
+  Database\Seeders\KicfCatalogSeeder ...................................................................... 64 ms DONE
+exit=0
+$ php artisan tinker (conteo): 20 productos; PAP001 stock 50
+
+## Prueba de humo HTTP (php artisan serve --host=127.0.0.1 --port=8017; base SQLite recreada; datos sintéticos) — 2026-12-05T19:19:49-05:00
+H01 GET / -> 200
+H02 GET /catalogo -> 200
+H03 GET /catalogo/PAP001 -> 200  | stock inicial PAP001=50
+    product_id de PAP001 en el formulario: 1
+H04 POST /carrito cantidad 0 -> 302 http://127.0.0.1:8017/catalogo/PAP001 | líneas PAP001 en carrito: 0
+H05 POST /carrito cantidad 51 (stock 50) -> 302 http://127.0.0.1:8017/catalogo/PAP001 | mensaje: Solo hay 50 unidades disponibles de Bolígrafo azul
+H06 POST /carrito cantidad 2 -> 302 http://127.0.0.1:8017/catalogo/PAP001
+H07 GET /carrito -> 200  | Total $ 3.000 COP
+H08 GET /pedido sin sesión -> 302 http://127.0.0.1:8017/iniciar-sesion
+H09 POST /registro (correo sintético) -> 302 http://127.0.0.1:8017/pedido
+H10 GET /pedido tras registro -> 200  |
+H11 POST /pedido -> 302 http://127.0.0.1:8017/pedidos/1 | stock PAP001 50 -> 48 | pedidos 0 -> 1
+H12 GET /pedidos/1 (dueño) -> 200  | Pedido confirmado · No se realizó ningún pago Pedido #1 Resumen del pedido Bolígrafo azul PAP001 · 2 × $ 1. | PAP001 visible: 1
+H13 Reenvío del mismo token -> 302 http://127.0.0.1:8017/pedidos/1 | stock PAP001=48 | pedidos=1
+H14 GET /pedidos/1 con otro cliente -> 404

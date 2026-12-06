@@ -1,0 +1,25 @@
+# E01 Git y diff — 2026-12-05T19:07:45-05:00
+$ git rev-parse HEAD
+622c42f9dbf79410d328747a26ef47c525b602d9
+$ git status --short --branch
+## HEAD (no branch)
+$ git diff --check c979a8d03df68dfc66f9b47f69dfb153e63fe9da...HEAD
+exit=0
+$ git diff --stat c979a8d03df68dfc66f9b47f69dfb153e63fe9da...HEAD
+ app/Http/Controllers/CartController.php            |  63 ++++++
+ app/Http/Controllers/OrderController.php           |  66 ++++++
+ app/Models/Order.php                               |   2 +-
+ app/Services/ShoppingCart.php                      | 234 +++++++++++++++++++++
+ ...5_235411_add_checkout_token_to_orders_table.php |  30 +++
+ resources/views/cart/index.blade.php               | 119 +++++++++++
+ resources/views/catalog/show.blade.php             |  27 +++
+ .../views/components/store-navigation.blade.php    |   4 +-
+ resources/views/livewire/product-catalog.blade.php |  26 +++
+ resources/views/orders/create.blade.php            |  50 +++++
+ resources/views/orders/show.blade.php              |  30 +++
+ routes/web.php                                     |  16 ++
+ tests/Feature/CartControllerTest.php               | 168 +++++++++++++++
+ tests/Feature/CatalogSchemaTest.php                |   3 +-
+ tests/Feature/OrderControllerTest.php              | 232 ++++++++++++++++++++
+ tests/Feature/StoreNavigationTest.php              |  40 +++-
+ 16 files changed, 1105 insertions(+), 5 deletions(-)

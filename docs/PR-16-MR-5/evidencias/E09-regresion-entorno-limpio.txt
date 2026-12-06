@@ -1,0 +1,130 @@
+# E-limpio · PHPUnit en entorno limpio (sin variables de agente), .env vacío, SQLite en memoria — 2026-12-05T19:15:42-05:00
+SHA 622c42f9dbf79410d328747a26ef47c525b602d9
+$ php artisan test
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\CartControllerTest
+  ✓ guest can add product and view server calculated total                                                       1.80s
+  ✓ invalid quantities are rejected without changing cart with data set "zero"                                   0.08s
+  ✓ invalid quantities are rejected without changing cart with data set "negative"                               0.07s
+  ✓ invalid quantities are rejected without changing cart with data set "fractional"                             0.09s
+  ✓ invalid quantities are rejected without changing cart with data set "text"                                   0.08s
+  ✓ repeated additions cannot exceed inventory and keep valid quantity                                           0.11s
+  ✓ customer can update and remove a cart item                                                                   0.17s
+  ✓ editing quantity above inventory keeps previous valid quantity                                               0.04s
+  ✓ retired products cannot be added to the cart                                                                 0.05s
+  ✓ guest cart survives login and remains available to the customer                                              0.16s
+
+   PASS  Tests\Feature\CatalogImageCreditsTest
+  ✓ all original files match the catalog and the public credit records                                           0.16s
+  ✓ credits are linked from home catalog and details in production                                               0.28s
+  ✓ missing image falls back to the placeholder                                                                  0.11s
+  ✓ unapproved references never render an image url                                                              0.19s
+
+   PASS  Tests\Feature\CatalogSchemaTest
+  ✓ order relations and snapshots survive catalog changes and retirement                                         0.13s
+  ✓ new products default to zero stock                                                                           0.17s
+  ✓ numeric constraints reject invalid values with data set "zero price"                                         0.14s
+  ✓ numeric constraints reject invalid values with data set "fractional price"                                   0.12s
+  ✓ numeric constraints reject invalid values with data set "negative stock"                                     0.14s
+  ✓ numeric constraints reject invalid values with data set "fractional stock"                                   0.12s
+  ✓ numeric constraints reject invalid values with data set "text stock"                                         0.05s
+  ✓ numeric constraints reject invalid values with data set "stock outside integer range"                        0.05s
+  ✓ numeric constraints reject invalid values with data set "zero quantity"                                      0.05s
+  ✓ numeric constraints reject invalid values with data set "fractional quantity"                                0.05s
+  ✓ numeric constraints reject invalid values with data set "negative order price"                               0.05s
+  ✓ numeric constraints reject invalid values with data set "fractional order price"                             0.05s
+  ✓ schema protects keys and purchase history with data set "category name"                                      0.06s
+  ✓ schema protects keys and purchase history with data set "product sku"                                        0.06s
+  ✓ schema protects keys and purchase history with data set "order product pair"                                 0.13s
+  ✓ schema protects keys and purchase history with data set "missing category"                                   0.12s
+  ✓ schema protects keys and purchase history with data set "missing user"                                       0.11s
+  ✓ schema protects keys and purchase history with data set "missing order"                                      0.09s
+  ✓ schema protects keys and purchase history with data set "missing product"                                    0.13s
+  ✓ schema protects keys and purchase history with data set "category deletion"                                  0.15s
+  ✓ schema protects keys and purchase history with data set "product deletion"                                   0.15s
+  ✓ schema protects keys and purchase history with data set "user deletion"                                      0.14s
+  ✓ scoped rollback and reapply preserve native tables and users                                                 0.17s
+
+   PASS  Tests\Feature\CustomUserTest
+  ✓ new user is persisted and its credentials are validated                                                      0.13s
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                                                                0.08s
+
+   PASS  Tests\Feature\KicfCatalogSeederTest
+  ✓ seeder loads twenty exact products with integral inventory and valid categories                              0.15s
+  ✓ repeat run preserves managed values and does not restore retired products                                    0.15s
+  ✓ invalid rows reject the entire import without writing with data set "duplicate s k u"                        0.17s
+  ✓ invalid rows reject the entire import without writing with data set "empty name"                             0.20s
+  ✓ invalid rows reject the entire import without writing with data set "empty category"                         0.20s
+  ✓ invalid rows reject the entire import without writing with data set "fractional price"                       0.18s
+  ✓ invalid rows reject the entire import without writing with data set "negative stock"                         0.19s
+  ✓ invalid rows reject the entire import without writing with data set "wrong image"                            0.18s
+
+   PASS  Tests\Feature\LivewireDemoTest
+  ✓ demo route renders livewire and blade                                                                        0.10s
+  ✓ demo route is available in local environment                                                                 0.08s
+  ✓ demo route is hidden in production                                                                           0.10s
+  ✓ counter increments and resets with livewire updates                                                          0.13s
+
+   PASS  Tests\Feature\OrderControllerTest
+  ✓ guest checkout redirects to login and returns to the order review                                            0.18s
+  ✓ confirmation uses database prices records snapshots and decrements inventory                                 0.18s
+  ✓ replaying a confirmation preserves a new cart and allows a new order                                         0.16s
+  ✓ a cart change invalidates an unsubmitted confirmation                                                        0.10s
+  ✓ stock changes before confirmation reject the order and preserve the cart                                     0.10s
+  ✓ failed item creation rolls back order items and inventory                                                    0.19s
+  ✓ customer cannot view another customers order                                                                 0.10s
+
+   PASS  Tests\Feature\ProductCatalogTest
+  ✓ it lists twenty seeded products with price and stock                                                         0.18s
+  ✓ it searches names and skus and handles no matches                                                            0.33s
+  ✓ it filters by category and inclusive price and can clear combined filters                                    0.71s
+  ✓ exact search requires the full name or sku                                                                   0.40s
+  ✓ partial search treats percent underscore backslash and escape as literal                                     0.43s
+  ✓ it combines real color and material with category price and search                                           0.79s
+  ✓ it rejects unknown modes and options from retired products                                                   1.16s
+  ✓ it rejects invalid input and keeps the last valid results                                                    0.57s
+  ✓ it shows sold out items without writing stock                                                                0.35s
+  ✓ it paginates more than twenty products and resets on filtering                                               0.23s
+
+   PASS  Tests\Feature\StoreAuthenticationTest
+  ✓ a visitor can register and starts a new session                                                              0.15s
+  ✓ registration rejects invalid and duplicate credentials                                                       0.12s
+  ✓ user can sign in with valid credentials and regenerates the session                                          0.16s
+  ✓ guest can browse the catalog and continue to a protected route after login                                   0.15s
+  ✓ invalid credentials leave the visitor signed out                                                             0.54s
+  ✓ passwords are checked without bcrypt truncation                                                              0.11s
+  ✓ repeated login attempts are rate limited                                                                     2.26s
+  ✓ logout invalidates the session and regenerates the csrf token                                                0.21s
+  ✓ authentication posts require csrf protection                                                                 0.18s
+
+   PASS  Tests\Feature\StoreNavigationTest
+  ✓ home has kicf navigation and live links                                                                      0.14s
+  ✓ authentication pages are reachable and mark the correct navigation link active                               0.08s
+  ✓ catalog and detail link back and mark the catalog active                                                     0.24s
+  ✓ cart is reachable and active for guests and customers                                                        0.11s
+  ✓ catalog offers cart forms only for products with stock                                                       0.23s
+  ✓ production has no demo link and the demo returns not found                                                   0.15s
+  ✓ each visual and title link opens its own detail without changing stock                                       0.72s
+  ✓ retired product has no catalog link and cannot be opened                                                     0.32s
+
+  Tests:    86 passed (2124 assertions)
+  Duration: 21.99s
+
+exit=0
+
+$ php vendor/bin/phpunit --display-all-issues --do-not-cache-result
+PHPUnit 12.5.43 by Sebastian Bergmann and contributors.
+
+
+................................................................. 65 / 86 ( 75%)
+.....................                                             86 / 86 (100%)
+
+Time: 00:16.740, Memory: 70.00 MB
+
+OK (86 tests, 2124 assertions)
+exit=0

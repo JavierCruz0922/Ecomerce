@@ -1,0 +1,5 @@
+# E05 PostgreSQL dirigida (esquema temporal) — 2026-12-05T19:08:13-05:00
+$ php tests/run-postgres-tests.php tests/Feature --filter 'CartControllerTest|OrderControllerTest|StoreNavigationTest'
+{"tool":"phpunit","result":"passed","tests":25,"passed":25,"assertions":682,"duration_ms":9775}
+Removed temporary PostgreSQL schema ecomerce_test_9cdb1e953aae.
+exit=0
