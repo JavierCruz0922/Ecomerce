@@ -39,3 +39,26 @@ El único conflicto fue `routes/web.php`. Se conservaron las rutas administrativ
 ### Bloqueo de CI detectado al publicar
 
 La primera [ejecución de GitHub Actions](https://github.com/JavierCruz0922/Ecomerce/actions/runs/47716457282/job/146293759496) se detuvo en `php vendor/bin/pint --test` antes de ejecutar PHPUnit. Pint señaló `docs/PR-16-MR-5/evidencias/scripts/conc.php`, incorporado por el MR !5. El ajuste aplica el formato de Pint; la revisión del diff confirmó que las dos cadenas generan la misma salida. Pint completo pasó localmente después de corregirlo. El script original está disponible en `c438520`.
+
+## Inspección técnica de Claude (Inspector 2)
+
+**Ejecución T04-P13-CLAUDE-20261206 · 06/12/2026, Bogotá.** Claude, agente de validación técnica (IA), ejecutó la validación sobre los SHA finales `7a9063ba78ff4c61bf3e26232d489344cf9aee0c` (GitLab) y `789dacdf906d29b1ec1b099e6ce87f4cccb7c30b` (GitHub). Ambos tienen el mismo árbol, `3ce5c09eacf79fec5ac9af0a399165a867b88cef`, y la misma base, `c438520`. La ejecución partió de una copia limpia sin `.env` ni cachés.
+
+| Control | Comando | Observado | Evidencia |
+| --- | --- | --- | --- |
+| SQLite aislado | Bloque del plan | 93 pruebas, 2.230 aserciones, salida 0 | [E05](evidencias/E05-claude-sqlite-20261206.txt) |
+| PostgreSQL aislado | `php tests/run-postgres-tests.php` | 25 pruebas, 792 aserciones, salida 0 y esquema eliminado | [E06](evidencias/E06-claude-postgresql-20261206.txt) |
+| Pint, rutas, Composer, build, diff y CI | Ver E07 | Salida 0 en todos los controles. CI correcto en GitHub y GitLab | [E07](evidencias/E07-claude-controles-20261206.txt) |
+
+Se revisaron 385 líneas agregadas y 5 eliminadas de código, pruebas y configuración, además de la documentación de entrega. No se encontraron defectos funcionales. El agente no verificó el foco de teclado ni el ancho de 390 px porque no hubo navegador disponible. Esa comprobación corresponde al Inspector 1.
+
+### Defectos de entrega
+
+| ID | Defecto | Corrección solicitada | Responsable |
+| --- | --- | --- | --- |
+| I2-01 | Las descripciones del PR #15 y del MR !4 indican como HEAD `b590370` y `67a5e95`, y como SHA probado `505d25d` y `519b5ad`. Sus enlaces apuntan a esas versiones. La guía remite al «SHA indicado en la solicitud», por lo que el Inspector 1 reproduciría una versión anterior a la conciliación con T07. | Registrar la base `c438520`, los SHA funcionales `958476a` y `3139554` y los SHA finales. Enlazar la guía, los resultados y el índice a la versión final. | Codex |
+| I2-02 | Ambas descripciones marcan como completadas las casillas de los Inspectores 1 y 2 y los criterios de integración. Esto incluye «Los dos inspectores independientes han completado la inspección y aprobado el SHA final». La nota del Inspector 1 indica que no reprodujo las pruebas, y el Inspector 2 no había ejecutado pruebas sobre el SHA final. | Dejar pendientes las casillas humanas y de integración que no tengan evidencia. Las casillas del Inspector 2 quedan respaldadas por E05–E07 una vez se corrija I2-01. | Codex |
+| I2-03 | Las aprobaciones del Inspector 1 son anteriores al cambio funcional `958476a`/`3139554` (conflicto de rutas con T07). En GitHub, la revisión corresponde a `b590370`; en GitLab, la aprobación es del 06/12 a las 15:47 UTC. | Renovar la inspección sobre el SHA final después de reproducir la guía. | Inspector 1 |
+| I2-04 | La guía exige comandos Git y no ofrece la alternativa sin Git con un enlace ZIP al commit exacto, como pide la instrucción permanente §4.B. | Añadir los enlaces ZIP autenticados de cada SHA final y explicar cómo reconocer la carpeta. | Codex |
+
+Resultado técnico: **requiere corrección**. Las solicitudes vuelven a **Draft** hasta corregir I2-01, I2-02 e I2-04 y reinspeccionar el nuevo SHA.

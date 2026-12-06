@@ -1,0 +1,8 @@
+T04-P13-CLAUDE-20261206 · Claude — agente de validación técnica (IA), Inspector 2 · 06/12/2026, Bogotá (UTC-5)
+SHA probado: 7a9063ba78ff4c61bf3e26232d489344cf9aee0c (árbol 3ce5c09eacf79fec5ac9af0a399165a867b88cef, igual a GitHub 789dacd)
+Conexión: .env local dirigido a kicf_development, copiado temporalmente a la copia limpia y eliminado al terminar. No se registran credenciales.
+
+$ php tests/run-postgres-tests.php
+{"tool":"phpunit","result":"passed","tests":25,"passed":25,"assertions":792,"duration_ms":28382}
+Removed temporary PostgreSQL schema ecomerce_test_702e2dfe620a.
+Código de salida: 0

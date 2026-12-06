@@ -1,0 +1,43 @@
+T04-P13-CLAUDE-20261206 · Claude — agente de validación técnica (IA), Inspector 2 · 06/12/2026, Bogotá (UTC-5)
+SHA probado: 7a9063ba78ff4c61bf3e26232d489344cf9aee0c (árbol 3ce5c09eacf79fec5ac9af0a399165a867b88cef, igual a GitHub 789dacd)
+
+$ git rev-parse 7a9063b^{tree} 789dacd^{tree}
+3ce5c09eacf79fec5ac9af0a399165a867b88cef (ambos)
+$ git diff --check c438520...7a9063b ; git diff --check c438520...789dacd
+Código de salida: 0 en ambos
+$ git diff --stat c438520...7a9063b
+24 archivos, +614 −5. Código, pruebas y configuración: +385 −5.
+
+$ php vendor/bin/pint --test --format agent
+{"tool":"pint","result":"passed"}
+Código de salida: 0
+
+$ php artisan route:list --path=administracion -v --no-interaction
+GET|HEAD administracion/productos ............ admin.products.index
+POST     administracion/productos ............ admin.products.store
+DELETE   administracion/productos/{product} .. admin.products.destroy
+Las tres aplican web, Authenticate y Authorize:manage-products. Código de salida: 0
+$ php artisan route:list --path=carrito -v --no-interaction
+4 rutas (cart.index, cart.store, cart.update, cart.destroy) con web. Código de salida: 0
+$ php artisan route:list --path=pedido -v --no-interaction
+3 rutas (orders.create, orders.store, orders.show) con web y Authenticate. Código de salida: 0
+
+$ composer validate --no-check-publish
+./composer.json is valid · Código de salida: 0
+
+$ npm ci --no-audit --no-fund ; npm run build
+Salida 0 en ambos. Vite generó app-*.css y app-*.js ("built in 2.77s").
+
+CI sobre el SHA final:
+GitHub Actions 789dacd: success · https://github.com/JavierCruz0922/Ecomerce/actions/runs/47716586153
+GitLab CI 7a9063b: pipeline 3161572803 success
+
+Revisión de código (+385 −5): sin defectos funcionales.
+- is_admin no figura en Fillable de User, por lo que el registro no permite escalar privilegios.
+- El gate manage-products compara un booleano casteado.
+- Product usa SoftDeletes, de modo que el retiro conserva order_items y el SKU sigue reservado por Rule::unique y la captura de UniqueConstraintViolationException.
+- La migración is_admin es reversible.
+
+Observación: docs/PR-16-MR-5/evidencias/scripts/conc.php queda fuera del alcance de T04. Solo cambia el formato de Pint. Está justificado en RESULTADOS_PRUEBAS.md.
+
+No verificado por el agente: foco de teclado visible y presentación a 390 px (QA-16). No hubo navegador disponible en esta sesión. Corresponde a la réplica del Inspector 1.

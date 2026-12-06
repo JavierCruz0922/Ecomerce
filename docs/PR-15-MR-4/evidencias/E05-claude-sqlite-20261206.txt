@@ -1,0 +1,13 @@
+T04-P13-CLAUDE-20261206 · Claude — agente de validación técnica (IA), Inspector 2 · 06/12/2026, Bogotá (UTC-5)
+SHA probado: GitLab 7a9063ba78ff4c61bf3e26232d489344cf9aee0c · GitHub 789dacdf906d29b1ec1b099e6ce87f4cccb7c30b · árbol 3ce5c09eacf79fec5ac9af0a399165a867b88cef
+Copia limpia: git archive 7a9063b en carpeta temporal nueva, sin .env ni cachés y sin APP_KEY heredada.
+Entorno: Windows 11, PHP 8.5.12, Laravel 13.40.0 y composer install --no-interaction --prefer-dist --no-progress (salida 0).
+Inicio: 2026-12-06T18:39:14-05:00 · Fin: 2026-12-06T18:39:56-05:00
+
+$ Bloque PowerShell "Ejecutar PHPUnit en SQLite aislado" de docs/PLAN_PRUEBAS.md (versión de 7a9063b)
+APROBADO: PDO SQLite :memory:, PRAGMA database_list sin archivo y foreign_keys=1; cache de Laravel y vistas aisladas.
+{"tool":"phpunit","result":"passed","tests":93,"passed":93,"assertions":2230,"duration_ms":35874}
+PHPUnit exit=0
+
+Nota: stderr mostró el registro previsto "Simulated order-item persistence failure" de
+OrderControllerTest::test_failed_item_creation_rolls_back_order_items_and_inventory. Es el fallo simulado de ese caso de reversión y no un fallo de la suite. Se omitió la traza de pila.
