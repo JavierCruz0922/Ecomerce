@@ -1,0 +1,47 @@
+# E06 Concurrencia PostgreSQL con dos procesos y conexiones independientes — 2026-12-05T19:09:33-05:00
+SHA 622c42f9dbf79410d328747a26ef47c525b602d9; base kicf_development, un esquema temporal por escenario, eliminado al terminar.
+
+## A1 · dos compradores por la última unidad — esquema temporal ecomerce_conc_fd87015d1619
+
+datos sinteticos: {"product":1,"users":[1,2]} (stock inicial 1, precio 1000 COP, cantidad 1 por compra)
+dos procesos: usuarios 1 y 2 con tokens distintos
+pid=32680 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=86
+pid=31928 OK order_id=2 recien_creado=si ms=65
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_fd87015d1619 eliminado.
+
+## A2 · dos compradores por la última unidad — esquema temporal ecomerce_conc_0afbf494c789
+
+datos sinteticos: {"product":1,"users":[1,2]} (stock inicial 1, precio 1000 COP, cantidad 1 por compra)
+dos procesos: usuarios 1 y 2 con tokens distintos
+pid=13040 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=93
+pid=152 OK order_id=2 recien_creado=si ms=69
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_0afbf494c789 eliminado.
+
+## A3 · dos compradores por la última unidad — esquema temporal ecomerce_conc_c97c34c1971d
+
+datos sinteticos: {"product":1,"users":[1,2]} (stock inicial 1, precio 1000 COP, cantidad 1 por compra)
+dos procesos: usuarios 1 y 2 con tokens distintos
+pid=24980 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=95
+pid=33196 OK order_id=1 recien_creado=si ms=68
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_c97c34c1971d eliminado.
+
+## B1 · misma confirmación enviada dos veces a la vez — esquema temporal ecomerce_conc_f9d6a49f1d66
+
+datos sinteticos: {"product":1,"users":[1,2]} (stock inicial 5, precio 1000 COP, cantidad 1 por compra)
+dos procesos: mismo usuario 1, mismo token 3e5fe2a3-ce97-4675-b98c-d0b890e99951
+pid=1696 OK order_id=1 recien_creado=no ms=87
+pid=6480 OK order_id=1 recien_creado=si ms=73
+estado final: {"stock_final":4,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_f9d6a49f1d66 eliminado.
+
+## B2 · misma confirmación enviada dos veces a la vez — esquema temporal ecomerce_conc_ac120a799b31
+
+datos sinteticos: {"product":1,"users":[1,2]} (stock inicial 5, precio 1000 COP, cantidad 1 por compra)
+dos procesos: mismo usuario 1, mismo token 9c544a8e-8a5c-46b2-8631-a0fc0efb11d6
+pid=32636 OK order_id=1 recien_creado=si ms=269
+pid=15464 OK order_id=1 recien_creado=no ms=285
+estado final: {"stock_final":4,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_ac120a799b31 eliminado.

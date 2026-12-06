@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Product;
+use App\Models\User;
 use Database\Seeders\KicfCatalogSeeder;
 use DOMDocument;
 use DOMXPath;
@@ -21,9 +22,9 @@ class StoreNavigationTest extends TestCase
             ->assertSee('Explorar catálogo')
             ->assertSeeHtml('aria-label="Navegación principal"')
             ->assertSeeHtml('href="'.route('catalog.index').'"')
+            ->assertSeeHtml('href="'.route('cart.index').'"')
             ->assertSeeHtml('href="'.route('demo.livewire').'"')
             ->assertSeeInOrder([route('home'), 'aria-current="page"', 'Inicio'], false)
-            ->assertDontSee('Carrito')
             ->assertSeeHtml('href="'.route('login').'"')
             ->assertSeeHtml('href="'.route('register').'"')
             ->assertDontSee('Cerrar sesión')
@@ -64,6 +65,43 @@ class StoreNavigationTest extends TestCase
             ->assertSeeInOrder([route('catalog.index'), 'aria-current="location"', 'Catálogo'], false);
 
         $this->get(route('catalog.show', 'SKU-INEXISTENTE'))->assertNotFound();
+    }
+
+    public function test_cart_is_reachable_and_active_for_guests_and_customers(): void
+    {
+        $this->get(route('cart.index'))
+            ->assertOk()
+            ->assertSeeInOrder([route('cart.index'), 'aria-current="page"', 'Carrito'], false)
+            ->assertSeeHtml('focus-visible:outline-2');
+
+        $this->actingAs(User::factory()->create())
+            ->get(route('cart.index'))
+            ->assertOk()
+            ->assertSeeInOrder([route('cart.index'), 'aria-current="page"', 'Carrito'], false)
+            ->assertDontSee('Iniciar sesión')
+            ->assertDontSee('Crear cuenta');
+    }
+
+    public function test_catalog_offers_cart_forms_only_for_products_with_stock(): void
+    {
+        $this->seed(KicfCatalogSeeder::class);
+        Product::query()->where('sku', 'PAP001')->update(['stock' => 0]);
+
+        $response = $this->get(route('catalog.index'))->assertOk();
+        $document = new DOMDocument;
+        $document->loadHTML($response->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING | LIBXML_NONET);
+        $xpath = new DOMXPath($document);
+        $cartForms = $xpath->query('//form[@action="'.route('cart.store').'"]');
+
+        $this->assertSame(19, $cartForms->length);
+        $this->assertSame(19, $xpath->query('//input[@name="quantity" and @type="number" and @min="1"]')->length);
+        $this->assertSame(20, $xpath->query('//li[@data-testid="catalog-product"]')->length);
+
+        foreach ($xpath->query('//li[@data-testid="catalog-product"]') as $card) {
+            if (str_contains($card->textContent, 'PAP001')) {
+                $this->assertSame(0, $xpath->query('.//form[@action="'.route('cart.store').'"]', $card)->length);
+            }
+        }
     }
 
     public function test_production_has_no_demo_link_and_the_demo_returns_not_found(): void

@@ -1,0 +1,30 @@
+# E07 Reversión y reaplicación de la migración checkout_token en PostgreSQL — 2026-12-05T19:10:30-05:00
+esquema temporal ecomerce_conc_e8deed9089bc
+$ php artisan migrate --force --no-interaction
+ INFO Preparing database.
+ Creating migration table .. 24.14ms DONE
+ INFO Running migrations.
+ 0001_01_01_000000_create_users_table .. 37.11ms DONE
+ 0001_01_01_000001_create_cache_table .. 22.21ms DONE
+ 0001_01_01_000002_create_jobs_table .. 36.48ms DONE
+ 2026_11_21_000001_create_catalog_and_orders_tables .. 101.56ms DONE
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. 3.34ms DONE
+exit=0
+$ php artisan migrate:status --no-interaction
+ 0001_01_01_000000_create_users_table .. [1] Ran
+ 0001_01_01_000001_create_cache_table .. [1] Ran
+ 0001_01_01_000002_create_jobs_table .. [1] Ran
+ 2026_11_21_000001_create_catalog_and_orders_tables .. [1] Ran
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. [1] Ran
+exit=0
+$ php artisan migrate:rollback --step=1 --force --no-interaction
+ INFO Rolling back migrations.
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. 20.82ms DONE
+exit=0
+$ php artisan migrate --force --no-interaction
+ INFO Running migrations.
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. 17.31ms DONE
+exit=0
+$ columna e índice tras reaplicar:
+{"columna":true,"indices":["orders_pkey","orders_user_id_checkout_token_unique","orders_user_id_index"]}
+Esquema temporal ecomerce_conc_e8deed9089bc eliminado.
