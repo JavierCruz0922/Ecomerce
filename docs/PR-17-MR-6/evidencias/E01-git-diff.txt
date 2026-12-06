@@ -1,0 +1,9 @@
+# E01 Git y diff — 2026-12-05T19:10:51-05:00
+$ git rev-parse HEAD
+ff8452c3049ae65fd3095c27bbf449923c406da9
+$ git diff --check c979a8d03df68dfc66f9b47f69dfb153e63fe9da...HEAD
+exit=0
+$ git diff --stat c979a8d03df68dfc66f9b47f69dfb153e63fe9da...HEAD
+ .github/workflows/ci.yml | 55 ++++++++++++++++++++++++++++++++++++++++++++++++
+ .gitlab-ci.yml           | 36 +++++++++++++++++++++++++++++++
+ 2 files changed, 91 insertions(+)
