@@ -1,0 +1,41 @@
+# E08 GitHub Actions y pipeline final de GitLab — ejecución T14-claude-20261205-02 — 2026-12-05 20:25 Bogotá
+Fuente: GitHub CLI 2.105.0 autenticado como JavierCruz0922 (permisos repo, workflow) y glab sobre el proyecto 89287753.
+Comandos: gh pr view 17; gh pr checks 17; gh run list --branch github/javiercruz0922/issue-14-preparacion-ci;
+gh run view <id> --json ...; gh run view <id> --log; gh run download <id>; gh api repos/.../actions/runs/<id>/artifacts.
+
+## PR correspondiente al MR !6
+PR #17 · https://github.com/JavierCruz0922/Ecomerce/pull/17 · OPEN · base main
+head github/javiercruz0922/issue-14-preparacion-ci @ 71c2696b8a6287e90b34577dbc7a6b80c7c05b31
+MR !6 · gitlab/javiercruz0922/issue-14-preparacion-ci @ 71c2696b8a6287e90b34577dbc7a6b80c7c05b31 (mismo SHA)
+Estado de borrador al consultar: PR #17 isDraft=false (abierto como listo por error, según el responsable); MR !6 draft=true.
+Revisiones en PR #17: ninguna. Revisores solicitados: ninguno.
+
+## Ejecuciones de GitHub Actions (workflow "CI", evento pull_request), todas las de la rama
+| Run | SHA | Conclusión | Job PHP 8.5 and SQLite | Job Vite build | Artefacto phpunit-results | JUnit del artefacto |
+| 47585200828 | ff8452c | success | success, 11/11 pasos | success, 8/8 pasos | id 15960475655, 3092 B | tests=67 assertions=1833 errors=0 failures=0 skipped=0 |
+| 47585380918 | d6f5290 | success | success, 11/11 pasos | success, 8/8 pasos | id 15960426236, 3079 B | tests=67 assertions=1833 errors=0 failures=0 skipped=0 |
+| 47588041117 | 71c2696 | success | success, 11/11 pasos (job 145887642634) | success, 8/8 pasos (job 145887642918) | id 15961621198, 3089 B | tests=67 assertions=1833 errors=0 failures=0 skipped=0 |
+gh pr checks 17: "PHP 8.5 and SQLite pass 22s" y "Vite build pass 15s" (run 47588041117).
+
+## Líneas relevantes de los logs (idénticas en las tres ejecuciones salvo tiempos)
+- GITHUB_TOKEN Permissions: Contents: read · Metadata: read (ambos jobs)
+- actions/checkout: persist-credentials: false (ambos jobs); tokens enmascarados como ***
+- composer validate: ./composer.json is valid
+- composer check-platform-reqs: php 8.5.13 success
+- PHPUnit: "Tests:    66 warnings, 1 passed (1833 assertions)"   <- observación O1, igual que en GitLab
+- Vite build: node v24.22.3; "✓ built in ..."
+- ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24:
+  actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02   <- observación O5 (aviso de la plataforma)
+- Artifact phpunit-results has been successfully uploaded
+
+## Pipeline de GitLab del SHA final
+MR !6 head_pipeline 3159027667 · success · sha 71c2696b8a6287e90b34577dbc7a6b80c7c05b31
+jobs: assets success · phpunit success · reporte JUnit total=67 success=67 failed=0
+log phpunit: "Tests:    66 warnings, 1 passed (1833 assertions)"
+
+## Conclusión técnica
+Criterio 1 (mismo SHA y dos trabajos por plataforma): conforme en GitHub y GitLab para ff8452c, d6f5290 y 71c2696.
+Criterio 2 (instalación, PHP 8.5 / Node 24, SQLite en memoria, Pint, build): conforme; la salida de PHPUnit mantiene O1.
+Criterio 3 (JUnit disponible y sin credenciales): conforme en ambas plataformas.
+O1 se reproduce en GitHub y en GitLab: defecto de la configuración de CI de T14, devuelto a Codex.
+O5 es un aviso de obsolescencia de GitHub sobre la versión fijada de actions/upload-artifact; no afecta el resultado.

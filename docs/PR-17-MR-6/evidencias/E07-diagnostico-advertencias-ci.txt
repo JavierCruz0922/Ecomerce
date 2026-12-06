@@ -1,0 +1,49 @@
+# E07 Diagnóstico de advertencias en CI de GitLab — 2026-12-05T19:20:41.6016789-05:00
+Fuente: API de GitLab (sesión glab existente), proyecto 89287753. Extractos del log sin códigos ANSI; se omitió la línea de subida de artefactos porque contiene un fragmento de token del runner.
+
+## Pipeline 3158946438 · estado=success · sha=ff8452c3049ae65fd3095c27bbf449923c406da9 · ref=refs/merge-requests/6/head · https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3158946438
+Reporte JUnit en GitLab: total=67 success=67 failed=0 error=0
+- job assets: success, 28 s, artefactos: trace
+    Using docker image sha256:3ced8867ec2ea4e27a19a96928c6fe387d07008c7c00775f57bab9a3c2e618ec for node:24-bookworm with digest node@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc ...
+    added 96 packages in 3s
+    ✓ built in 422ms
+    Job succeeded
+- job phpunit: success, 33 s, artefactos: trace,junit
+    Using docker image sha256:f4dd95abfaf930955fe55a3a224ce434ecfa2bd3c36f04bf221f5860c2f59338 for composer:2 with digest composer@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 ...
+    php                  8.5.13     success
+    Tests:    66 warnings, 1 passed (1833 assertions)
+    Job succeeded
+
+## Pipeline 3158949338 · estado=success · sha=d6f52906260cf7e0757e8fb16b6b7ddd52c28081 · ref=refs/merge-requests/6/head · https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3158949338
+Reporte JUnit en GitLab: total=67 success=67 failed=0 error=0
+- job assets: success, 38 s, artefactos: trace
+    Using docker image sha256:3ced8867ec2ea4e27a19a96928c6fe387d07008c7c00775f57bab9a3c2e618ec for node:24-bookworm with digest node@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc ...
+    added 96 packages in 3s
+    ✓ built in 587ms
+    Job succeeded
+- job phpunit: success, 23 s, artefactos: trace,junit
+    Using docker image sha256:f4dd95abfaf930955fe55a3a224ce434ecfa2bd3c36f04bf221f5860c2f59338 for composer:2 with digest composer@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 ...
+    php                  8.5.13     success
+    Tests:    66 warnings, 1 passed (1833 assertions)
+    Job succeeded
+
+## Reproducción local y causa (agente, SHA ff8452c, entorno limpio con env -i, sin .env)
+$ php artisan test --compact
+  Tests:    66 warnings, 1 passed (1833 assertions)        -> reproduce el resultado de CI
+$ php artisan test --filter=new_products_default_to_zero_stock   (detalle)
+  ! new products default to zero stock -> file_get_contents(<copia>/.env): Failed to open stream: No such file or directory
+$ php vendor/bin/phpunit --display-all-issues
+  OK (67 tests, 1833 assertions)                            -> PHPUnit directo no informa incidencias
+
+Causa: cada prueba de Feature arranca Laravel, que intenta cargar .env mediante phpdotenv
+(vendor/vlucas/phpdotenv/src/Store/File/Reader.php: @file_get_contents). El fallo está silenciado
+con @, pero la impresora de Collision usada por `php artisan test` lo informa como advertencia.
+El runner de CI no tiene .env, por eso 66 de 67 pruebas aparecen con "!" aunque todas sus aserciones pasan.
+
+$ touch .env && php artisan test --compact
+  Tests:    67 passed (1833 assertions)                     -> con un .env vacío desaparecen las advertencias
+
+Nota: la salida en formato agente ({"tool":"phpunit",...}) que Laravel usa cuando detecta un agente
+(Claude Code o Codex) oculta estas advertencias; por eso no aparecieron en las verificaciones de desarrollo.
+Recomendación: crear un .env vacío antes de `php artisan test` en ambos CI (p. ej. `touch .env`),
+o ejecutar `php vendor/bin/phpunit --fail-on-warning`, para que una advertencia real no quede oculta entre 66 falsas.

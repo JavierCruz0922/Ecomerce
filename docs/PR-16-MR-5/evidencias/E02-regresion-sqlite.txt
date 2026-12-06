@@ -1,0 +1,4 @@
+# E02 Regresion completa SQLite en memoria — 2026-12-05T19:07:45-05:00
+$ php artisan test --compact
+{"tool":"phpunit","result":"passed","tests":86,"passed":86,"assertions":2124,"duration_ms":10700}
+exit=0

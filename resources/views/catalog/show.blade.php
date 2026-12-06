@@ -28,6 +28,33 @@
                     @endif
                 @endforeach
             </dl>
+
+            @if (session('status'))
+                <p role="status" class="mt-5 rounded-lg border border-paper-line bg-white p-3 text-sm font-semibold text-pine-dark">
+                    {{ session('status') }}
+                </p>
+            @endif
+
+            @if ($errors->hasAny(['quantity', 'product_id']))
+                <p role="alert" class="mt-5 rounded-lg border border-[#a84c33] bg-white p-3 text-sm font-semibold text-[#783e29]">
+                    {{ $errors->first('quantity') ?: $errors->first('product_id') }}
+                </p>
+            @endif
+
+            @if ($product->stock > 0)
+                <form method="POST" action="{{ route('cart.store') }}" class="mt-6 flex max-w-sm flex-wrap items-end gap-3">
+                    @csrf
+                    <input type="hidden" name="product_id" value="{{ $product->id }}">
+                    <div class="w-28">
+                        <label for="product-quantity" class="mb-1.5 block text-sm font-semibold">Cantidad</label>
+                        <input id="product-quantity" type="number" name="quantity" value="1" min="1" max="{{ $product->stock }}" step="1" required
+                            class="min-h-11 w-full rounded-lg border border-control-line bg-paper px-3 text-sm text-ink">
+                    </div>
+                    <button type="submit" class="min-h-11 rounded-lg bg-pine px-5 text-sm font-semibold text-white hover:bg-pine-dark">
+                        Agregar al carrito
+                    </button>
+                </form>
+            @endif
         </div>
     </article>
 </x-store-layout>

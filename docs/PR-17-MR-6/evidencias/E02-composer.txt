@@ -1,0 +1,32 @@
+# E02 Composer — 2026-12-05T19:10:51-05:00
+PHP 8.5.12 (cli) (built: Oct 26 2026 09:51:07) (NTS Visual C++ 2022 x64)
+Composer version 2.11.1 2026-10-30 14:52:10
+$ composer validate --no-check-publish
+./composer.json is valid
+exit=0
+$ composer install --no-interaction --prefer-dist --no-progress (ya ejecutado; repetición)
+
+81 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+exit=0
+$ composer check-platform-reqs
+Checking platform requirements for packages in the vendor dir
+composer-runtime-api 2.2.2      success
+ext-ctype            *          success provided by symfony/polyfill-ctype
+ext-dom              20031129   success
+ext-fileinfo         8.5.12     success
+ext-filter           8.5.12     success
+ext-hash             8.5.12     success
+ext-iconv            8.5.12     success
+ext-json             8.5.12     success
+ext-libxml           8.5.12     success
+ext-mbstring         *          success provided by symfony/polyfill-mbstring
+ext-openssl          8.5.12     success
+ext-pcre             8.5.12     success
+ext-phar             8.5.12     success
+ext-session          8.5.12     success
+ext-tokenizer        8.5.12     success
+ext-xml              8.5.12     success
+ext-xmlwriter        8.5.12     success
+php                  8.5.12     success
+exit=0

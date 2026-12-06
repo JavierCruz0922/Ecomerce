@@ -1,0 +1,802 @@
+Vite build	UNKNOWN STEP	﻿2026-12-05T23:58:12.3889946Z Current runner version: '2.338.2'
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3908075Z ##[group]Runner Image Provisioner
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3908714Z Hosted Compute Agent
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3909173Z Version: 20261111.635
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3909632Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3910451Z Build Date: 2026-11-11T01:49:01Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3911007Z Worker ID: {082effaa-feb9-4800-84ec-c2c2f8e0eda1}
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3911545Z Region: us-west-2
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3911947Z Cloud: AWS
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3912343Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3913321Z ##[group]Operating System
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3913804Z Ubuntu
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3914173Z 24.04.5
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3914519Z LTS
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3914903Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3915304Z ##[group]Runner Image
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3915786Z Image: ubuntu-24.04
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3916189Z Version: 20261129.29.1
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3917184Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3918263Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3919003Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3919789Z ##[group]GITHUB_TOKEN Permissions
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3921722Z Contents: read
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3922230Z Metadata: read
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3922666Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3924223Z Secret source: Actions
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3924881Z Cache mode: write
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.3925400Z Prepare workflow directory
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.4156551Z Prepare all required actions
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.4192540Z Getting action download info
+Vite build	UNKNOWN STEP	2026-12-05T23:58:12.7574425Z Download action repository 'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.0978605Z Download action repository 'actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38' (SHA:249970729cb0ef3589644e2896645e5dc5ba9c38)
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4063449Z Complete job name: Vite build
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4868086Z ##[group]Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4869897Z with:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4871108Z   persist-credentials: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4872295Z   repository: JavierCruz0922/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4881519Z   token: ***
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4882640Z   ssh-strict: true
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4883648Z   ssh-user: git
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4884527Z   clean: true
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4885444Z   sparse-checkout-cone-mode: true
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4886578Z   fetch-depth: 1
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4887489Z   fetch-tags: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4888371Z   show-progress: true
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4889210Z   lfs: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4890178Z   submodules: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4891183Z   set-safe-directory: true
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4892182Z   allow-unsafe-pr-checkout: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:14.4893486Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.0650649Z Syncing repository: JavierCruz0922/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.0652693Z ##[group]Getting Git version info
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.0653128Z Working directory is '/home/runner/work/Ecomerce/Ecomerce'
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.0653682Z [command]/usr/bin/git version
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3620820Z git version 2.56.1
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3646434Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3653144Z Temporarily overriding HOME='/home/runner/work/_temp/a6474b12-68e5-469f-955b-0752b8401688' before making global git config changes
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3654159Z Adding repository directory to the temporary git global config as a safe directory
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3658846Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3709516Z Deleting the contents of '/home/runner/work/Ecomerce/Ecomerce'
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3713831Z ##[group]Determining repository object format
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3715072Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3715730Z ##[group]Initializing the repository
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.3718588Z [command]/usr/bin/git init /home/runner/work/Ecomerce/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4877485Z hint: Using 'master' as the name for the initial branch. This default branch name
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4878364Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4879201Z hint: to use in all of your new repositories, which will suppress this warning,
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4879989Z hint: call:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4880569Z hint:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4880931Z hint: 	git config --global init.defaultBranch <name>
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4881424Z hint:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4881795Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4882408Z hint: 'development'. The just-created branch can be renamed via this command:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4882813Z hint:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4883096Z hint: 	git branch -m <name>
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4883453Z hint:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4883993Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4887039Z Initialized empty Git repository in /home/runner/work/Ecomerce/Ecomerce/.git/
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4895685Z [command]/usr/bin/git remote add origin https://github.com/JavierCruz0922/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4944088Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4944828Z ##[group]Disabling automatic garbage collection
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4947075Z [command]/usr/bin/git config --local gc.auto 0
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4977189Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4978177Z ##[group]Setting up auth
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4978783Z Removing SSH command configuration
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.4979417Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.5005575Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8730667Z Removing HTTP extra header
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8737167Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8783150Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8915401Z Removing includeIf entries pointing to credentials config files
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8918932Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.8961275Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9115140Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9131202Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9159787Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9184416Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9251880Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9276469Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9278211Z ##[group]Fetching the repository
+Vite build	UNKNOWN STEP	2026-12-05T23:58:17.9281314Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df:refs/remotes/pull/17/merge
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5827684Z From https://github.com/JavierCruz0922/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5828954Z  * [new ref]         cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df -> pull/17/merge
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5830546Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5831072Z ##[group]Determining the checkout info
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5831611Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5832285Z [command]/usr/bin/git sparse-checkout disable
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5903405Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5928276Z ##[group]Checking out the ref
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.5928930Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/17/merge
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6460915Z Note: switching to 'refs/remotes/pull/17/merge'.
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6462267Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6462676Z You are in 'detached HEAD' state. You can look around, make experimental
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6463717Z changes and commit them, and you can discard any commits you make in this
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6464450Z state without impacting any branches by switching back to a branch.
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6464878Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6465257Z If you want to create a new branch to retain commits you create, you may
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6465796Z do so (now or later) by using -c with the switch command. Example:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6466230Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6466444Z   git switch -c <new-branch-name>
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6466804Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6466960Z Or undo this operation with:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6468258Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6468376Z   git switch -
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6468635Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6468855Z Turn off this advice by setting config variable advice.detachedHead to false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6470281Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6470608Z HEAD is now at cf6ce4b Merge ff8452c3049ae65fd3095c27bbf449923c406da9 into c979a8d03df68dfc66f9b47f69dfb153e63fe9da
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6477576Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6512425Z [command]/usr/bin/git log -1 --format=%H
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6530835Z cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6541060Z ##[group]Removing auth
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6542051Z Removing SSH command configuration
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6542709Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6562946Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6702532Z Removing HTTP extra header
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6704564Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6726106Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6866940Z Removing includeIf entries pointing to credentials config files
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6867709Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6883050Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6894636Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6895588Z includeif.gitdir:/github/workspace/.git.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6896208Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6897760Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6906686Z /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6919678Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6950866Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6961534Z /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6969043Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.6998746Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7014563Z /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7019922Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7049739Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7071079Z /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7077167Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7104381Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7239690Z Removing credentials config '/home/runner/work/_temp/git-credentials-b7617686-2a15-4792-abf1-036f137655a1.config'
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7246754Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7445468Z ##[group]Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7445826Z with:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7446063Z   node-version: 24
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7446299Z   package-manager-cache: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7446552Z   check-latest: false
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7448318Z   token: ***
+Vite build	UNKNOWN STEP	2026-12-05T23:58:18.7448541Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:19.0819876Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+Vite build	UNKNOWN STEP	2026-12-05T23:58:19.0823967Z ##[group]Environment details
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6352720Z node: v24.22.3
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6355705Z npm: 11.19.1
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6356121Z yarn: 1.22.22
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6356695Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6468519Z ##[group]Run npm ci --no-audit
+Vite build	UNKNOWN STEP	2026-12-05T23:58:23.6468931Z ^[[36;1mnpm ci --no-audit^[[0m
+Vite build	UNKNOWN STEP	2026-12-05T23:58:24.1822269Z shell: /usr/bin/bash -e {0}
+Vite build	UNKNOWN STEP	2026-12-05T23:58:24.1822780Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2298626Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2307151Z added 96 packages in 3s
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2310855Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2311711Z 41 packages are looking for funding
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2312555Z   run `npm fund` for details
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2556474Z ##[group]Run npm run build
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2556798Z ^[[36;1mnpm run build^[[0m
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2586587Z shell: /usr/bin/bash -e {0}
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.2586867Z ##[endgroup]
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.3305704Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.3306410Z > build
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.3307046Z > vite build
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.3307325Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.6292210Z ^[[36mvite v8.3.6 ^[[32mbuilding client environment for production...^[[36m^[[39m
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.8368127Z ^[[33m[plugin laravel:fonts] Optimized font fallbacks require the optional "fontaine" package. Install it, or set "optimizedFallbacks: false" on your fonts to disable the feature.^[[39m
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.8379302Z transforming...
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9352069Z ✓ 3 modules transformed.
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9405959Z rendering chunks...
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9461034Z computing gzip size...
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9467839Z public/build/manifest.json                                      1.47 kB │ gzip:  0.33 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9470203Z public/build/fonts-manifest.json                                5.74 kB │ gzip:  0.71 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9471191Z public/build/assets/instrument-sans-400-normal-DRC__1Mx.woff2  16.86 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9472122Z public/build/assets/instrument-sans-500-normal-Dk9ku72i.woff2  17.23 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9472947Z public/build/assets/instrument-sans-600-normal-B7fBEWYG.woff2  17.40 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9474001Z public/build/assets/instrument-sans-400-normal-D1W7dsQl.woff   21.24 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9474743Z public/build/assets/instrument-sans-500-normal-Z6ESRlEs.woff   21.65 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9475478Z public/build/assets/instrument-sans-600-normal-B9e8oLYv.woff   21.67 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9476795Z public/build/assets/fonts-C9MNnjVw.css                          2.35 kB │ gzip:  0.38 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9477621Z public/build/assets/app-6eAtpKsO.css                           48.20 kB │ gzip: 11.57 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9478393Z public/build/assets/app-BvRk9kiK.js                             0.00 kB │ gzip:  0.02 kB
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9478811Z
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9479342Z ^[[32m✓ built in 318ms^[[39m
+Vite build	UNKNOWN STEP	2026-12-05T23:58:27.9737392Z Post job cleanup.
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.0834456Z Post job cleanup.
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1562147Z [command]/usr/bin/git version
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1621078Z git version 2.56.1
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1701519Z Temporarily overriding HOME='/home/runner/work/_temp/9d757878-88c6-4ffc-b1e3-f194b1aa7f24' before making global git config changes
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1708579Z Adding repository directory to the temporary git global config as a safe directory
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1709634Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1750983Z Removing SSH command configuration
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1751797Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1753582Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1963639Z Removing HTTP extra header
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.1964756Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.2022363Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.2277784Z Removing includeIf entries pointing to credentials config files
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.2278646Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.2332007Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	UNKNOWN STEP	2026-12-05T23:58:28.2662922Z Cleaning up orphan processes
+PHP 8.5 and SQLite	UNKNOWN STEP	﻿2026-12-05T23:58:10.6298148Z Current runner version: '2.338.2'
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6329241Z ##[group]Runner Image Provisioner
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6330275Z Hosted Compute Agent
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6331020Z Version: 20261111.635
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6331977Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6332893Z Build Date: 2026-11-11T01:49:01Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6333873Z Worker ID: {d12ca8ba-acdf-4624-8ec1-0e30466c119e}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6334784Z Region: eastus2
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6335475Z Cloud: Azure
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6336479Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6338404Z ##[group]Operating System
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6339272Z Ubuntu
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6339970Z 24.04.5
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6340632Z LTS
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6341417Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6342159Z ##[group]Runner Image
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6343039Z Image: ubuntu-24.04
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6343789Z Version: 20261129.29.1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6345506Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6348003Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6349395Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6350856Z ##[group]GITHUB_TOKEN Permissions
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6353522Z Contents: read
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6354297Z Metadata: read
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6355019Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6357466Z Secret source: Actions
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6358708Z Cache mode: write
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6359955Z Prepare workflow directory
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6786991Z Prepare all required actions
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.6842264Z Getting action download info
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:10.8884868Z Download action repository 'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:11.5229471Z Download action repository 'shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962' (SHA:eb7c497e18156a6bbabfef1d3a82760b9eda3962)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:11.6889400Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.2626288Z Complete job name: PHP 8.5 and SQLite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3395119Z ##[group]Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3397042Z with:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3397928Z   persist-credentials: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3398994Z   repository: JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3404867Z   token: ***
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3405950Z   ssh-strict: true
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3406859Z   ssh-user: git
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3407725Z   clean: true
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3408627Z   sparse-checkout-cone-mode: true
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3409581Z   fetch-depth: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3410490Z   fetch-tags: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3411461Z   show-progress: true
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3412386Z   lfs: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3413267Z   submodules: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3414057Z   set-safe-directory: true
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3415030Z   allow-unsafe-pr-checkout: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3416595Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3417517Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3418439Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3419480Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3420433Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:12.3421294Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9465407Z Syncing repository: JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9467346Z ##[group]Getting Git version info
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9467881Z Working directory is '/home/runner/work/Ecomerce/Ecomerce'
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9469602Z [command]/usr/bin/git version
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9607898Z git version 2.56.1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9611332Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9667095Z Temporarily overriding HOME='/home/runner/work/_temp/93012906-616f-49b6-8774-c2b8d9e60660' before making global git config changes
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9668240Z Adding repository directory to the temporary git global config as a safe directory
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9696837Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9753144Z Deleting the contents of '/home/runner/work/Ecomerce/Ecomerce'
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9754312Z ##[group]Determining repository object format
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9754968Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9755495Z ##[group]Initializing the repository
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:13.9773817Z [command]/usr/bin/git init /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0137231Z hint: Using 'master' as the name for the initial branch. This default branch name
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0138236Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0146452Z hint: to use in all of your new repositories, which will suppress this warning,
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0156241Z hint: call:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0157425Z hint:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0158131Z hint: 	git config --global init.defaultBranch <name>
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0175291Z hint:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0175966Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0176718Z hint: 'development'. The just-created branch can be renamed via this command:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0177240Z hint:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0177584Z hint: 	git branch -m <name>
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0177932Z hint:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0178402Z hint: Disable this message with "git config set advice.defaultBranchName false"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0179133Z Initialized empty Git repository in /home/runner/work/Ecomerce/Ecomerce/.git/
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0180789Z [command]/usr/bin/git remote add origin https://github.com/JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0182103Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0182689Z ##[group]Disabling automatic garbage collection
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0183175Z [command]/usr/bin/git config --local gc.auto 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0230001Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0230718Z ##[group]Setting up auth
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0231125Z Removing SSH command configuration
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0231715Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.0293693Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3196680Z Removing HTTP extra header
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3198520Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3241133Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3460340Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3464063Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3507336Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3726016Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3777877Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3814552Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3851201Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3888269Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3924074Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3924990Z ##[group]Fetching the repository
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:14.3930901Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df:refs/remotes/pull/17/merge
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1007988Z From https://github.com/JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1014117Z  * [new ref]         cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df -> pull/17/merge
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1016648Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1017238Z ##[group]Determining the checkout info
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1017900Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1018356Z [command]/usr/bin/git sparse-checkout disable
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1190959Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1192580Z ##[group]Checking out the ref
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1193208Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/17/merge
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1679732Z Note: switching to 'refs/remotes/pull/17/merge'.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1680295Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1680800Z You are in 'detached HEAD' state. You can look around, make experimental
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1681579Z changes and commit them, and you can discard any commits you make in this
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1682354Z state without impacting any branches by switching back to a branch.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1682850Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1683275Z If you want to create a new branch to retain commits you create, you may
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1683976Z do so (now or later) by using -c with the switch command. Example:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1684451Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1684735Z   git switch -c <new-branch-name>
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1685147Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1685426Z Or undo this operation with:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1686014Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1686284Z   git switch -
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1686645Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1687082Z Turn off this advice by setting config variable advice.detachedHead to false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1694805Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1706830Z HEAD is now at cf6ce4b Merge ff8452c3049ae65fd3095c27bbf449923c406da9 into c979a8d03df68dfc66f9b47f69dfb153e63fe9da
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1708927Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1741775Z [command]/usr/bin/git log -1 --format=%H
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1774503Z cf6ce4b9a450c5ed7cd52f1b19349bd143bc00df
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1782302Z ##[group]Removing auth
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1782962Z Removing SSH command configuration
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1786460Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.1824905Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2045957Z Removing HTTP extra header
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2048991Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2090837Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2309515Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2312478Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2348353Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2357882Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2368644Z includeif.gitdir:/github/workspace/.git.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2369394Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2371150Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2389945Z /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2404463Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2450115Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2481570Z /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2490628Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2537094Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2572820Z /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2615932Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2631686Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2662920Z /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2674620Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2712918Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2929500Z Removing credentials config '/home/runner/work/_temp/git-credentials-4fd1326c-871a-4488-94e3-bde7841a8710.config'
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.2939727Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3145208Z ##[group]Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3145582Z with:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3146037Z   php-version: 8.5
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3146226Z   extensions: pdo_sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3146421Z   tools: composer:v2
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3146605Z   coverage: none
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3146791Z   ini-file: production
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3148696Z   github-token: ***
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3148888Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3149055Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3149237Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3149426Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3149605Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3149786Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3528306Z [command]/usr/bin/bash /home/runner/work/_actions/shivammathur/setup-php/eb7c497e18156a6bbabfef1d3a82760b9eda3962/src/scripts/run.sh
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3919004Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:15.3920246Z ^[[90;1m==> ^[[0m^[[37;1mSetup PHP^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.6520538Z ^[[32;1m✓ ^[[0m^[[34;1mPHP ^[[0m^[[90;1mInstalled PHP 8.5.13^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.6523852Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.6524396Z ^[[90;1m==> ^[[0m^[[37;1mSetup Extensions^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.7017473Z ^[[32;1m✓ ^[[0m^[[34;1mpdo_sqlite ^[[0m^[[90;1mEnabled^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.7018105Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.7018522Z ^[[90;1m==> ^[[0m^[[37;1mSetup Tools^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.9803176Z ^[[32;1m✓ ^[[0m^[[34;1mcomposer ^[[0m^[[90;1mAdded composer 2.11.3^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.9809910Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:17.9810454Z ^[[90;1m==> ^[[0m^[[37;1mSetup Coverage^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2040661Z ^[[32;1m✓ ^[[0m^[[34;1mnone ^[[0m^[[90;1mDisabled Xdebug and PCOV^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2046856Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2047381Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2048194Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2220178Z ##[group]Run composer validate --no-check-publish
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2220525Z ^[[36;1mcomposer validate --no-check-publish^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2265074Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2265304Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2265473Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2266217Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2266403Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2266581Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2266765Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2266972Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2267166Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.2267343Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.3924012Z ./composer.json is valid
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4064919Z ##[group]Run composer install --no-interaction --prefer-dist --no-progress
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4065385Z ^[[36;1mcomposer install --no-interaction --prefer-dist --no-progress^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4105453Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4105862Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106035Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106221Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106408Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106583Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106768Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4106981Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4107193Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.4107373Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.5619876Z Installing dependencies from lock file (including require-dev)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.5653474Z Verifying lock file contents can be installed on current platform.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7736677Z Package operations: 111 installs, 0 updates, 0 removals
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7766264Z   - Downloading doctrine/inflector (2.1.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7791843Z   - Downloading doctrine/lexer (3.0.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7792341Z   - Downloading dragonmantank/cron-expression (v3.6.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7816150Z   - Downloading symfony/deprecation-contracts (v3.8.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7836042Z   - Downloading psr/container (2.0.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7855821Z   - Downloading fakerphp/faker (v1.24.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7876111Z   - Downloading symfony/polyfill-mbstring (v1.43.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7902319Z   - Downloading symfony/http-foundation (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7926099Z   - Downloading fruitcake/php-cors (v1.4.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7946042Z   - Downloading symfony/polyfill-php82 (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7963184Z   - Downloading symfony/polyfill-php80 (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7983460Z   - Downloading psr/http-message (2.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7985178Z   - Downloading psr/http-factory (1.1.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7985979Z   - Downloading psr/http-client (1.0.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7986514Z   - Downloading guzzlehttp/psr7 (3.2.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7986962Z   - Downloading guzzlehttp/promises (3.1.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7987411Z   - Downloading guzzlehttp/guzzle (8.3.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7987890Z   - Downloading guzzlehttp/uri-template (v2.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7988482Z   - Downloading symfony/polyfill-intl-normalizer (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7989095Z   - Downloading symfony/polyfill-intl-grapheme (v1.43.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7989649Z   - Downloading symfony/polyfill-ctype (v1.37.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7990145Z   - Downloading symfony/string (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7990659Z   - Downloading symfony/service-contracts (v3.8.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7991195Z   - Downloading symfony/polyfill-php85 (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7991705Z   - Downloading symfony/console (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7992355Z   - Downloading nunomaduro/termwind (v2.4.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7994475Z   - Downloading voku/portable-ascii (2.1.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7995013Z   - Downloading phpoption/phpoption (1.10.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7995540Z   - Downloading graham-campbell/result-type (v1.2.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7996261Z   - Downloading vlucas/phpdotenv (v5.8.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7996728Z   - Downloading symfony/css-selector (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7997261Z   - Downloading tijsverkoyen/css-to-inline-styles (v2.4.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7997810Z   - Downloading symfony/var-dumper (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7998303Z   - Downloading symfony/polyfill-uuid (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7998807Z   - Downloading symfony/uid (v8.1.9)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.7999247Z   - Downloading symfony/routing (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8000009Z   - Downloading symfony/process (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8000499Z   - Downloading symfony/polyfill-php86 (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8001019Z   - Downloading symfony/polyfill-php84 (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8001550Z   - Downloading symfony/polyfill-intl-idn (v1.43.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8002054Z   - Downloading symfony/mime (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8002771Z   - Downloading psr/event-dispatcher (1.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8003352Z   - Downloading symfony/event-dispatcher-contracts (v3.8.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8003915Z   - Downloading symfony/event-dispatcher (v8.1.5)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8004400Z   - Downloading psr/log (3.0.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8004841Z   - Downloading egulias/email-validator (4.0.4)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8005325Z   - Downloading symfony/mailer (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8005977Z   - Downloading symfony/error-handler (v8.1.10)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8006475Z   - Downloading symfony/http-kernel (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8006948Z   - Downloading symfony/finder (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8007418Z   - Downloading ramsey/collection (2.1.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8007864Z   - Downloading brick/math (1.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8008279Z   - Downloading ramsey/uuid (4.9.4)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8008719Z   - Downloading psr/simple-cache (3.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8009216Z   - Downloading symfony/translation-contracts (v3.8.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8009737Z   - Downloading symfony/translation (v8.1.11)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8010246Z   - Downloading symfony/polyfill-time (v1.42.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8010706Z   - Downloading psr/clock (1.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8011129Z   - Downloading symfony/clock (v8.1.9)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8011633Z   - Downloading carbonphp/carbon-doctrine-types (3.2.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8012163Z   - Downloading nesbot/carbon (3.15.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8012618Z   - Downloading monolog/monolog (3.12.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8013096Z   - Downloading league/uri-interfaces (7.10.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8013589Z   - Downloading league/uri (7.10.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8014141Z   - Downloading league/mime-type-detection (1.17.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8014684Z   - Downloading league/flysystem-local (3.35.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8015185Z   - Downloading league/flysystem (3.36.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8015988Z   - Downloading nette/utils (v4.1.6)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8017110Z   - Downloading nette/schema (v1.4.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8017971Z   - Downloading dflydev/dot-access-data (v3.0.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8018813Z   - Downloading league/config (v1.2.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8019592Z   - Downloading league/commonmark (2.10.7)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8020398Z   - Downloading laravel/serializable-closure (v2.1.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8021102Z   - Downloading laravel/prompts (v0.3.26)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8021597Z   - Downloading laravel/framework (v13.40.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8022068Z   - Downloading laravel/pail (v1.2.7)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8022543Z   - Downloading laravel/agent-detector (v2.0.5)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8023033Z   - Downloading laravel/pao (v1.1.5)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8023491Z   - Downloading laravel/pint (v1.32.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8023956Z   - Downloading nikic/php-parser (v5.9.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8024421Z   - Downloading psy/psysh (v0.12.24)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8024852Z   - Downloading laravel/tinker (v3.0.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8025304Z   - Downloading livewire/livewire (v4.4.9)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8025935Z   - Downloading hamcrest/hamcrest-php (v3.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8026401Z   - Downloading mockery/mockery (1.6.15)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8026845Z   - Downloading filp/whoops (2.19.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8027300Z   - Downloading nunomaduro/collision (v8.9.5)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8027808Z   - Downloading staabm/side-effects-detector (1.0.5)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8028303Z   - Downloading sebastian/version (6.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8028755Z   - Downloading sebastian/type (6.0.4)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8029258Z   - Downloading sebastian/recursion-context (7.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8029775Z   - Downloading sebastian/object-reflector (5.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8030541Z   - Downloading sebastian/object-enumerator (7.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8031053Z   - Downloading sebastian/global-state (8.0.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8031545Z   - Downloading sebastian/exporter (7.0.3)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8032024Z   - Downloading sebastian/environment (8.1.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8032495Z   - Downloading sebastian/diff (7.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8033169Z   - Downloading sebastian/comparator (7.1.8)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8033695Z   - Downloading sebastian/cli-parser (4.2.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8034169Z   - Downloading phpunit/php-timer (8.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8034648Z   - Downloading phpunit/php-text-template (5.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8035157Z   - Downloading phpunit/php-invoker (6.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8035859Z   - Downloading phpunit/php-file-iterator (6.0.2)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8036372Z   - Downloading theseer/tokenizer (2.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8036851Z   - Downloading sebastian/lines-of-code (4.0.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8037345Z   - Downloading sebastian/complexity (5.0.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8037877Z   - Downloading phpunit/php-code-coverage (12.5.8)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8038389Z   - Downloading phar-io/version (3.2.1)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8038841Z   - Downloading phar-io/manifest (2.0.4)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8039307Z   - Downloading myclabs/deep-copy (1.14.0)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:18.8039777Z   - Downloading phpunit/phpunit (12.5.43)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9128938Z   - Installing doctrine/inflector (2.1.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9157702Z   - Installing doctrine/lexer (3.0.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9162471Z   - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9174533Z   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9175361Z   - Installing psr/container (2.0.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9183595Z   - Installing fakerphp/faker (v1.24.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9190362Z   - Installing symfony/polyfill-mbstring (v1.43.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9196232Z   - Installing symfony/http-foundation (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9213431Z   - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9214349Z   - Installing symfony/polyfill-php82 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9215382Z   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9222402Z   - Installing psr/http-message (2.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9223992Z   - Installing psr/http-factory (1.1.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9226117Z   - Installing psr/http-client (1.0.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9236596Z   - Installing guzzlehttp/psr7 (3.2.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9237296Z   - Installing guzzlehttp/promises (3.1.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9238024Z   - Installing guzzlehttp/guzzle (8.3.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9238800Z   - Installing guzzlehttp/uri-template (v2.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9239606Z   - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9240456Z   - Installing symfony/polyfill-intl-grapheme (v1.43.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9241260Z   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9241951Z   - Installing symfony/string (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9242654Z   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9243423Z   - Installing symfony/polyfill-php85 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9244152Z   - Installing symfony/console (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9245849Z   - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9247833Z   - Installing voku/portable-ascii (2.1.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9249698Z   - Installing phpoption/phpoption (1.10.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9251603Z   - Installing graham-campbell/result-type (v1.2.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9253420Z   - Installing vlucas/phpdotenv (v5.8.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9266710Z   - Installing symfony/css-selector (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9267519Z   - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9268461Z   - Installing symfony/var-dumper (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9269198Z   - Installing symfony/polyfill-uuid (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9269831Z   - Installing symfony/uid (v8.1.9): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9270397Z   - Installing symfony/routing (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9271026Z   - Installing symfony/process (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9271659Z   - Installing symfony/polyfill-php86 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9272330Z   - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9273004Z   - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9273700Z   - Installing symfony/mime (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9286559Z   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9296718Z   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9297551Z   - Installing symfony/event-dispatcher (v8.1.5): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9298271Z   - Installing psr/log (3.0.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9298965Z   - Installing egulias/email-validator (4.0.4): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9299657Z   - Installing symfony/mailer (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9300345Z   - Installing symfony/error-handler (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9301031Z   - Installing symfony/http-kernel (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9301698Z   - Installing symfony/finder (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9302383Z   - Installing ramsey/collection (2.1.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9303030Z   - Installing brick/math (1.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9303618Z   - Installing ramsey/uuid (4.9.4): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9304233Z   - Installing psr/simple-cache (3.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9304950Z   - Installing symfony/translation-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9305877Z   - Installing symfony/translation (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9306614Z   - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9307270Z   - Installing psr/clock (1.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9307896Z   - Installing symfony/clock (v8.1.9): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9308587Z   - Installing carbonphp/carbon-doctrine-types (3.2.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9309346Z   - Installing nesbot/carbon (3.15.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9309982Z   - Installing monolog/monolog (3.12.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9310665Z   - Installing league/uri-interfaces (7.10.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9311330Z   - Installing league/uri (7.10.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9312007Z   - Installing league/mime-type-detection (1.17.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9312885Z   - Installing league/flysystem-local (3.35.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9314789Z   - Installing league/flysystem (3.36.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9316711Z   - Installing nette/utils (v4.1.6): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9318616Z   - Installing nette/schema (v1.4.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9320581Z   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9322391Z   - Installing league/config (v1.2.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9324268Z   - Installing league/commonmark (2.10.7): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9326322Z   - Installing laravel/serializable-closure (v2.1.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9328131Z   - Installing laravel/prompts (v0.3.26): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9329989Z   - Installing laravel/framework (v13.40.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9331763Z   - Installing laravel/pail (v1.2.7): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9333658Z   - Installing laravel/agent-detector (v2.0.5): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9335558Z   - Installing laravel/pao (v1.1.5): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9338000Z   - Installing laravel/pint (v1.32.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9339950Z   - Installing nikic/php-parser (v5.9.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9341746Z   - Installing psy/psysh (v0.12.24): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9343660Z   - Installing laravel/tinker (v3.0.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9345548Z   - Installing livewire/livewire (v4.4.9): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9347649Z   - Installing hamcrest/hamcrest-php (v3.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9349448Z   - Installing mockery/mockery (1.6.15): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9351291Z   - Installing filp/whoops (2.19.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9353220Z   - Installing nunomaduro/collision (v8.9.5): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9355144Z   - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9357264Z   - Installing sebastian/version (6.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9359217Z   - Installing sebastian/type (6.0.4): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9361239Z   - Installing sebastian/recursion-context (7.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9363118Z   - Installing sebastian/object-reflector (5.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9365095Z   - Installing sebastian/object-enumerator (7.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9367347Z   - Installing sebastian/global-state (8.0.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9369168Z   - Installing sebastian/exporter (7.0.3): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9371088Z   - Installing sebastian/environment (8.1.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9372983Z   - Installing sebastian/diff (7.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9375012Z   - Installing sebastian/comparator (7.1.8): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9377217Z   - Installing sebastian/cli-parser (4.2.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9379124Z   - Installing phpunit/php-timer (8.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9380992Z   - Installing phpunit/php-text-template (5.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9382671Z   - Installing phpunit/php-invoker (6.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9384443Z   - Installing phpunit/php-file-iterator (6.0.2): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9386356Z   - Installing theseer/tokenizer (2.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9388146Z   - Installing sebastian/lines-of-code (4.0.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9389909Z   - Installing sebastian/complexity (5.0.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9391645Z   - Installing phpunit/php-code-coverage (12.5.8): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9393279Z   - Installing phar-io/version (3.2.1): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9395023Z   - Installing phar-io/manifest (2.0.4): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9396944Z   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:20.9398751Z   - Installing phpunit/phpunit (12.5.43): Extracting archive
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:23.3846332Z Generating optimized autoload files
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.3053657Z > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.3204928Z > @php artisan package:discover --ansi
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5155897Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5157023Z   ^[[37;44m INFO ^[[39;49m Discovering packages.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5157608Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5189766Z   laravel/pail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5197923Z   laravel/pao ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5210201Z   laravel/tinker ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5225239Z   livewire/livewire ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5229342Z   nesbot/carbon ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5257304Z   nunomaduro/collision ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5262463Z   nunomaduro/termwind ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5265099Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5348058Z 81 packages you are using are looking for funding.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5348638Z Use the `composer fund` command to find out more!
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5906623Z ##[group]Run composer check-platform-reqs
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5906944Z ^[[36;1mcomposer check-platform-reqs^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5943723Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5943938Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5944105Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5944299Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5944486Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5944660Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5944844Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5945080Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5945281Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.5945465Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7564123Z Checking platform requirements for packages in the vendor dir
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7642280Z composer-runtime-api 2.2.2      success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7643182Z ext-ctype            *          success provided by symfony/polyfill-ctype
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7644050Z ext-dom              20031129   success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7644883Z ext-fileinfo         8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7645784Z ext-filter           8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7646557Z ext-hash             8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7647229Z ext-iconv            8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7647942Z ext-json             8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7648676Z ext-libxml           8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7649389Z ext-mbstring         *          success provided by symfony/polyfill-mbstring
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7650086Z ext-openssl          8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7650793Z ext-pcre             8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7651426Z ext-phar             8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7652067Z ext-session          8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7652696Z ext-tokenizer        8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7653289Z ext-xml              8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7653887Z ext-xmlwriter        8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7654491Z php                  8.5.13     success
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7792923Z ##[group]Run php vendor/bin/pint --test
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7793369Z ^[[36;1mphp vendor/bin/pint --test^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7846102Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7846430Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7846689Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7846970Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7847261Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7847530Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7847799Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7848126Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7848431Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:24.7848713Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.0028804Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5463472Z   .............................................
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5626280Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5629962Z   ──────────────────────────────────────────────────────────────────── Laravel
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5636362Z     PASS   .......................................................... 45 files
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5636860Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5675239Z ##[group]Run php artisan test --compact --log-junit phpunit-results.xml
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5676230Z ^[[36;1mphp artisan test --compact --log-junit phpunit-results.xml^[[0m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5747207Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5747560Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5747842Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5748479Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5748778Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5749063Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5749341Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5749664Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5749967Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.5750249Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:25.8727507Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1127103Z   ^[[90;1m.^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1131002Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1131722Z   ^[[90mTests:^[[39m    ^[[33;1m66 warnings^[[39;22m^[[90m,^[[39m^[[39m ^[[39m^[[32;1m1 passed^[[39;22m^[[90m (1833 assertions)^[[39m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1132686Z   ^[[90mDuration:^[[39m ^[[39m4.32s^[[39m
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1133117Z
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1847098Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1847617Z with:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1847800Z   name: phpunit-results
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1848007Z   path: phpunit-results.xml
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1848218Z   retention-days: 7
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1848403Z   if-no-files-found: warn
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1848597Z   compression-level: 6
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1848784Z   overwrite: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1849087Z   include-hidden-files: false
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1849376Z env:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1849596Z   APP_ENV: testing
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1849847Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1850128Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1850382Z   DB_URL: null
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1850631Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1850961Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1851256Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.1851525Z ##[endgroup]
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.3370513Z (node:2759) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.3371672Z (Use `node --trace-deprecation ...` to show where the warning was created)
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.3406607Z With the provided path, there will be 1 file uploaded
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.3407833Z Artifact name is valid!
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.3408324Z Root directory input is valid!
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6085397Z Beginning upload of artifact content to blob storage
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6246296Z (node:2759) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6560384Z Uploaded bytes 3092
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6683320Z Finished uploading artifact content to blob storage!
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6684713Z SHA256 digest of uploaded artifact zip is 016b1f91731f912c8ca4224899c797a3a1cb515c24856eb9b734c2bea34dd6d1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:30.6688078Z Finalizing artifact upload
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.0142707Z Artifact phpunit-results.zip successfully finalized. Artifact ID 15960475655
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.0143695Z Artifact phpunit-results has been successfully uploaded! Final size is 3092 bytes. Artifact ID is 15960475655
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.0148387Z Artifact download URL: https://github.com/JavierCruz0922/Ecomerce/actions/runs/47585200828/artifacts/15960475655
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.0351820Z Post job cleanup.
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1201081Z [command]/usr/bin/git version
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1246362Z git version 2.56.1
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1297034Z Temporarily overriding HOME='/home/runner/work/_temp/1360b53a-579f-4546-a424-3c00ab574506' before making global git config changes
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1298151Z Adding repository directory to the temporary git global config as a safe directory
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1326407Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1396560Z Removing SSH command configuration
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1397491Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1407728Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1709508Z Removing HTTP extra header
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1710303Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.1807785Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.2114450Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.2115579Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.2316933Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.2640813Z Cleaning up orphan processes
+PHP 8.5 and SQLite	UNKNOWN STEP	2026-12-05T23:58:31.2948900Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
