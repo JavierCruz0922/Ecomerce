@@ -1,0 +1,28 @@
+# E11 Revalidación de la corrección de O1 — ejecución T14-claude-20261205-03 — 2026-12-05 20:40 Bogotá
+SHA corregido: c69f485198d1b20341f0957cbb10553a8099bad8 · "fix(T14): preparar el archivo de entorno para PHPUnit en CI"
+Mismo SHA en github/javiercruz0922/issue-14-preparacion-ci y gitlab/javiercruz0922/issue-14-preparacion-ci.
+
+## Cambio revisado (git diff 71c2696 c69f485)
+.github/workflows/ci.yml  +      - run: touch .env      (antes de php artisan test)
+.gitlab-ci.yml            +    - touch .env             (antes de php artisan test)
+git diff --check c979a8d...c69f485: sin errores. Código funcional de T14 frente a la base: 2 archivos, +93.
+Es exactamente la corrección solicitada en la nota técnica de O1.
+
+## GitHub Actions · run 47593211082 · pull_request · success
+job PHP 8.5 and SQLite (145904153502): success, 12/12 pasos (incluye "Run touch .env")
+job Vite build (145904153277): success, 8/8 pasos
+GITHUB_TOKEN: Contents: read
+PHPUnit: "Tests:    67 passed (1833 assertions)"            <- O1 corregido
+Artefacto phpunit-results: tests=67 assertions=1833 errors=0 failures=0 skipped=0
+Aviso de plataforma: "Node.js 20 is deprecated ... actions/upload-artifact@ea165f8d..." (O5, no bloqueante)
+Log completo: E12-github-actions-run-47593211082.txt · JUnit: E13-github-junit-run-47593211082.xml
+
+## GitLab · pipeline 3159127330 (head pipeline del MR !6) · success
+jobs: assets success · phpunit success (c69f4851)
+log phpunit: "$ touch .env" · "Tests:    67 passed (1833 assertions)"   <- O1 corregido
+reporte JUnit: total=67 success=67 failed=0 error=0
+
+## Resultado
+O1: corregido y verificado en ambas plataformas.
+Criterios 1, 2 y 3 de T14/P04: conformes en c69f485. El criterio 4 depende de la integración autorizada.
+O2, O3 y O5: mejoras no bloqueantes.

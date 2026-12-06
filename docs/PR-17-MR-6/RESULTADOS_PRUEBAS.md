@@ -4,9 +4,9 @@
 | --- | --- |
 | Tarea | [T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14) · P04 (CI); P16 pendiente |
 | Solicitudes | [PR #17](https://github.com/JavierCruz0922/Ecomerce/pull/17) · [MR !6](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/6) |
-| Ejecución | `T14-claude-20261205-01` · Claude, Inspector 2 técnico (IA) · 05/12/2026, 19:11–19:21, Bogotá (UTC-05:00): pruebas locales y GitLab · `T14-claude-20261205-02` · 05/12/2026, 20:20–20:30: GitHub Actions con `gh` y pipeline de GitLab del SHA final |
+| Ejecución | `T14-claude-20261205-01` · Claude, Inspector 2 técnico (IA) · 05/12/2026, 19:11–19:21, Bogotá (UTC-05:00): pruebas locales y GitLab · `T14-claude-20261205-02` · 05/12/2026, 20:20–20:30: GitHub Actions con `gh` y pipeline de GitLab del SHA final · `T14-claude-20261205-03` · 05/12/2026, 20:35–20:45: revalidación de la corrección de O1 en `c69f485` |
 | SHA base | `c979a8d03df68dfc66f9b47f69dfb153e63fe9da` |
-| SHA probado | `ff8452c3049ae65fd3095c27bbf449923c406da9` (copia limpia con `git worktree`) |
+| SHA probado | `ff8452c3049ae65fd3095c27bbf449923c406da9` (copia limpia con `git worktree`) y, tras la corrección de O1, `c69f485198d1b20341f0957cbb10553a8099bad8` (CI de ambas plataformas) |
 | SHA de la entrega revisada | `d6f52906260cf7e0757e8fb16b6b7ddd52c28081`. Solo agrega `docs/PR-17-MR-6/ENTREGA_DESARROLLO.md` respecto del SHA probado. |
 | Entorno local | Windows 11, PHP 8.5.12, Composer 2.11.1, Node 26.13.1 (el CI usa Node 24), SQLite en memoria |
 | Plan | [docs/PLAN_PRUEBAS.md](../PLAN_PRUEBAS.md) · guía humana: [CONFIRMACION_PRUEBAS.md](CONFIRMACION_PRUEBAS.md) |
@@ -30,11 +30,12 @@
 | E08 | Criterio 3: credenciales en GitHub | Logs de los dos jobs | Solo lectura y sin secretos | `GITHUB_TOKEN`: `Contents: read`, `Metadata: read`; `persist-credentials: false`; tokens enmascarados `***` | Conforme | [E08](evidencias/E08-github-actions-resumen.txt) |
 | E08 | Criterio 2: salida de PHPUnit en GitHub | Log del job **PHP 8.5 and SQLite** | `67 passed` | **`Tests: 66 warnings, 1 passed (1833 assertions)`** en los tres runs: O1 se reproduce también en GitHub | No conforme (O1) | [E09](evidencias/E09-github-actions-run-47588041117.txt) |
 | E08 | Criterio 1: pipeline de GitLab del SHA final | API de GitLab, pipeline 3159027667 (`71c2696`) | Dos jobs en verde | `success`; `phpunit` y `assets` en verde; JUnit 67/67; log con `66 warnings, 1 passed` | Conforme, con O1 | [E08](evidencias/E08-github-actions-resumen.txt) |
+| E11 | Corrección de O1 (`c69f485`) | `git diff 71c2696 c69f485`; `gh run view 47593211082`; pipeline GitLab 3159127330 | `touch .env` antes de PHPUnit; `67 passed` sin advertencias | Diff de 2 líneas, exactamente la corrección pedida. GitHub: jobs en verde (12/12 y 8/8), `Tests: 67 passed (1833 assertions)`. GitLab: jobs en verde, `Tests: 67 passed (1833 assertions)`, JUnit 67/67 | Conforme | [E11](evidencias/E11-revalidacion-correccion-o1.txt), [E12](evidencias/E12-github-actions-run-47593211082.txt), [E13](evidencias/E13-github-junit-run-47593211082.xml) |
 | — | Criterio 4: ejecución en `main` tras integrar | — | — | Depende de la integración autorizada | No aplica (pendiente de integración) | — |
 
 ## Observaciones
 
-**O1 · Advertencias falsas en la salida de PHPUnit del CI. Defecto de la configuración de CI de T14, devuelto a Codex.** Se reproduce en GitLab y en GitHub Actions para los tres SHA. El runner no tiene `.env`. En cada prueba de Feature, Laravel intenta leerlo con `@file_get_contents` (phpdotenv) y la impresora de `php artisan test` cuenta ese fallo silenciado como advertencia. Las 67 pruebas pasan y el JUnit está limpio, pero 66 advertencias falsas en cada ejecución ocultarían una advertencia real. Corrección propuesta, de una línea por plataforma antes de las pruebas:
+**O1 · Advertencias falsas en la salida de PHPUnit del CI. Defecto de la configuración de CI de T14, devuelto a Codex. Corregido en `c69f485` y verificado en ambas plataformas ([E11](evidencias/E11-revalidacion-correccion-o1.txt)).** Se reproducía en GitLab y en GitHub Actions para los tres SHA. El runner no tiene `.env`. En cada prueba de Feature, Laravel intenta leerlo con `@file_get_contents` (phpdotenv) y la impresora de `php artisan test` cuenta ese fallo silenciado como advertencia. Las 67 pruebas pasan y el JUnit está limpio, pero 66 advertencias falsas en cada ejecución ocultarían una advertencia real. Corrección propuesta, de una línea por plataforma antes de las pruebas:
 
 - `.gitlab-ci.yml`, job `phpunit`, antes de `php artisan test`: `- touch .env`
 - `.github/workflows/ci.yml`, job `phpunit`, antes de `php artisan test`: `- run: touch .env`
@@ -47,10 +48,9 @@
 
 **O5 · Aviso de obsolescencia de Node.js 20 en GitHub Actions (configuración de la plataforma, no es un defecto del código).** GitHub informa `Node.js 20 is deprecated` para `actions/upload-artifact@ea165f8d…` y la fuerza a ejecutarse en Node.js 24. El artefacto se sube correctamente. Mejora sugerida: fijar por SHA una versión de `actions/upload-artifact` que declare Node.js 24.
 
-Resultado del Inspector 2: **requiere corrección por O1**. El par PR #17 / MR !6 se mantiene en Draft hasta que Codex publique la corrección y Claude valide el nuevo SHA. O2, O3 y O5 son mejoras no bloqueantes.
+Resultado del Inspector 2: **CONFORME en `c69f485`**. O1 fue devuelto a Codex, corregido y revalidado. O2, O3 y O5 son mejoras no bloqueantes. El par PR #17 / MR !6 pasa a Ready for review para la inspección humana.
 
 ## Pendientes
 
-- Corrección de O1 por Codex y nueva validación del SHA resultante.
 - Inspección humana del Inspector 1 (@barbosajc205 en GitLab; Juanito205 en GitHub).
 - P16 y la ejecución de CI en `main` después de la integración autorizada.
