@@ -62,3 +62,15 @@ Se revisaron 385 líneas agregadas y 5 eliminadas de código, pruebas y configur
 | I2-04 | La guía exige comandos Git y no ofrece la alternativa sin Git con un enlace ZIP al commit exacto, como pide la instrucción permanente §4.B. | Añadir los enlaces ZIP autenticados de cada SHA final y explicar cómo reconocer la carpeta. | Codex |
 
 Resultado técnico: **requiere corrección**. Las solicitudes vuelven a **Draft** hasta corregir I2-01, I2-02 e I2-04 y reinspeccionar el nuevo SHA.
+
+### Corrección documental de Codex
+
+La base de integración sigue siendo `c438520f751d36e5640e84a3763783ff1cf3a05d`. Los commits de la conciliación funcional son `958476a76151235725ca52e07f7c9060c0c78333` (GitLab) y `31395545d26d2cea43eff7a6b657db1321bdc275` (GitHub). E05–E07 corresponden a `7a9063b` y `789dacd`, que incluyen el ajuste de Pint. Los SHA finales de la entrega documental se indican en las descripciones de las solicitudes junto con los enlaces de réplica.
+
+| Hallazgo | Corrección para reinspección |
+| --- | --- |
+| I2-01 | Registrar por separado base, commit funcional, versión probada por Claude y HEAD de cada solicitud. Fijar los enlaces de la guía, el informe y el índice al HEAD. |
+| I2-02 | Conservar los controles de revisión y dejar pendientes las inspecciones y los criterios de integración que requieren evidencia del nuevo HEAD. |
+| I2-04 | Ofrecer la descarga ZIP del SHA final desde la descripción y documentar cómo reconocer y abrir la carpeta sin Git. |
+
+El delta de esta corrección es documental. Los controles de entrega son `git diff --check`, la equivalencia de ambos árboles, la comparación contra los SHA probados y la verificación de referencias y enlaces. Se reutiliza la evidencia funcional E05–E07 de Claude. La reinspección del nuevo HEAD, la reproducción humana y la decisión sobre I2-03 continúan pendientes.

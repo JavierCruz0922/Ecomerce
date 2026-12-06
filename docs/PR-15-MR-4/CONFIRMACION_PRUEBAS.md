@@ -2,18 +2,32 @@
 
 [Tarea T04](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4) · [PR #15](https://github.com/JavierCruz0922/Ecomerce/pull/15) · [MR !4](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/4)
 
-1. En una copia de trabajo limpia, comprueba el SHA indicado en la solicitud. Usa PHP 8.5 con PDO SQLite y PostgreSQL, Composer y la versión de Node compatible con el proyecto.
-2. Instala y prepara los recursos.
+## Obtener la versión exacta
+
+En la solicitud que vas a revisar, abre **Commits** y compara el SHA completo del último commit con el **SHA final de la rama de origen** de la descripción. Si difieren, solicita la versión correcta al autor antes de ejecutar pruebas.
+
+### Sin Git
+
+1. Inicia sesión en GitHub o GitLab con tu cuenta de revisor y abre el [PR #15](https://github.com/JavierCruz0922/Ecomerce/pull/15) o el [MR !4](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/4).
+2. En **Pruebas y evidencias** de la descripción, pulsa **Descargar ZIP del SHA final**. Comprueba que la URL incluye el SHA completo que verificaste en **Commits**. Los enlaces de la descripción se fijan después de publicar cada versión para que identifiquen su commit exacto.
+3. Extrae el ZIP en una carpeta nueva de pruebas. La carpeta extraída empieza por `Ecomerce-` en GitHub o `ecomerce-` en GitLab y su nombre incluye el SHA de la descarga. Abre en VS Code la carpeta que contiene `artisan`, `composer.json` y `docs/PR-15-MR-4/`.
+4. Abre **Terminal → New Terminal** y selecciona PowerShell. Conserva una captura del SHA en **Commits** y del nombre de la carpeta extraída para adjuntarla a tu revisión.
+
+### Con Git
+
+Usa una copia de trabajo limpia y comprueba que `git rev-parse HEAD` devuelve el SHA final de la solicitud.
+
+## Preparar y ejecutar las pruebas
+
+1. Usa PHP 8.5 con PDO SQLite, Composer y una versión de Node compatible con el proyecto. La comprobación dirigida de PostgreSQL requiere PDO PostgreSQL. Prepara los recursos desde la carpeta que contiene `artisan`. Si un comando falla, detente y conserva la salida.
 
    ```powershell
-   git status --short --branch
-   git rev-parse HEAD
    composer install --no-interaction
    npm.cmd ci
    npm.cmd run build
-   php artisan test --compact
    ```
 
+2. Ejecuta el bloque de [SQLite aislado](../PLAN_PRUEBAS.md#ejecutar-phpunit-en-sqlite-aislado). Comprueba que confirma SQLite en memoria antes de ejecutar la suite y que PHPUnit termina con código 0.
 3. Si dispones de la conexión local autorizada a `kicf_development`, ejecuta `php tests/run-postgres-tests.php`. El runner crea y elimina un esquema temporal. Comprueba la salida 0 y la eliminación del esquema.
 4. Para reproducir la interfaz, usa una terminal PowerShell exclusiva en esa copia limpia. Este bloque crea un archivo SQLite de prueba con un catálogo inicial y dos usuarios sintéticos locales. La contraseña de ambos es la que genera `UserFactory` en este repositorio (`password`), solo para esta réplica. Sirve la aplicación en loopback.
 
@@ -58,4 +72,4 @@
 
 Detén el servidor con Ctrl+C cuando termines. Registra lo que hayas reproducido con el modelo de [notas de revisión](NOTAS_REVISION.md).
 
-En la versión conciliada con T07, ejecuta también el bloque de [SQLite aislado](../PLAN_PRUEBAS.md#ejecutar-phpunit-en-sqlite-aislado). Desde Inicio, comprueba que Carrito sigue visible para invitados y clientes y que Administración solo se muestra con el rol autorizado. Con un producto en el carrito, comprueba que un invitado que intenta abrir `/pedido` se redirige a inicio de sesión. Consulta los [resultados de la conciliación](RESULTADOS_PRUEBAS.md#revalidación-de-la-conciliación).
+Desde Inicio, comprueba que Carrito sigue visible para invitados y clientes y que Administración solo se muestra con el rol autorizado. Con un producto en el carrito, comprueba que un invitado que intenta abrir `/pedido` se redirige a inicio de sesión. Consulta los [resultados de la conciliación](RESULTADOS_PRUEBAS.md#revalidación-de-la-conciliación).
