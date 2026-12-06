@@ -28,7 +28,7 @@ Antes de empezar, confirme en la pestaña **Commits** que el último commit coin
    - No hay contraseñas, tokens ni bases externas.
 3. Abra la pipeline del SHA final en GitLab: MR !6 → pestaña **Pipelines**. La del SHA funcional es <https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3158946438>. Compruebe que `phpunit` y `assets` están en verde y abra la pestaña **Tests**: debe mostrar 67 pruebas con 0 fallos.
 4. Abra el log del job `phpunit` y busque la línea `Tests:`. Hoy dice **«66 warnings, 1 passed (1833 assertions)»**. Es la observación O1 de los resultados: las 67 pruebas pasan, pero las advertencias se deben a que el runner no tiene `.env`. Decida si la acepta como observación o pide corrección.
-5. En GitHub: PR #17 → pestaña **Checks**, o <https://github.com/JavierCruz0922/Ecomerce/actions/runs/47585200828>. Compruebe los jobs **PHP 8.5 and SQLite** y **Vite build** en verde y el artefacto `phpunit-results`. El agente no pudo consultar GitHub; este paso queda para usted.
+5. En GitHub: PR #17 → pestaña **Checks**, o <https://github.com/JavierCruz0922/Ecomerce/actions/runs/47588041117> (SHA final `71c2696`). Compruebe los jobs **PHP 8.5 and SQLite** y **Vite build** en verde y el artefacto `phpunit-results`. En el log del job de PHP, la línea `Tests:` también dice «66 warnings» (O1). El agente lo verificó en [E08](evidencias/E08-github-actions-resumen.txt).
 
 ## C. Reproducción local (opcional)
 
@@ -76,7 +76,7 @@ Esperado: `✓ built in ...`.
 | C01 · mismo SHA | Pestaña **Commits** del PR y del MR | Comparar el commit funcional | `ff8452c` en ambas plataformas | [RESULTADOS](RESULTADOS_PRUEBAS.md) | Conforme / No conforme / Bloqueado |
 | C02 · jobs GitLab | Pipelines del MR !6 | Abrir las pipelines | `phpunit` y `assets` en verde, PHP 8.5, Node 24, imágenes `composer:2` y `node:24-bookworm` | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) | |
 | C03 · JUnit GitLab | Pestaña **Tests** de la pipeline | Revisar el reporte | 67 pruebas, 0 fallos, 0 errores | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) | |
-| C04 · jobs GitHub | **Checks** del PR #17 | Abrir la ejecución | Dos jobs en verde y artefacto `phpunit-results` | No verificado por el agente | |
+| C04 · jobs GitHub | **Checks** del PR #17 | Abrir la ejecución | Dos jobs en verde y artefacto `phpunit-results` | [E08](evidencias/E08-github-actions-resumen.txt), [E09](evidencias/E09-github-actions-run-47588041117.txt) | |
 | C05 · seguridad | Archivos YAML y logs | Leer | Sin credenciales impresas ni bases de producción; permisos de solo lectura en GitHub | [RESULTADOS](RESULTADOS_PRUEBAS.md) | |
 | C06 · advertencias | Log del job `phpunit` | Buscar `Tests:` | Decisión del inspector sobre la observación O1 | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) | Aceptada / Requiere corrección |
 

@@ -1,0 +1,802 @@
+PHP 8.5 and SQLite	Set up job	﻿2026-12-06T00:29:51.6375343Z Current runner version: '2.338.2'
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6406947Z ##[group]Runner Image Provisioner
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6408014Z Hosted Compute Agent
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6408897Z Version: 20261111.635
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6409928Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6410797Z Build Date: 2026-11-11T01:49:01Z
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6411699Z Worker ID: {16e1a867-96af-4048-9c69-bbdad5e643d2}
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6412596Z Region: eastus2
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6413376Z Cloud: Azure
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6414033Z ##[endgroup]
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6415781Z ##[group]Operating System
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6416696Z Ubuntu
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6417342Z 24.04.5
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6418146Z LTS
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6418799Z ##[endgroup]
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6419647Z ##[group]Runner Image
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6420505Z Image: ubuntu-24.04
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6421221Z Version: 20261129.29.1
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6422646Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6424965Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6426272Z ##[endgroup]
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6427732Z ##[group]GITHUB_TOKEN Permissions
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6430438Z Contents: read
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6431211Z Metadata: read
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6432013Z ##[endgroup]
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6434320Z Secret source: Actions
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6435677Z Cache mode: write
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6436830Z Prepare workflow directory
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6869867Z Prepare all required actions
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.6924867Z Getting action download info
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:51.9008006Z Download action repository 'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:52.0596369Z Download action repository 'shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962' (SHA:eb7c497e18156a6bbabfef1d3a82760b9eda3962)
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:52.2472583Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+PHP 8.5 and SQLite	Set up job	2026-12-06T00:29:52.5772122Z Complete job name: PHP 8.5 and SQLite
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	﻿2026-12-06T00:29:52.6520552Z ##[group]Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6521494Z with:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6521905Z   persist-credentials: false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6522381Z   repository: JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6525870Z   token: ***
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6526273Z   ssh-strict: true
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6526677Z   ssh-user: git
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6527063Z   clean: true
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6527467Z   sparse-checkout-cone-mode: true
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6527934Z   fetch-depth: 1
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6528323Z   fetch-tags: false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6528727Z   show-progress: true
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6529130Z   lfs: false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6529658Z   submodules: false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6530243Z   set-safe-directory: true
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6530703Z   allow-unsafe-pr-checkout: false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6531409Z env:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6531783Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6532202Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6532613Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6533080Z   DB_URL: null
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.6533455Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8915685Z Syncing repository: JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8918332Z ##[group]Getting Git version info
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8920110Z Working directory is '/home/runner/work/Ecomerce/Ecomerce'
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8922528Z [command]/usr/bin/git version
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8949652Z git version 2.56.1
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8975975Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8983525Z Temporarily overriding HOME='/home/runner/work/_temp/de2f3691-c65b-4e2b-abe0-b14990d390c9' before making global git config changes
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.8987127Z Adding repository directory to the temporary git global config as a safe directory
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9007679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9060630Z Deleting the contents of '/home/runner/work/Ecomerce/Ecomerce'
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9062398Z ##[group]Determining repository object format
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9063952Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9090646Z ##[group]Initializing the repository
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9100333Z [command]/usr/bin/git init /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9164947Z hint: Using 'master' as the name for the initial branch. This default branch name
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9177108Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9188584Z hint: to use in all of your new repositories, which will suppress this warning,
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9190011Z hint: call:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9190715Z hint:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9191685Z hint: 	git config --global init.defaultBranch <name>
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9210673Z hint:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9232012Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9245458Z hint: 'development'. The just-created branch can be renamed via this command:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9246844Z hint:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9247626Z hint: 	git branch -m <name>
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9250580Z hint:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9251898Z hint: Disable this message with "git config set advice.defaultBranchName false"
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9253892Z Initialized empty Git repository in /home/runner/work/Ecomerce/Ecomerce/.git/
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9270470Z [command]/usr/bin/git remote add origin https://github.com/JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9273188Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9274318Z ##[group]Disabling automatic garbage collection
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9278160Z [command]/usr/bin/git config --local gc.auto 0
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9380738Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9382396Z ##[group]Setting up auth
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9383333Z Removing SSH command configuration
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9384640Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9460116Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9948247Z Removing HTTP extra header
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:52.9950289Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.0015240Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.0219720Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.0222063Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.0259779Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.0490627Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.1353394Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2268051Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2604864Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2742101Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2746242Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2747596Z ##[group]Fetching the repository
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.2749796Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +12eb45c884b39d7dd314b17c8b7c525ebad40ce2:refs/remotes/pull/17/merge
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8993068Z From https://github.com/JavierCruz0922/Ecomerce
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9010512Z  * [new ref]         12eb45c884b39d7dd314b17c8b7c525ebad40ce2 -> pull/17/merge
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9014680Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9016549Z ##[group]Determining the checkout info
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9018621Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9020631Z [command]/usr/bin/git sparse-checkout disable
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9025000Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9030440Z ##[group]Checking out the ref
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9033991Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/17/merge
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0343837Z Note: switching to 'refs/remotes/pull/17/merge'.
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0345857Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0347227Z You are in 'detached HEAD' state. You can look around, make experimental
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0350452Z changes and commit them, and you can discard any commits you make in this
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0353446Z state without impacting any branches by switching back to a branch.
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0355249Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0356590Z If you want to create a new branch to retain commits you create, you may
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0363783Z do so (now or later) by using -c with the switch command. Example:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0365661Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0366522Z   git switch -c <new-branch-name>
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0367877Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0368651Z Or undo this operation with:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0370095Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0370859Z   git switch -
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0371769Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0376535Z Turn off this advice by setting config variable advice.detachedHead to false
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0378974Z
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0381399Z HEAD is now at 12eb45c Merge 71c2696b8a6287e90b34577dbc7a6b80c7c05b31 into c979a8d03df68dfc66f9b47f69dfb153e63fe9da
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0393377Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0397415Z [command]/usr/bin/git log -1 --format=%H
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0399502Z 12eb45c884b39d7dd314b17c8b7c525ebad40ce2
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0403709Z ##[group]Removing auth
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0405142Z Removing SSH command configuration
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0407305Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0414109Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0420639Z Removing HTTP extra header
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0423324Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0430795Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0437479Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0440177Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0469240Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0472668Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0484457Z includeif.gitdir:/github/workspace/.git.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0494500Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0517935Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0521728Z /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0552899Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0585421Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0621655Z /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0631786Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0722652Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0757931Z /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0768335Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0811065Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0852562Z /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0874517Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.0954508Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.1184918Z Removing credentials config '/home/runner/work/_temp/git-credentials-415049b4-5796-427b-aefb-f557f04252e4.config'
+PHP 8.5 and SQLite	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:54.1191300Z ##[endgroup]
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	﻿2026-12-06T00:29:54.1498481Z ##[group]Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1499900Z with:
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1500510Z   php-version: 8.5
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1501194Z   extensions: pdo_sqlite
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1501924Z   tools: composer:v2
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1502596Z   coverage: none
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1503260Z   ini-file: production
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1511206Z   github-token: ***
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1511879Z env:
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1512467Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1513131Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1513839Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1514531Z   DB_URL: null
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1515162Z ##[endgroup]
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.1932078Z [command]/usr/bin/bash /home/runner/work/_actions/shivammathur/setup-php/eb7c497e18156a6bbabfef1d3a82760b9eda3962/src/scripts/run.sh
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.2325486Z
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:54.2326939Z ^[[90;1m==> ^[[0m^[[37;1mSetup PHP^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4014798Z ^[[32;1m✓ ^[[0m^[[34;1mPHP ^[[0m^[[90;1mInstalled PHP 8.5.13^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4019916Z
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4040396Z ^[[90;1m==> ^[[0m^[[37;1mSetup Extensions^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4567901Z ^[[32;1m✓ ^[[0m^[[34;1mpdo_sqlite ^[[0m^[[90;1mEnabled^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4568812Z
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.4569174Z ^[[90;1m==> ^[[0m^[[37;1mSetup Tools^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.7426559Z ^[[32;1m✓ ^[[0m^[[34;1mcomposer ^[[0m^[[90;1mAdded composer 2.11.3^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.7458681Z
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.7459132Z ^[[90;1m==> ^[[0m^[[37;1mSetup Coverage^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.9702611Z ^[[32;1m✓ ^[[0m^[[34;1mnone ^[[0m^[[90;1mDisabled Xdebug and PCOV^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.9703503Z
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.9704356Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+PHP 8.5 and SQLite	Run shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962	2026-12-06T00:29:56.9705334Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	﻿2026-12-06T00:29:56.9873585Z ##[group]Run composer validate --no-check-publish
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9873965Z ^[[36;1mcomposer validate --no-check-publish^[[0m
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9918898Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9919154Z env:
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9919609Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920015Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920204Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920386Z   DB_URL: null
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920567Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920779Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9920983Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:56.9921249Z ##[endgroup]
+PHP 8.5 and SQLite	Run composer validate --no-check-publish	2026-12-06T00:29:57.1566990Z ./composer.json is valid
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	﻿2026-12-06T00:29:57.1698273Z ##[group]Run composer install --no-interaction --prefer-dist --no-progress
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1698748Z ^[[36;1mcomposer install --no-interaction --prefer-dist --no-progress^[[0m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1738495Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1738758Z env:
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1738937Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1739123Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1739655Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1739864Z   DB_URL: null
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1740091Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1740311Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1740535Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.1740718Z ##[endgroup]
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.3297861Z Installing dependencies from lock file (including require-dev)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.3298961Z Verifying lock file contents can be installed on current platform.
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6190036Z Package operations: 111 installs, 0 updates, 0 removals
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6226368Z   - Downloading doctrine/inflector (2.1.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6228151Z   - Downloading doctrine/lexer (3.0.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6229558Z   - Downloading dragonmantank/cron-expression (v3.6.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6230576Z   - Downloading symfony/deprecation-contracts (v3.8.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6231639Z   - Downloading psr/container (2.0.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6232309Z   - Downloading fakerphp/faker (v1.24.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6233362Z   - Downloading symfony/polyfill-mbstring (v1.43.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6234285Z   - Downloading symfony/http-foundation (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6235394Z   - Downloading fruitcake/php-cors (v1.4.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6236325Z   - Downloading symfony/polyfill-php82 (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6237412Z   - Downloading symfony/polyfill-php80 (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6238176Z   - Downloading psr/http-message (2.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6239477Z   - Downloading psr/http-factory (1.1.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6240615Z   - Downloading psr/http-client (1.0.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6241651Z   - Downloading guzzlehttp/psr7 (3.2.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6242446Z   - Downloading guzzlehttp/promises (3.1.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6243413Z   - Downloading guzzlehttp/guzzle (8.3.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6244168Z   - Downloading guzzlehttp/uri-template (v2.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6245317Z   - Downloading symfony/polyfill-intl-normalizer (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6246152Z   - Downloading symfony/polyfill-intl-grapheme (v1.43.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6247222Z   - Downloading symfony/polyfill-ctype (v1.37.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6247921Z   - Downloading symfony/string (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6248938Z   - Downloading symfony/service-contracts (v3.8.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6250051Z   - Downloading symfony/polyfill-php85 (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6251044Z   - Downloading symfony/console (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6251761Z   - Downloading nunomaduro/termwind (v2.4.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6252769Z   - Downloading voku/portable-ascii (2.1.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6253529Z   - Downloading phpoption/phpoption (1.10.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6254737Z   - Downloading graham-campbell/result-type (v1.2.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6256916Z   - Downloading vlucas/phpdotenv (v5.8.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6257615Z   - Downloading symfony/css-selector (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6258679Z   - Downloading tijsverkoyen/css-to-inline-styles (v2.4.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6259714Z   - Downloading symfony/var-dumper (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6260744Z   - Downloading symfony/polyfill-uuid (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6261562Z   - Downloading symfony/uid (v8.1.9)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6262519Z   - Downloading symfony/routing (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6263548Z   - Downloading symfony/process (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6264603Z   - Downloading symfony/polyfill-php86 (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6265448Z   - Downloading symfony/polyfill-php84 (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6266493Z   - Downloading symfony/polyfill-intl-idn (v1.43.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6267239Z   - Downloading symfony/mime (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6268210Z   - Downloading psr/event-dispatcher (1.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6269522Z   - Downloading symfony/event-dispatcher-contracts (v3.8.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6270694Z   - Downloading symfony/event-dispatcher (v8.1.5)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6273059Z   - Downloading psr/log (3.0.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6273445Z   - Downloading egulias/email-validator (4.0.4)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6273866Z   - Downloading symfony/mailer (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6274929Z   - Downloading symfony/error-handler (v8.1.10)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6275759Z   - Downloading symfony/http-kernel (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6276773Z   - Downloading symfony/finder (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6280105Z   - Downloading ramsey/collection (2.1.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6280493Z   - Downloading brick/math (1.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6282249Z   - Downloading ramsey/uuid (4.9.4)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6283137Z   - Downloading psr/simple-cache (3.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6285091Z   - Downloading symfony/translation-contracts (v3.8.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6285964Z   - Downloading symfony/translation (v8.1.11)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6287901Z   - Downloading symfony/polyfill-time (v1.42.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6288746Z   - Downloading psr/clock (1.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6290852Z   - Downloading symfony/clock (v8.1.9)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6292243Z   - Downloading carbonphp/carbon-doctrine-types (3.2.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6294001Z   - Downloading nesbot/carbon (3.15.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6295614Z   - Downloading monolog/monolog (3.12.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6297331Z   - Downloading league/uri-interfaces (7.10.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6298480Z   - Downloading league/uri (7.10.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6300158Z   - Downloading league/mime-type-detection (1.17.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6301515Z   - Downloading league/flysystem-local (3.35.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6302838Z   - Downloading league/flysystem (3.36.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6304526Z   - Downloading nette/utils (v4.1.6)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6305714Z   - Downloading nette/schema (v1.4.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6307448Z   - Downloading dflydev/dot-access-data (v3.0.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6308622Z   - Downloading league/config (v1.2.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6310251Z   - Downloading league/commonmark (2.10.7)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6311950Z   - Downloading laravel/serializable-closure (v2.1.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6313168Z   - Downloading laravel/prompts (v0.3.26)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6314447Z   - Downloading laravel/framework (v13.40.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6315740Z   - Downloading laravel/pail (v1.2.7)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6317057Z   - Downloading laravel/agent-detector (v2.0.5)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6318305Z   - Downloading laravel/pao (v1.1.5)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6319742Z   - Downloading laravel/pint (v1.32.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6321505Z   - Downloading nikic/php-parser (v5.9.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6323602Z   - Downloading psy/psysh (v0.12.24)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6324985Z   - Downloading laravel/tinker (v3.0.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6332174Z   - Downloading livewire/livewire (v4.4.9)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6332860Z   - Downloading hamcrest/hamcrest-php (v3.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6333489Z   - Downloading mockery/mockery (1.6.15)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6334105Z   - Downloading filp/whoops (2.19.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6334673Z   - Downloading nunomaduro/collision (v8.9.5)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6335741Z   - Downloading staabm/side-effects-detector (1.0.5)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6337427Z   - Downloading sebastian/version (6.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6338859Z   - Downloading sebastian/type (6.0.4)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6340435Z   - Downloading sebastian/recursion-context (7.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6341873Z   - Downloading sebastian/object-reflector (5.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6343137Z   - Downloading sebastian/object-enumerator (7.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6344524Z   - Downloading sebastian/global-state (8.0.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6345763Z   - Downloading sebastian/exporter (7.0.3)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6346937Z   - Downloading sebastian/environment (8.1.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6348439Z   - Downloading sebastian/diff (7.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6350099Z   - Downloading sebastian/comparator (7.1.8)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6351485Z   - Downloading sebastian/cli-parser (4.2.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6353201Z   - Downloading phpunit/php-timer (8.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6354583Z   - Downloading phpunit/php-text-template (5.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6355874Z   - Downloading phpunit/php-invoker (6.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6357314Z   - Downloading phpunit/php-file-iterator (6.0.2)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6358910Z   - Downloading theseer/tokenizer (2.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6360495Z   - Downloading sebastian/lines-of-code (4.0.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6361799Z   - Downloading sebastian/complexity (5.0.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6363227Z   - Downloading phpunit/php-code-coverage (12.5.8)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6364809Z   - Downloading phar-io/version (3.2.1)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6366098Z   - Downloading phar-io/manifest (2.0.4)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6367721Z   - Downloading myclabs/deep-copy (1.14.0)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:57.6369022Z   - Downloading phpunit/phpunit (12.5.43)
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8430757Z   - Installing doctrine/inflector (2.1.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8448427Z   - Installing doctrine/lexer (3.0.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8466316Z   - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8520008Z   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8541112Z   - Installing psr/container (2.0.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8552419Z   - Installing fakerphp/faker (v1.24.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8553232Z   - Installing symfony/polyfill-mbstring (v1.43.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8579893Z   - Installing symfony/http-foundation (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8584721Z   - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8600087Z   - Installing symfony/polyfill-php82 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8640098Z   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8831064Z   - Installing psr/http-message (2.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8831607Z   - Installing psr/http-factory (1.1.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8832080Z   - Installing psr/http-client (1.0.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8832540Z   - Installing guzzlehttp/psr7 (3.2.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8833021Z   - Installing guzzlehttp/promises (3.1.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8833512Z   - Installing guzzlehttp/guzzle (8.3.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8834028Z   - Installing guzzlehttp/uri-template (v2.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8834623Z   - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8835259Z   - Installing symfony/polyfill-intl-grapheme (v1.43.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8835844Z   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8836316Z   - Installing symfony/string (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8836653Z   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8837028Z   - Installing symfony/polyfill-php85 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8837355Z   - Installing symfony/console (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8837672Z   - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8838003Z   - Installing voku/portable-ascii (2.1.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8838316Z   - Installing phpoption/phpoption (1.10.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8838651Z   - Installing graham-campbell/result-type (v1.2.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8839231Z   - Installing vlucas/phpdotenv (v5.8.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8839795Z   - Installing symfony/css-selector (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8840157Z   - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8840516Z   - Installing symfony/var-dumper (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8840978Z   - Installing symfony/polyfill-uuid (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8841303Z   - Installing symfony/uid (v8.1.9): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8841591Z   - Installing symfony/routing (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8841886Z   - Installing symfony/process (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8842201Z   - Installing symfony/polyfill-php86 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8842547Z   - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8842888Z   - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8843217Z   - Installing symfony/mime (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8843517Z   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8843877Z   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8844268Z   - Installing symfony/event-dispatcher (v8.1.5): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8844585Z   - Installing psr/log (3.0.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8844888Z   - Installing egulias/email-validator (4.0.4): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8845209Z   - Installing symfony/mailer (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8845526Z   - Installing symfony/error-handler (v8.1.10): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8845849Z   - Installing symfony/http-kernel (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8846161Z   - Installing symfony/finder (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8846460Z   - Installing ramsey/collection (2.1.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8846764Z   - Installing brick/math (1.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8847378Z   - Installing ramsey/uuid (4.9.4): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8847800Z   - Installing psr/simple-cache (3.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8848281Z   - Installing symfony/translation-contracts (v3.8.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8848841Z   - Installing symfony/translation (v8.1.11): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8862659Z   - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8863214Z   - Installing psr/clock (1.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8863665Z   - Installing symfony/clock (v8.1.9): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8864202Z   - Installing carbonphp/carbon-doctrine-types (3.2.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8864751Z   - Installing nesbot/carbon (3.15.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8865239Z   - Installing monolog/monolog (3.12.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8865777Z   - Installing league/uri-interfaces (7.10.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8866280Z   - Installing league/uri (7.10.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8866807Z   - Installing league/mime-type-detection (1.17.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8867389Z   - Installing league/flysystem-local (3.35.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8867844Z   - Installing league/flysystem (3.36.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8868251Z   - Installing nette/utils (v4.1.6): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8868633Z   - Installing nette/schema (v1.4.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8869078Z   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8869765Z   - Installing league/config (v1.2.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8870255Z   - Installing league/commonmark (2.10.7): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8870817Z   - Installing laravel/serializable-closure (v2.1.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8871563Z   - Installing laravel/prompts (v0.3.26): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8872081Z   - Installing laravel/framework (v13.40.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8872582Z   - Installing laravel/pail (v1.2.7): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8873042Z   - Installing laravel/agent-detector (v2.0.5): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8873466Z   - Installing laravel/pao (v1.1.5): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8873995Z   - Installing laravel/pint (v1.32.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8874422Z   - Installing nikic/php-parser (v5.9.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8874904Z   - Installing psy/psysh (v0.12.24): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8875376Z   - Installing laravel/tinker (v3.0.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8929748Z   - Installing livewire/livewire (v4.4.9): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8939920Z   - Installing hamcrest/hamcrest-php (v3.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8953111Z   - Installing mockery/mockery (1.6.15): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8953858Z   - Installing filp/whoops (2.19.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8955072Z   - Installing nunomaduro/collision (v8.9.5): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8957205Z   - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8971681Z   - Installing sebastian/version (6.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8976311Z   - Installing sebastian/type (6.0.4): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8977463Z   - Installing sebastian/recursion-context (7.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8978227Z   - Installing sebastian/object-reflector (5.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8979489Z   - Installing sebastian/object-enumerator (7.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8980361Z   - Installing sebastian/global-state (8.0.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8981425Z   - Installing sebastian/exporter (7.0.3): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8982099Z   - Installing sebastian/environment (8.1.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8983337Z   - Installing sebastian/diff (7.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8984000Z   - Installing sebastian/comparator (7.1.8): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8985069Z   - Installing sebastian/cli-parser (4.2.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8985721Z   - Installing phpunit/php-timer (8.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8987051Z   - Installing phpunit/php-text-template (5.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8987755Z   - Installing phpunit/php-invoker (6.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8988822Z   - Installing phpunit/php-file-iterator (6.0.2): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8991094Z   - Installing theseer/tokenizer (2.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8992715Z   - Installing sebastian/lines-of-code (4.0.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8993422Z   - Installing sebastian/complexity (5.0.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8994116Z   - Installing phpunit/php-code-coverage (12.5.8): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8994751Z   - Installing phar-io/version (3.2.1): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.8995347Z   - Installing phar-io/manifest (2.0.4): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.9000253Z   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:29:59.9003401Z   - Installing phpunit/phpunit (12.5.43): Extracting archive
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:02.5763620Z Generating optimized autoload files
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.4974108Z > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.5129551Z > @php artisan package:discover --ansi
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6655871Z
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6656656Z   ^[[37;44m INFO ^[[39;49m Discovering packages.
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6657156Z
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6688490Z   laravel/pail ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6694610Z   laravel/pao ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6699634Z   laravel/tinker ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6704407Z   livewire/livewire ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6709108Z   nesbot/carbon ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6713838Z   nunomaduro/collision ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6718345Z   nunomaduro/termwind ^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m^[[90m.^[[39m ^[[32;1mDONE^[[39;22m
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6720819Z
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6831785Z 81 packages you are using are looking for funding.
+PHP 8.5 and SQLite	Run composer install --no-interaction --prefer-dist --no-progress	2026-12-06T00:30:03.6832826Z Use the `composer fund` command to find out more!
+PHP 8.5 and SQLite	Run composer check-platform-reqs	﻿2026-12-06T00:30:03.7103235Z ##[group]Run composer check-platform-reqs
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7103546Z ^[[36;1mcomposer check-platform-reqs^[[0m
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7140668Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7140894Z env:
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7141061Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7141250Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7141442Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7141621Z   DB_URL: null
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7141801Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7142045Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7142242Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.7142437Z ##[endgroup]
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8485478Z Checking platform requirements for packages in the vendor dir
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8556962Z composer-runtime-api 2.2.2      success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8557843Z ext-ctype            *          success provided by symfony/polyfill-ctype
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8558634Z ext-dom              20031129   success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8559568Z ext-fileinfo         8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8560345Z ext-filter           8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8561044Z ext-hash             8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8561711Z ext-iconv            8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8562359Z ext-json             8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8563060Z ext-libxml           8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8563789Z ext-mbstring         *          success provided by symfony/polyfill-mbstring
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8564498Z ext-openssl          8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8565139Z ext-pcre             8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8565778Z ext-phar             8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8566404Z ext-session          8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8567058Z ext-tokenizer        8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8567635Z ext-xml              8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8568197Z ext-xmlwriter        8.5.13     success
+PHP 8.5 and SQLite	Run composer check-platform-reqs	2026-12-06T00:30:03.8568779Z php                  8.5.13     success
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	﻿2026-12-06T00:30:03.8729881Z ##[group]Run php vendor/bin/pint --test
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8730359Z ^[[36;1mphp vendor/bin/pint --test^[[0m
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8782422Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8782749Z env:
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8783000Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8783280Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8783621Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8783884Z   DB_URL: null
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8784152Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8784481Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8784782Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:03.8785062Z ##[endgroup]
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.1471147Z
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.6940472Z   .............................................
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.6941179Z
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.6941845Z   ──────────────────────────────────────────────────────────────────── Laravel
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.6942912Z     PASS   .......................................................... 45 files
+PHP 8.5 and SQLite	Run php vendor/bin/pint --test	2026-12-06T00:30:04.6943444Z
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	﻿2026-12-06T00:30:04.7096471Z ##[group]Run php artisan test --compact --log-junit phpunit-results.xml
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7097172Z ^[[36;1mphp artisan test --compact --log-junit phpunit-results.xml^[[0m
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7148672Z shell: /usr/bin/bash -e {0}
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7149004Z env:
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7149250Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7149712Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7150005Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7150275Z   DB_URL: null
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7150540Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7150874Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7151182Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:04.7151461Z ##[endgroup]
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:05.0142909Z
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:09.2723275Z   ^[[90;1m.^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m^[[33;1m!^[[39;22m
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:09.2734061Z
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:09.2734942Z   ^[[90mTests:^[[39m    ^[[33;1m66 warnings^[[39;22m^[[90m,^[[39m^[[39m ^[[39m^[[32;1m1 passed^[[39;22m^[[90m (1833 assertions)^[[39m
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:09.2735793Z   ^[[90mDuration:^[[39m ^[[39m4.34s^[[39m
+PHP 8.5 and SQLite	Run php artisan test --compact --log-junit phpunit-results.xml	2026-12-06T00:30:09.2736198Z
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	﻿2026-12-06T00:30:09.3075782Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3076132Z with:
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3076310Z   name: phpunit-results
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3076508Z   path: phpunit-results.xml
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3076706Z   retention-days: 7
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3076886Z   if-no-files-found: warn
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077074Z   compression-level: 6
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077256Z   overwrite: false
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077435Z   include-hidden-files: false
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077636Z env:
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077795Z   APP_ENV: testing
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3077966Z   DB_CONNECTION: sqlite
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3078153Z   DB_DATABASE: :memory:
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3078322Z   DB_URL: null
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3078493Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3078710Z   COMPOSER_NO_INTERACTION: 1
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3078905Z   COMPOSER_NO_AUDIT: 1
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.3079076Z ##[endgroup]
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.4607498Z (node:2762) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.4608662Z (Use `node --trace-deprecation ...` to show where the warning was created)
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.4636159Z With the provided path, there will be 1 file uploaded
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.4640639Z Artifact name is valid!
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.4641376Z Root directory input is valid!
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.7334949Z Beginning upload of artifact content to blob storage
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.7490963Z (node:2762) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.7972930Z Uploaded bytes 3089
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.8176969Z Finished uploading artifact content to blob storage!
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.8178832Z SHA256 digest of uploaded artifact zip is 487f19f44b83626dd1509bf0828d914ef8f80c5db068f989b1291527371424eb
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:09.8185878Z Finalizing artifact upload
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:10.2509638Z Artifact phpunit-results.zip successfully finalized. Artifact ID 15961621198
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:10.2510502Z Artifact phpunit-results has been successfully uploaded! Final size is 3089 bytes. Artifact ID is 15961621198
+PHP 8.5 and SQLite	Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02	2026-12-06T00:30:10.2511413Z Artifact download URL: https://github.com/JavierCruz0922/Ecomerce/actions/runs/47588041117/artifacts/15961621198
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	﻿2026-12-06T00:30:10.2713954Z Post job cleanup.
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3500086Z [command]/usr/bin/git version
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3570967Z git version 2.56.1
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3678227Z Temporarily overriding HOME='/home/runner/work/_temp/4b35ded8-e8f5-4d15-801e-4a6047528258' before making global git config changes
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3692130Z Adding repository directory to the temporary git global config as a safe directory
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3710188Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3732212Z Removing SSH command configuration
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3732987Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.3735317Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4141917Z Removing HTTP extra header
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4143057Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4230694Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4602352Z Removing includeIf entries pointing to credentials config files
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4623016Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHP 8.5 and SQLite	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:10.4634002Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHP 8.5 and SQLite	Complete job	﻿2026-12-06T00:30:10.5055888Z Cleaning up orphan processes
+PHP 8.5 and SQLite	Complete job	2026-12-06T00:30:10.5372587Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Vite build	Set up job	﻿2026-12-06T00:29:52.5075141Z Current runner version: '2.338.2'
+Vite build	Set up job	2026-12-06T00:29:52.5107803Z ##[group]Runner Image Provisioner
+Vite build	Set up job	2026-12-06T00:29:52.5108908Z Hosted Compute Agent
+Vite build	Set up job	2026-12-06T00:29:52.5109701Z Version: 20261111.635
+Vite build	Set up job	2026-12-06T00:29:52.5110578Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Vite build	Set up job	2026-12-06T00:29:52.5111503Z Build Date: 2026-11-11T01:49:01Z
+Vite build	Set up job	2026-12-06T00:29:52.5112469Z Worker ID: {a832e9c5-5172-442b-b57d-2ac6a1da7b0e}
+Vite build	Set up job	2026-12-06T00:29:52.5113393Z Region: westus2
+Vite build	Set up job	2026-12-06T00:29:52.5114147Z Cloud: Azure
+Vite build	Set up job	2026-12-06T00:29:52.5114839Z ##[endgroup]
+Vite build	Set up job	2026-12-06T00:29:52.5116703Z ##[group]Operating System
+Vite build	Set up job	2026-12-06T00:29:52.5117825Z Ubuntu
+Vite build	Set up job	2026-12-06T00:29:52.5118467Z 24.04.5
+Vite build	Set up job	2026-12-06T00:29:52.5119063Z LTS
+Vite build	Set up job	2026-12-06T00:29:52.5119820Z ##[endgroup]
+Vite build	Set up job	2026-12-06T00:29:52.5120532Z ##[group]Runner Image
+Vite build	Set up job	2026-12-06T00:29:52.5121345Z Image: ubuntu-24.04
+Vite build	Set up job	2026-12-06T00:29:52.5122038Z Version: 20261129.29.1
+Vite build	Set up job	2026-12-06T00:29:52.5123372Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Vite build	Set up job	2026-12-06T00:29:52.5125793Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Vite build	Set up job	2026-12-06T00:29:52.5127103Z ##[endgroup]
+Vite build	Set up job	2026-12-06T00:29:52.5128581Z ##[group]GITHUB_TOKEN Permissions
+Vite build	Set up job	2026-12-06T00:29:52.5130864Z Contents: read
+Vite build	Set up job	2026-12-06T00:29:52.5131616Z Metadata: read
+Vite build	Set up job	2026-12-06T00:29:52.5132304Z ##[endgroup]
+Vite build	Set up job	2026-12-06T00:29:52.5134970Z Secret source: Actions
+Vite build	Set up job	2026-12-06T00:29:52.5136100Z Cache mode: write
+Vite build	Set up job	2026-12-06T00:29:52.5137062Z Prepare workflow directory
+Vite build	Set up job	2026-12-06T00:29:52.5900661Z Prepare all required actions
+Vite build	Set up job	2026-12-06T00:29:52.5958171Z Getting action download info
+Vite build	Set up job	2026-12-06T00:29:52.9491055Z Download action repository 'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+Vite build	Set up job	2026-12-06T00:29:53.0800810Z Download action repository 'actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38' (SHA:249970729cb0ef3589644e2896645e5dc5ba9c38)
+Vite build	Set up job	2026-12-06T00:29:53.3814158Z Complete job name: Vite build
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	﻿2026-12-06T00:29:53.4517245Z ##[group]Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4518274Z with:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4518639Z   persist-credentials: false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4519074Z   repository: JavierCruz0922/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4522064Z   token: ***
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4522416Z   ssh-strict: true
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4522782Z   ssh-user: git
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4523125Z   clean: true
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4523490Z   sparse-checkout-cone-mode: true
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4523914Z   fetch-depth: 1
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4524273Z   fetch-tags: false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4524638Z   show-progress: true
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4524995Z   lfs: false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4525324Z   submodules: false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4525685Z   set-safe-directory: true
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4526089Z   allow-unsafe-pr-checkout: false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.4526727Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7300862Z Syncing repository: JavierCruz0922/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7306106Z ##[group]Getting Git version info
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7308595Z Working directory is '/home/runner/work/Ecomerce/Ecomerce'
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7315776Z [command]/usr/bin/git version
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7381159Z git version 2.56.1
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7386609Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7396236Z Temporarily overriding HOME='/home/runner/work/_temp/cbaa351d-5048-4ec6-a123-b66707f80f7d' before making global git config changes
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7398992Z Adding repository directory to the temporary git global config as a safe directory
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7401415Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7477746Z Deleting the contents of '/home/runner/work/Ecomerce/Ecomerce'
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7480136Z ##[group]Determining repository object format
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7482391Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7485477Z ##[group]Initializing the repository
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7499092Z [command]/usr/bin/git init /home/runner/work/Ecomerce/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7675226Z hint: Using 'master' as the name for the initial branch. This default branch name
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7704172Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7705642Z hint: to use in all of your new repositories, which will suppress this warning,
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7706570Z hint: call:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7708748Z hint:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7710096Z hint: 	git config --global init.defaultBranch <name>
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7712167Z hint:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7716586Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7719374Z hint: 'development'. The just-created branch can be renamed via this command:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7723162Z hint:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.7748330Z hint: 	git branch -m <name>
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8546860Z hint:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8553282Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8554646Z Initialized empty Git repository in /home/runner/work/Ecomerce/Ecomerce/.git/
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8556862Z [command]/usr/bin/git remote add origin https://github.com/JavierCruz0922/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8559079Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8559844Z ##[group]Disabling automatic garbage collection
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8560513Z [command]/usr/bin/git config --local gc.auto 0
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8561951Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8562761Z ##[group]Setting up auth
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8563312Z Removing SSH command configuration
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8564055Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.8566049Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9122945Z Removing HTTP extra header
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9131451Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9180051Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9401433Z Removing includeIf entries pointing to credentials config files
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9404181Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9446075Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9701867Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9769962Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9798544Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9837329Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9876092Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9913464Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9914879Z ##[group]Fetching the repository
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:53.9923104Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +12eb45c884b39d7dd314b17c8b7c525ebad40ce2:refs/remotes/pull/17/merge
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0545599Z From https://github.com/JavierCruz0922/Ecomerce
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0555291Z  * [new ref]         12eb45c884b39d7dd314b17c8b7c525ebad40ce2 -> pull/17/merge
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0559751Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0561155Z ##[group]Determining the checkout info
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0562648Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0563653Z [command]/usr/bin/git sparse-checkout disable
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0620586Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0665398Z ##[group]Checking out the ref
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.0667260Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/17/merge
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1197261Z Note: switching to 'refs/remotes/pull/17/merge'.
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1198530Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1199257Z You are in 'detached HEAD' state. You can look around, make experimental
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1201210Z changes and commit them, and you can discard any commits you make in this
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1203012Z state without impacting any branches by switching back to a branch.
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1204146Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1204989Z If you want to create a new branch to retain commits you create, you may
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1206593Z do so (now or later) by using -c with the switch command. Example:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1207741Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1208168Z   git switch -c <new-branch-name>
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1208858Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1209353Z Or undo this operation with:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1210130Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1210625Z   git switch -
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1211265Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1212560Z Turn off this advice by setting config variable advice.detachedHead to false
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1216543Z
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1219507Z HEAD is now at 12eb45c Merge 71c2696b8a6287e90b34577dbc7a6b80c7c05b31 into c979a8d03df68dfc66f9b47f69dfb153e63fe9da
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1224989Z ##[endgroup]
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1298641Z [command]/usr/bin/git log -1 --format=%H
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1333345Z 12eb45c884b39d7dd314b17c8b7c525ebad40ce2
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1342032Z ##[group]Removing auth
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1344108Z Removing SSH command configuration
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1348123Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1389416Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1612920Z Removing HTTP extra header
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1616118Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1658446Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1891095Z Removing includeIf entries pointing to credentials config files
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1894379Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1959412Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1962049Z includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1964501Z includeif.gitdir:/github/workspace/.git.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1966725Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.1972656Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2007046Z /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2028286Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git.path /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2075559Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2108086Z /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2118338Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Ecomerce/Ecomerce/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2171737Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2224305Z /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2232333Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2272918Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2307871Z /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2318249Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2361542Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2611589Z Removing credentials config '/home/runner/work/_temp/git-credentials-a13dfb26-5f01-4167-95f2-52a750444f1a.config'
+Vite build	Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:29:55.2628529Z ##[endgroup]
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	﻿2026-12-06T00:29:55.3078641Z ##[group]Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3079819Z with:
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3080499Z   node-version: 24
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3081251Z   package-manager-cache: false
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3082079Z   check-latest: false
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3087897Z   token: ***
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.3088585Z ##[endgroup]
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.4489581Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:55.4492298Z ##[group]Environment details
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:56.0144327Z node: v24.22.3
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:56.0145135Z npm: 11.19.1
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:56.0145593Z yarn: 1.22.22
+Vite build	Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	2026-12-06T00:29:56.0146660Z ##[endgroup]
+Vite build	Run npm ci --no-audit	﻿2026-12-06T00:29:56.0308767Z ##[group]Run npm ci --no-audit
+Vite build	Run npm ci --no-audit	2026-12-06T00:29:56.0309087Z ^[[36;1mnpm ci --no-audit^[[0m
+Vite build	Run npm ci --no-audit	2026-12-06T00:29:56.0397816Z shell: /usr/bin/bash -e {0}
+Vite build	Run npm ci --no-audit	2026-12-06T00:29:56.0398079Z ##[endgroup]
+Vite build	Run npm ci --no-audit	2026-12-06T00:30:01.5630647Z
+Vite build	Run npm ci --no-audit	2026-12-06T00:30:01.5639696Z added 96 packages in 5s
+Vite build	Run npm ci --no-audit	2026-12-06T00:30:01.5643053Z
+Vite build	Run npm ci --no-audit	2026-12-06T00:30:01.5643837Z 41 packages are looking for funding
+Vite build	Run npm ci --no-audit	2026-12-06T00:30:01.5644667Z   run `npm fund` for details
+Vite build	Run npm run build	﻿2026-12-06T00:30:01.6125485Z ##[group]Run npm run build
+Vite build	Run npm run build	2026-12-06T00:30:01.6125728Z ^[[36;1mnpm run build^[[0m
+Vite build	Run npm run build	2026-12-06T00:30:01.6168218Z shell: /usr/bin/bash -e {0}
+Vite build	Run npm run build	2026-12-06T00:30:01.6168448Z ##[endgroup]
+Vite build	Run npm run build	2026-12-06T00:30:01.7095787Z
+Vite build	Run npm run build	2026-12-06T00:30:01.7108763Z > build
+Vite build	Run npm run build	2026-12-06T00:30:01.7109365Z > vite build
+Vite build	Run npm run build	2026-12-06T00:30:01.7109826Z
+Vite build	Run npm run build	2026-12-06T00:30:02.1098036Z ^[[36mvite v8.3.6 ^[[32mbuilding client environment for production...^[[36m^[[39m
+Vite build	Run npm run build	2026-12-06T00:30:03.1319945Z ^[[33m[plugin laravel:fonts] Optimized font fallbacks require the optional "fontaine" package. Install it, or set "optimizedFallbacks: false" on your fonts to disable the feature.^[[39m
+Vite build	Run npm run build	2026-12-06T00:30:03.1336401Z transforming...
+Vite build	Run npm run build	2026-12-06T00:30:03.2668515Z ✓ 3 modules transformed.
+Vite build	Run npm run build	2026-12-06T00:30:03.2735225Z rendering chunks...
+Vite build	Run npm run build	2026-12-06T00:30:03.2799649Z computing gzip size...
+Vite build	Run npm run build	2026-12-06T00:30:03.2809576Z public/build/manifest.json                                      1.47 kB │ gzip:  0.33 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2815636Z public/build/fonts-manifest.json                                5.74 kB │ gzip:  0.71 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2820271Z public/build/assets/instrument-sans-400-normal-DRC__1Mx.woff2  16.86 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2821319Z public/build/assets/instrument-sans-500-normal-Dk9ku72i.woff2  17.23 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2824169Z public/build/assets/instrument-sans-600-normal-B7fBEWYG.woff2  17.40 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2838778Z public/build/assets/instrument-sans-400-normal-D1W7dsQl.woff   21.24 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2839758Z public/build/assets/instrument-sans-500-normal-Z6ESRlEs.woff   21.65 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2840860Z public/build/assets/instrument-sans-600-normal-B9e8oLYv.woff   21.67 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2842025Z public/build/assets/fonts-C9MNnjVw.css                          2.35 kB │ gzip:  0.38 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2858646Z public/build/assets/app-6eAtpKsO.css                           48.20 kB │ gzip: 11.57 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2878729Z public/build/assets/app-BvRk9kiK.js                             0.00 kB │ gzip:  0.02 kB
+Vite build	Run npm run build	2026-12-06T00:30:03.2890682Z
+Vite build	Run npm run build	2026-12-06T00:30:03.2898552Z ^[[32m✓ built in 1.17s^[[39m
+Vite build	Post Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38	﻿2026-12-06T00:30:03.3240316Z Post job cleanup.
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	﻿2026-12-06T00:30:03.4684718Z Post job cleanup.
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5638789Z [command]/usr/bin/git version
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5710732Z git version 2.56.1
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5764836Z Temporarily overriding HOME='/home/runner/work/_temp/e71b31dd-1bd5-4001-8275-b80e11b95670' before making global git config changes
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5778259Z Adding repository directory to the temporary git global config as a safe directory
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5779867Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Ecomerce/Ecomerce
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5869323Z Removing SSH command configuration
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5883114Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.5910111Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.6561680Z Removing HTTP extra header
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.6578684Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.6743250Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.7076328Z Removing includeIf entries pointing to credentials config files
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.7080425Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Vite build	Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803	2026-12-06T00:30:03.7151477Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Vite build	Complete job	﻿2026-12-06T00:30:03.7523309Z Cleaning up orphan processes

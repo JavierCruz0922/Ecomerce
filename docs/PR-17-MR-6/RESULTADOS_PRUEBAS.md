@@ -4,7 +4,7 @@
 | --- | --- |
 | Tarea | [T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14) · P04 (CI); P16 pendiente |
 | Solicitudes | [PR #17](https://github.com/JavierCruz0922/Ecomerce/pull/17) · [MR !6](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/6) |
-| Ejecución | `T14-claude-20261205-01` · Claude (agente de pruebas) · 05/12/2026, 19:11–19:21, Bogotá (UTC-05:00) |
+| Ejecución | `T14-claude-20261205-01` · Claude, Inspector 2 técnico (IA) · 05/12/2026, 19:11–19:21, Bogotá (UTC-05:00): pruebas locales y GitLab · `T14-claude-20261205-02` · 05/12/2026, 20:20–20:30: GitHub Actions con `gh` y pipeline de GitLab del SHA final |
 | SHA base | `c979a8d03df68dfc66f9b47f69dfb153e63fe9da` |
 | SHA probado | `ff8452c3049ae65fd3095c27bbf449923c406da9` (copia limpia con `git worktree`) |
 | SHA de la entrega revisada | `d6f52906260cf7e0757e8fb16b6b7ddd52c28081`. Solo agrega `docs/PR-17-MR-6/ENTREGA_DESARROLLO.md` respecto del SHA probado. |
@@ -25,12 +25,16 @@
 | E07 | Criterio 3: JUnit en GitLab | `test_report` de ambas pipelines | 67 pruebas | total 67, success 67, failed 0, error 0; artefacto `junit` cargado | Conforme | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) |
 | E07 | Criterio 2: salida de PHPUnit en CI | Log del job `phpunit` | `67 passed` | **`Tests: 66 warnings, 1 passed (1833 assertions)`**. Reproducido en local sin `.env`; desaparece con un `.env` vacío. Ver O1 | No conforme (observación O1) | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) |
 | — | Criterio 3: credenciales y datos | Lectura de YAML y logs de GitLab | Sin secretos ni producción | Sin variables secretas ni bases externas. El log de GitLab incluye en la línea de subida de artefactos un fragmento del token del job, generado por el runner y no por el proyecto; se omitió de la evidencia | Conforme | [E07](evidencias/E07-diagnostico-advertencias-ci.txt) |
-| — | Criterio 1: ejecución en GitHub Actions | Run 47585200828 y checks del PR #17 | Dos jobs en verde y artefacto | No consultado: repositorio privado, sin `gh` y sin usar la credencial guardada | No ejecutada | — |
+| E08 | Criterio 1: ejecución en GitHub Actions de los tres SHA | `gh run list`, `gh run view`, `gh pr checks 17` | Dos jobs en verde por SHA | Runs 47585200828 (`ff8452c`), 47585380918 (`d6f5290`) y 47588041117 (`71c2696`): `success`; jobs **PHP 8.5 and SQLite** (11/11 pasos) y **Vite build** (8/8) en verde | Conforme | [E08](evidencias/E08-github-actions-resumen.txt), [logs E09](evidencias/E09-github-actions-run-47588041117.txt) |
+| E10 | Criterio 3: artefacto JUnit en GitHub | `gh run download` de los tres runs | Artefacto disponible y limpio | `phpunit-results` presente en los tres runs (7 días); JUnit 67 pruebas, 1833 aserciones, 0 errores, 0 fallos | Conforme | [E10](evidencias/E10-github-junit-run-47588041117.xml) |
+| E08 | Criterio 3: credenciales en GitHub | Logs de los dos jobs | Solo lectura y sin secretos | `GITHUB_TOKEN`: `Contents: read`, `Metadata: read`; `persist-credentials: false`; tokens enmascarados `***` | Conforme | [E08](evidencias/E08-github-actions-resumen.txt) |
+| E08 | Criterio 2: salida de PHPUnit en GitHub | Log del job **PHP 8.5 and SQLite** | `67 passed` | **`Tests: 66 warnings, 1 passed (1833 assertions)`** en los tres runs: O1 se reproduce también en GitHub | No conforme (O1) | [E09](evidencias/E09-github-actions-run-47588041117.txt) |
+| E08 | Criterio 1: pipeline de GitLab del SHA final | API de GitLab, pipeline 3159027667 (`71c2696`) | Dos jobs en verde | `success`; `phpunit` y `assets` en verde; JUnit 67/67; log con `66 warnings, 1 passed` | Conforme, con O1 | [E08](evidencias/E08-github-actions-resumen.txt) |
 | — | Criterio 4: ejecución en `main` tras integrar | — | — | Depende de la integración autorizada | No aplica (pendiente de integración) | — |
 
 ## Observaciones
 
-**O1 · Advertencias falsas en la salida de PHPUnit del CI (no bloquea por sí sola; decide el inspector).** El runner no tiene `.env`. En cada prueba de Feature, Laravel intenta leerlo con `@file_get_contents` (phpdotenv) y la impresora de `php artisan test` cuenta ese fallo silenciado como advertencia. Las 67 pruebas pasan y el JUnit está limpio, pero 66 advertencias falsas en cada ejecución ocultarían una advertencia real. Corrección propuesta, de una línea por plataforma antes de las pruebas:
+**O1 · Advertencias falsas en la salida de PHPUnit del CI. Defecto de la configuración de CI de T14, devuelto a Codex.** Se reproduce en GitLab y en GitHub Actions para los tres SHA. El runner no tiene `.env`. En cada prueba de Feature, Laravel intenta leerlo con `@file_get_contents` (phpdotenv) y la impresora de `php artisan test` cuenta ese fallo silenciado como advertencia. Las 67 pruebas pasan y el JUnit está limpio, pero 66 advertencias falsas en cada ejecución ocultarían una advertencia real. Corrección propuesta, de una línea por plataforma antes de las pruebas:
 
 - `.gitlab-ci.yml`, job `phpunit`, antes de `php artisan test`: `- touch .env`
 - `.github/workflows/ci.yml`, job `phpunit`, antes de `php artisan test`: `- run: touch .env`
@@ -41,10 +45,12 @@
 
 **O4 · Formato de salida para agentes.** Cuando `php artisan test` detecta un agente (Claude Code o Codex), la salida JSON resumida no muestra advertencias. Por eso O1 no apareció en las comprobaciones de desarrollo. Conviene que las evidencias del agente incluyan una ejecución en entorno limpio, como E06.
 
-Defectos de código: ninguno. O1 queda a decisión del inspector: aceptarla como observación o pedir la corrección propuesta.
+**O5 · Aviso de obsolescencia de Node.js 20 en GitHub Actions (configuración de la plataforma, no es un defecto del código).** GitHub informa `Node.js 20 is deprecated` para `actions/upload-artifact@ea165f8d…` y la fuerza a ejecutarse en Node.js 24. El artefacto se sube correctamente. Mejora sugerida: fijar por SHA una versión de `actions/upload-artifact` que declare Node.js 24.
+
+Resultado del Inspector 2: **requiere corrección por O1**. El par PR #17 / MR !6 se mantiene en Draft hasta que Codex publique la corrección y Claude valide el nuevo SHA. O2, O3 y O5 son mejoras no bloqueantes.
 
 ## Pendientes
 
-- Verificación de GitHub Actions y del PR #17 (paso B5 de la guía).
-- Inspección humana de Inspector 1 (@Juanito205) y del segundo inspector.
+- Corrección de O1 por Codex y nueva validación del SHA resultante.
+- Inspección humana del Inspector 1 (@barbosajc205 en GitLab; Juanito205 en GitHub).
 - P16 y la ejecución de CI en `main` después de la integración autorizada.
