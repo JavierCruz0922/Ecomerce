@@ -1,0 +1,107 @@
+# E-limpio · PHPUnit en entorno limpio (sin variables de agente), .env vacío, SQLite en memoria — 2026-12-05T19:16:25-05:00
+SHA ff8452c3049ae65fd3095c27bbf449923c406da9
+$ php artisan test
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true
+
+   PASS  Tests\Feature\CatalogImageCreditsTest
+  ✓ all original files match the catalog and the public credit records                                           0.69s
+  ✓ credits are linked from home catalog and details in production                                               0.15s
+  ✓ missing image falls back to the placeholder                                                                  0.05s
+  ✓ unapproved references never render an image url                                                              0.07s
+
+   PASS  Tests\Feature\CatalogSchemaTest
+  ✓ order relations and snapshots survive catalog changes and retirement                                         0.10s
+  ✓ new products default to zero stock                                                                           0.05s
+  ✓ numeric constraints reject invalid values with data set "zero price"                                         0.05s
+  ✓ numeric constraints reject invalid values with data set "fractional price"                                   0.05s
+  ✓ numeric constraints reject invalid values with data set "negative stock"                                     0.06s
+  ✓ numeric constraints reject invalid values with data set "fractional stock"                                   0.05s
+  ✓ numeric constraints reject invalid values with data set "text stock"                                         0.06s
+  ✓ numeric constraints reject invalid values with data set "stock outside integer range"                        0.05s
+  ✓ numeric constraints reject invalid values with data set "zero quantity"                                      0.06s
+  ✓ numeric constraints reject invalid values with data set "fractional quantity"                                0.06s
+  ✓ numeric constraints reject invalid values with data set "negative order price"                               0.05s
+  ✓ numeric constraints reject invalid values with data set "fractional order price"                             0.05s
+  ✓ schema protects keys and purchase history with data set "category name"                                      0.05s
+  ✓ schema protects keys and purchase history with data set "product sku"                                        0.05s
+  ✓ schema protects keys and purchase history with data set "order product pair"                                 0.05s
+  ✓ schema protects keys and purchase history with data set "missing category"                                   0.05s
+  ✓ schema protects keys and purchase history with data set "missing user"                                       0.05s
+  ✓ schema protects keys and purchase history with data set "missing order"                                      0.05s
+  ✓ schema protects keys and purchase history with data set "missing product"                                    0.05s
+  ✓ schema protects keys and purchase history with data set "category deletion"                                  0.05s
+  ✓ schema protects keys and purchase history with data set "product deletion"                                   0.05s
+  ✓ schema protects keys and purchase history with data set "user deletion"                                      0.05s
+  ✓ scoped rollback and reapply preserve native tables and users                                                 0.06s
+
+   PASS  Tests\Feature\CustomUserTest
+  ✓ new user is persisted and its credentials are validated                                                      0.07s
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the application returns a successful response                                                                0.03s
+
+   PASS  Tests\Feature\KicfCatalogSeederTest
+  ✓ seeder loads twenty exact products with integral inventory and valid categories                              0.06s
+  ✓ repeat run preserves managed values and does not restore retired products                                    0.08s
+  ✓ invalid rows reject the entire import without writing with data set "duplicate s k u"                        0.13s
+  ✓ invalid rows reject the entire import without writing with data set "empty name"                             0.08s
+  ✓ invalid rows reject the entire import without writing with data set "empty category"                         0.08s
+  ✓ invalid rows reject the entire import without writing with data set "fractional price"                       0.08s
+  ✓ invalid rows reject the entire import without writing with data set "negative stock"                         0.09s
+  ✓ invalid rows reject the entire import without writing with data set "wrong image"                            0.08s
+
+   PASS  Tests\Feature\LivewireDemoTest
+  ✓ demo route renders livewire and blade                                                                        0.04s
+  ✓ demo route is available in local environment                                                                 0.03s
+  ✓ demo route is hidden in production                                                                           0.04s
+  ✓ counter increments and resets with livewire updates                                                          0.05s
+
+   PASS  Tests\Feature\ProductCatalogTest
+  ✓ it lists twenty seeded products with price and stock                                                         0.07s
+  ✓ it searches names and skus and handles no matches                                                            0.15s
+  ✓ it filters by category and inclusive price and can clear combined filters                                    0.29s
+  ✓ exact search requires the full name or sku                                                                   0.16s
+  ✓ partial search treats percent underscore backslash and escape as literal                                     0.18s
+  ✓ it combines real color and material with category price and search                                           0.28s
+  ✓ it rejects unknown modes and options from retired products                                                   0.32s
+  ✓ it rejects invalid input and keeps the last valid results                                                    0.22s
+  ✓ it shows sold out items without writing stock                                                                0.14s
+  ✓ it paginates more than twenty products and resets on filtering                                               0.10s
+
+   PASS  Tests\Feature\StoreAuthenticationTest
+  ✓ a visitor can register and starts a new session                                                              0.08s
+  ✓ registration rejects invalid and duplicate credentials                                                       0.05s
+  ✓ user can sign in with valid credentials and regenerates the session                                          0.07s
+  ✓ guest can browse the catalog and continue to a protected route after login                                   0.07s
+  ✓ invalid credentials leave the visitor signed out                                                             0.45s
+  ✓ passwords are checked without bcrypt truncation                                                              0.06s
+  ✓ repeated login attempts are rate limited                                                                     2.13s
+  ✓ logout invalidates the session and regenerates the csrf token                                                0.06s
+  ✓ authentication posts require csrf protection                                                                 0.06s
+
+   PASS  Tests\Feature\StoreNavigationTest
+  ✓ home has kicf navigation and live links                                                                      0.03s
+  ✓ authentication pages are reachable and mark the correct navigation link active                               0.04s
+  ✓ catalog and detail link back and mark the catalog active                                                     0.08s
+  ✓ production has no demo link and the demo returns not found                                                   0.04s
+  ✓ each visual and title link opens its own detail without changing stock                                       0.20s
+  ✓ retired product has no catalog link and cannot be opened                                                     0.07s
+
+  Tests:    67 passed (1833 assertions)
+  Duration: 9.22s
+
+exit=0
+
+$ php vendor/bin/phpunit --display-all-issues --do-not-cache-result
+PHPUnit 12.5.43 by Sebastian Bergmann and contributors.
+
+
+................................................................. 65 / 67 ( 97%)
+..                                                                67 / 67 (100%)
+
+Time: 00:09.121, Memory: 66.00 MB
+
+OK (67 tests, 1833 assertions)
+exit=0

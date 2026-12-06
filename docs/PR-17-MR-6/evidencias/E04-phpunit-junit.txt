@@ -1,0 +1,4 @@
+# E04 PHPUnit SQLite en memoria con JUnit — 2026-12-05T19:11:10-05:00
+$ php artisan test --compact --log-junit phpunit-results.xml
+{"tool":"phpunit","result":"passed","tests":67,"passed":67,"assertions":1833,"duration_ms":9604}
+exit=0
