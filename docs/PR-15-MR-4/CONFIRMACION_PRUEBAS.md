@@ -56,4 +56,6 @@
 | QA-16 · Alta/retiro | Crea `QA-P13-001` con nombre «Libreta de prueba», categoría existente, color Verde, material Papel, descripción «Prueba T04», precio 3500 y stock 2. Intenta repetir el SKU. Luego retira la libreta. | El alta aparece en la lista y en el catálogo. Se rechaza el duplicado. La ficha retirada devuelve 404. |
 | QA-16 · Historial | Reproduce `test_retirement_hides_the_product_and_preserves_order_history` mediante el filtro de PHPUnit. | Se conserva la línea del pedido con ID del producto, SKU, nombre, cantidad y precio previos. |
 
-Detén el servidor con Ctrl+C cuando termines. Registra lo que hayas reproducido con el modelo de [notas de revisión](NOTAS_REVISION.md). La compra anónima del flujo integrado sigue ligada a T07.
+Detén el servidor con Ctrl+C cuando termines. Registra lo que hayas reproducido con el modelo de [notas de revisión](NOTAS_REVISION.md).
+
+En la versión conciliada con T07, ejecuta también el bloque de [SQLite aislado](../PLAN_PRUEBAS.md#ejecutar-phpunit-en-sqlite-aislado). Desde Inicio, comprueba que Carrito sigue visible para invitados y clientes y que Administración solo se muestra con el rol autorizado. Con un producto en el carrito, comprueba que un invitado que intenta abrir `/pedido` se redirige a inicio de sesión. Consulta los [resultados de la conciliación](RESULTADOS_PRUEBAS.md#revalidación-de-la-conciliación).

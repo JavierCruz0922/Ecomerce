@@ -10,6 +10,7 @@ Tarea: https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4
 PR de GitHub: https://github.com/JavierCruz0922/Ecomerce/pull/15
 MR de GitLab: https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/4
 Inspector/a, plataforma, fecha y SHA final inspeccionado:
+Base de la conciliación: c438520f751d36e5640e84a3763783ff1cf3a05d
 Casos y comandos que reproduje, resultado observado y entorno:
 Evidencia propia:
 Líneas revisadas, tiempo efectivo e interrupciones:
