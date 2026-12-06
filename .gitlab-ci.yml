@@ -21,6 +21,7 @@ phpunit:
     - composer install --no-interaction --prefer-dist --no-progress
     - composer check-platform-reqs
     - php vendor/bin/pint --test
+    - touch .env
     - php artisan test --compact --log-junit phpunit-results.xml
   artifacts:
     when: always
