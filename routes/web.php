@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\AdminProductController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\CartController;
+use App\Http\Controllers\OrderController;
 use App\Models\Product;
 use Illuminate\Support\Facades\Route;
 
@@ -30,6 +32,20 @@ Route::prefix('administracion')->name('admin.')->middleware(['auth', 'can:manage
         ->only(['index', 'store', 'destroy'])
         ->parameters(['productos' => 'product'])
         ->names('products');
+});
+
+Route::get('/carrito', [CartController::class, 'index'])->block()->name('cart.index');
+Route::post('/carrito', [CartController::class, 'store'])->block()->name('cart.store');
+Route::put('/carrito/{product:sku}', [CartController::class, 'update'])->block()->name('cart.update');
+Route::delete('/carrito/{productId}', [CartController::class, 'destroy'])
+    ->whereNumber('productId')
+    ->block()
+    ->name('cart.destroy');
+
+Route::middleware('auth')->group(function () {
+    Route::get('/pedido', [OrderController::class, 'create'])->block()->name('orders.create');
+    Route::post('/pedido', [OrderController::class, 'store'])->block()->name('orders.store');
+    Route::get('/pedidos/{order}', [OrderController::class, 'show'])->name('orders.show');
 });
 
 Route::get('/demo/livewire', function () {

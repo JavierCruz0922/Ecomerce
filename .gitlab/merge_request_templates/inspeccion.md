@@ -91,6 +91,10 @@ Completa una fila por prueba o control con el comando reproducible, el resultado
 - [ ] Verifiqué que las pruebas y evidencias corresponden al SHA que se somete a inspección.
 - [ ] No incluí credenciales, secretos ni datos personales reales en código o evidencias.
 
+- [ ] Ejecuté las pruebas automatizadas aplicables y registré resultados y evidencias; si el cambio es exclusivamente documental, justifiqué las pruebas no aplicables.
+- [ ] Contrasté cada criterio de aceptación con evidencia y dejé explícitos los criterios pendientes.
+- [ ] Enlacé la evidencia reproducible correspondiente al SHA revisado.
+
 - Enlace a la lista de chequeo de la wiki:
 - Tiempo registrado (minutos y enlace):
 - Defectos registrados (ID y enlace; indicar ninguno si corresponde):
@@ -102,6 +106,17 @@ Completa una fila por prueba o control con el comando reproducible, el resultado
 
 
 ## Inspección
+
+### Ejecución humana y validación funcional
+
+La automatización y la revisión del agente no sustituyen estos controles. Cada inspector registra el SHA probado, pasos, entorno, resultado y evidencia. Para cambios exclusivamente documentales, se puede justificar que la ejecución funcional/pruebas no aplican; la inspección humana del diff, enlaces y criterios documentales sigue siendo obligatoria.
+
+- [ ] Inspector 1 ejecutó el código desde el SHA propuesto y registró entorno, pasos y resultado; si no aplica por ser documental, dejó la justificación.
+- [ ] Inspector 1 reprodujo las pruebas automatizadas aplicables y registró comando/resultado; si no aplica por ser documental, dejó la justificación.
+- [ ] Inspector 1 validó cada criterio de aceptación funcional/documental y enlazó evidencia.
+- [ ] Inspector 2 ejecutó el código desde el SHA propuesto y registró entorno, pasos y resultado; si no aplica por ser documental, dejó la justificación.
+- [ ] Inspector 2 reprodujo las pruebas automatizadas aplicables y registró comando/resultado; si no aplica por ser documental, dejó la justificación.
+- [ ] Inspector 2 validó cada criterio de aceptación funcional/documental y enlazó evidencia.
 
 <!-- Solicita explícitamente la revisión en el campo Reviewers/Revisores de GitLab; escribir una mención en la descripción no sustituye la asignación. El inspector designado es @barbosajc205. Completa el segundo inspector con un integrante diferente del autor y del primero. Si el inspector designado es el autor o no está disponible, registra el motivo y acuerda un reemplazo independiente. No se considera completada la inspección por el solo hecho de llenar esta tabla. -->
 

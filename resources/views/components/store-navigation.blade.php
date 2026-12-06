@@ -1,5 +1,5 @@
 @php
-    $links = ['home' => 'Inicio', 'catalog.index' => 'Catálogo'];
+    $links = ['home' => 'Inicio', 'catalog.index' => 'Catálogo', 'cart.index' => 'Carrito'];
 
     if (app()->environment(['local', 'testing'])) {
         $links['demo.livewire'] = 'Demo Livewire';

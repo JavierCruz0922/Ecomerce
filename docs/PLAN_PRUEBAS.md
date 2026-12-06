@@ -1,6 +1,8 @@
 # Plan de pruebas
 
-Este plan reúne los controles de regresión y la matriz de aceptación del catálogo. Registra el resultado de cada ejecución en el PR correspondiente. Los [avances por PR](Ecomerce/03-Desarrollo/Avances-PR-KICF.md) enlazan las evidencias de los PR #1 a #7 y la regresión posterior a la sincronización de `main`.
+Este plan reúne los controles de regresión y la matriz de aceptación del catálogo. Registra el resultado de cada ejecución en el PR correspondiente. Los [avances por PR](Ecomerce/03-Desarrollo/Avances-PR-KICF.md) conservan como registro histórico las evidencias de los PR #1 a #7 y la regresión posterior a la sincronización de `main`.
+
+Las ejecuciones futuras guardan su evidencia en `docs/PR-<numero>-MR-<numero>/`, con `CONFIRMACION_PRUEBAS.md`, `RESULTADOS_PRUEBAS.md`, `NOTAS_REVISION.md` y `evidencias/INDICE.md`, según la [instrucción permanente de pruebas](../.github/skills/testing-best-practices/INSTRUCCIONES_AGENTE_PRUEBAS_APROBACION_PR_MR.md). Las carpetas y registros anteriores se conservan sin migrar.
 
 Antes de ejecutar pruebas, inspecciona las configuraciones PHPUnit, la clase TestCase, los proveedores de la aplicación y las variables y caché que puedan modificar la conexión. Comprueba la conexión efectiva sin imprimir valores sensibles. Para T04/P08 ejecuta la suite dirigida en PostgreSQL `kicf_development` con `tests/run-postgres-tests.php`; SQLite en memoria es una comprobación complementaria y no sustituye la evidencia PostgreSQL. El ejecutor crea y elimina un esquema temporal propio y no opera sobre `public`. No ejecutes migraciones destructivas en esquemas compartidos. Dirige cachés, compilación y registros a ubicaciones aisladas cuando la comprobación sea de solo lectura.
 
@@ -269,4 +271,4 @@ A 390 × 844 px, comprueba que la foto y el nombre del primer producto estén vi
 
 ## Evidencias
 
-Registra para cada control el comando o script, resultado esperado, resultado obtenido, código de salida, entorno, fecha, SHA probado y enlace de evidencia. Verifica que los logs y capturas que compartas estén libres de credenciales, datos locales y rutas personales. Usa APROBADO, FALLIDO o NO VERIFICADO. Si un control no aplica, registra el motivo. Vincula cada fallo a su tarea y entrega el relevo a A0. Una ejecución SQLite no acredita concurrencia PostgreSQL y los resultados de la validación inicial corresponden a su propia fecha.
+Registra para cada control el comando o script, resultado esperado, resultado obtenido, código de salida, entorno, fecha, SHA probado y enlace de evidencia. Verifica que los logs y capturas que compartas estén libres de credenciales, datos locales y rutas personales. Usa APROBADO, FALLIDO o NO VERIFICADO. Si un control no aplica, registra el motivo. En las ejecuciones futuras, guarda estas evidencias en `docs/PR-<numero>-MR-<numero>/evidencias/` y enlázalas desde su `INDICE.md`. Vincula cada fallo a su tarea y entrega el relevo a A0. Una ejecución SQLite no acredita concurrencia PostgreSQL y los resultados de la validación inicial corresponden a su propia fecha.
