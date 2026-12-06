@@ -35,3 +35,7 @@ El único conflicto fue `routes/web.php`. Se conservaron las rutas administrativ
 | Sincronización | `git ls-remote` sobre ambos `main` y `git rev-list --left-right --count origin/main...gitlab/main` | Mismo SHA y cero commits exclusivos | Ambos en `c438520`, divergencia `0 0`. |
 
 [Salida resumida E04](evidencias/E04-conciliacion-20261206.txt). La comprobación visual de foco y ancho móvil y la réplica por el inspector sobre el SHA publicado siguen pendientes.
+
+### Bloqueo de CI detectado al publicar
+
+La primera [ejecución de GitHub Actions](https://github.com/JavierCruz0922/Ecomerce/actions/runs/47716457282/job/146293759496) se detuvo en `php vendor/bin/pint --test` antes de ejecutar PHPUnit. Pint señaló `docs/PR-16-MR-5/evidencias/scripts/conc.php`, incorporado por el MR !5. El ajuste aplica el formato de Pint; la revisión del diff confirmó que las dos cadenas generan la misma salida. Pint completo pasó localmente después de corregirlo. El script original está disponible en `c438520`.
