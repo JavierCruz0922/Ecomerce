@@ -5,4 +5,5 @@ Ejecución técnica del agente T04-P13-20261205 sobre `519b5ad6403830f82b4b2edce
 - [E01 · SQLite](E01-regresion.txt) · Regresión general y QA-15/QA-16.
 - [E02 · PostgreSQL](E02-postgresql.txt) · Auth, permisos e historial en esquema aislado.
 - [E03 · Controles](E03-controles.txt) · Formato, compilación, rutas protegidas y diff.
+- [E04 · Conciliación con T07 y T14](E04-conciliacion-20261206.txt) · Revalidación técnica de Codex del 06/12/2026, QA-14, QA-15, QA-16 y regresión de navegación de QA-20.
 - Evidencia humana pendiente de aportar en las solicitudes.

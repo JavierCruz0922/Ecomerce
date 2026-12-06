@@ -76,3 +76,8 @@ Una vez completada la inspección del [MR !3](https://gitlab.com/javiercruz0922/
 - [PR #15 de GitHub](https://github.com/JavierCruz0922/Ecomerce/pull/15) desde `github/javiercruz0922/issue-4-administracion` y [MR !4 de GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/4) desde `gitlab/javiercruz0922/issue-4-administracion`. Ambas ramas se basan en su propio `main` y entregan el mismo árbol funcional.
 - SHA probado `519b5ad6403830f82b4b2edceaa238c69c249590` en GitLab, equivalente a `505d25d426bafdee780d84665b40c2d8da6bc40a` en GitHub. Ver [resultados](PR-15-MR-4/RESULTADOS_PRUEBAS.md) y [guía de réplica](PR-15-MR-4/CONFIRMACION_PRUEBAS.md) en las ramas publicadas.
 - Responsables de inspección solicitados: @Juanito205 (GitHub) y @barbosajc205 (GitLab). Pendiente designar el segundo inspector independiente, obtener la réplica humana y completar la prueba integral de compra anónima con T07.
+
+### Conciliación de T04/P13 · 06/12/2026
+
+- GitLab y GitHub apuntan a `c438520f751d36e5640e84a3763783ff1cf3a05d` en `main`. T14 (MR !6, `29eadcd`) entró antes de T07 (MR !5, `c438520`). Los PR #17 y #16 figuran fusionados en GitHub. T04/P13 todavía está fuera de `main`.
+- La resolución de `routes/web.php` conserva Administración, Carrito y Pedidos con sus permisos. La [revalidación](PR-15-MR-4/RESULTADOS_PRUEBAS.md#revalidación-de-la-conciliación) corresponde al árbol conciliado de ambas solicitudes. T04/P13 sigue pendiente de reinspección e integración.
