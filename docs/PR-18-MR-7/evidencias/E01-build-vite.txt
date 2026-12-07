@@ -1,0 +1,18 @@
+T14-H04-20261206 · Ejecución local de Codex
+Base: 9eb018501855eb35ac9bba5ebb27784c3e2ce039
+SHA funcional: 00a6d218993c3eb6538c8dd720705a4e80e4fd03
+
+$ npm.cmd run build
+vite v8.3.6 building client environment for production...
+✓ 3 modules transformed.
+public/build/manifest.json
+public/build/fonts-manifest.json
+✓ built in 830ms
+Salida: 0. Búsqueda en stdout/stderr del aviso «Optimized font fallbacks require»: cero coincidencias.
+
+Instrument Sans, --font-instrument-sans.
+Variantes 400:normal, 500:normal y 600:normal, WOFF y WOFF2.
+La familia y los archivos coinciden con el manifiesto de fuentes anterior.
+
+$ git diff --check
+Salida: 0.

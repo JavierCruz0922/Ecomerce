@@ -103,7 +103,7 @@ Se capturaron Inicio, Catálogo, Detalle (PAP002), Carrito e Inicio de sesión. 
 | H-01 | Proceso | El MR !4 de T04/P13 se fusionó el 06/12 a las 19:04:58 en Bogotá. Al revisar I2-03 no se encontró una aprobación formal del Inspector 1 vinculada al SHA final. La revisión de GitHub correspondía a `b590370` y el endpoint de aprobaciones de GitLab identifica al aprobador sin acreditar el SHA revisado. | El responsable confirmó la aprobación humana de las fusiones. La diferencia de trazabilidad quedó registrada en el cierre de T04. |
 | H-02 | Trazabilidad, resuelto | T04, T07, T13 y T14 estaban abiertas durante la verificación inicial. | Las cuatro tareas se cerraron en GitLab con resultados y observaciones. |
 | H-03 | Histórico, resuelto | El CI de `main` falló en `c438520` porque Pint rechazó `conc.php` de T07. T04 lo corrigió y el CI pasa desde `9a1537c`. | Ninguna. |
-| H-04 | Aviso, no bloqueante | Vite informa que falta la dependencia opcional `fontaine` para las fuentes de respaldo optimizadas. | Opcional: instalarla o desactivar `optimizedFallbacks`. Requiere aprobación, porque cambia dependencias. |
+| H-04 | Aviso, no bloqueante | Vite informa que falta la dependencia opcional `fontaine` para las fuentes de respaldo optimizadas. | La corrección de configuración se documenta en [PR #18 y MR !7](../PR-18-MR-7/RESULTADOS_PRUEBAS.md). |
 
 ## 7. Pendiente de verificación humana
 
