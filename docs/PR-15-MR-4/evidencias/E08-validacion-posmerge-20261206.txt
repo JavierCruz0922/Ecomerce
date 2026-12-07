@@ -1,0 +1,31 @@
+T04-P13-POSMERGE-20261206 · Codex · 06/12/2026 (Bogotá)
+Extractos de las comprobaciones ejecutadas en una copia de trabajo aislada.
+
+GitLab main y GitHub main: 9a1537cb08bdb14c68790bf7ac03af0222005247
+Árbol: 0af25be4fdad749940e32d88fd8e719171cc08de
+Progenitores: c438520f751d36e5640e84a3763783ff1cf3a05d 5bd18c19fc2a3b59df3173feabb384e49fcdf730
+$ git rev-list --left-right --count origin/main...gitlab/main
+0	0
+$ git diff --exit-code gitlab/main 5bd18c1
+Salida 0.
+$ git diff --exit-code 5bd18c1 c24403a
+Salida 0. Ambos árboles son idénticos.
+
+$ Bloque PowerShell de SQLite aislado de docs/PLAN_PRUEBAS.md
+APROBADO: PDO SQLite :memory:, PRAGMA database_list sin archivo y foreign_keys=1; cache de Laravel y vistas aisladas.
+{"tool":"phpunit","result":"passed","tests":93,"passed":93,"assertions":2230,"duration_ms":47242}
+PHPUnit exit=0
+
+$ php tests/run-postgres-tests.php tests/Feature --filter 'AdminProductControllerTest|CustomUserTest|StoreAuthenticationTest|StoreNavigationTest|CartControllerTest|OrderControllerTest'
+{"tool":"phpunit","result":"passed","tests":42,"passed":42,"assertions":1076,"duration_ms":30841}
+Removed temporary PostgreSQL schema ecomerce_test_b3661458e724.
+Salida 0. La prueba de reversión registró el fallo simulado esperado en ambos motores.
+
+$ php vendor/bin/pint --test --format agent
+{"tool":"pint","result":"passed"}
+$ composer validate --no-check-publish
+./composer.json is valid
+$ npm.cmd run build
+Vite 8.3.6: build en 3,52 s y salida 0. Advertencia de fontaine opcional.
+
+CI del merge: GitLab pipeline 3161633991 y GitHub Actions 47720020441, ambos success.

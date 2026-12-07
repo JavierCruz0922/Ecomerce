@@ -81,3 +81,15 @@ Una vez completada la inspección del [MR !3](https://gitlab.com/javiercruz0922/
 
 - GitLab y GitHub apuntan a `c438520f751d36e5640e84a3763783ff1cf3a05d` en `main`. T14 (MR !6, `29eadcd`) entró antes de T07 (MR !5, `c438520`). Los PR #17 y #16 figuran fusionados en GitHub. T04/P13 todavía está fuera de `main`.
 - La resolución de `routes/web.php` conserva Administración, Carrito y Pedidos con sus permisos. La [revalidación](PR-15-MR-4/RESULTADOS_PRUEBAS.md#revalidación-de-la-conciliación) corresponde al árbol conciliado de ambas solicitudes. T04/P13 sigue pendiente de reinspección e integración.
+
+### Validación posterior a la integración · 06/12/2026
+
+GitLab integró T04/P13 en `9a1537cb08bdb14c68790bf7ac03af0222005247` el 06/12/2026 a las 19:04:58 en Bogotá. Ambos `main` apuntaban a ese SHA al validar. El merge conserva el historial de la rama canónica `5bd18c1`. Su árbol es idéntico al del PR #15 en `c24403a`. GitHub registra el PR #15 como abierto aunque su contenido ya está en `main` por el espejo. [MR !4](https://gitlab.com/javiercruz0922/ecomerce/-/merge_requests/4) · [PR #15](https://github.com/JavierCruz0922/Ecomerce/pull/15).
+
+| Tarea | Integración verificada | Seguimiento |
+| --- | --- | --- |
+| T04/P08–P13 | P08 por PR #9 y P13 por MR !4, merge `9a1537c`. | El historial formal de GitHub registra una revisión documental sobre `b590370`. GitLab registra aprobación de @barbosajc205, sin SHA asociado en el endpoint de aprobaciones. La réplica visual de foco y vista móvil sigue por documentar. |
+| T07/P11–P12 | MR !5 y PR #16, merge `c438520`. | Carrito y confirmación idempotente integrados. El cierre de la matriz QA y la validación de concurrencia del proyecto se siguen en T09 y T13. |
+| T14/P04–P16 | MR !6 y PR #17, merge `29eadcd`. | CI y espejo GitLab hacia GitHub comprobados en `9a1537c`. El cierre de P16 conserva la dependencia T09. |
+
+El hito 2 acredita la integración técnica de autenticación, administración y catálogo. El hito 3 acredita la integración del carrito y la validación de stock. El acta de aceptación, la matriz R01–R09 y los entregables finales se siguen en sus tareas. Las fechas previstas se conservan. [Cronograma](https://gitlab.com/javiercruz0922/ecomerce/-/wikis/04-Planificacion-TSP/Cronograma) · [Resultados posintegración](PR-15-MR-4/RESULTADOS_PRUEBAS.md#validación-posterior-a-la-integración).

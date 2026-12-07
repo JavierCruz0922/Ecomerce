@@ -74,3 +74,17 @@ La base de integración sigue siendo `c438520f751d36e5640e84a3763783ff1cf3a05d`.
 | I2-04 | Ofrecer la descarga ZIP del SHA final desde la descripción y documentar cómo reconocer y abrir la carpeta sin Git. |
 
 El delta de esta corrección es documental. Los controles de entrega son `git diff --check`, la equivalencia de ambos árboles, la comparación contra los SHA probados y la verificación de referencias y enlaces. Se reutiliza la evidencia funcional E05–E07 de Claude. La reinspección del nuevo HEAD, la reproducción humana y la decisión sobre I2-03 continúan pendientes.
+
+## Validación posterior a la integración
+
+**T04-P13-POSMERGE-20261206 · Codex · 06/12/2026, Bogotá.** SHA probado `9a1537cb08bdb14c68790bf7ac03af0222005247`, publicado en ambos `main`. Base `c438520f751d36e5640e84a3763783ff1cf3a05d`. La posición de segundo progenitor corresponde al HEAD del MR !4, `5bd18c1`. El HEAD del PR #15, `c24403a`, y el merge de GitLab tienen el mismo árbol `0af25be4fdad749940e32d88fd8e719171cc08de`. El PR de GitHub seguía abierto al corte porque su commit no pertenece al historial de `main`.
+
+| Control | Comando o fuente | Resultado esperado | Resultado observado |
+| --- | --- | --- | --- |
+| Integridad Git | `git rev-list --left-right --count origin/main...gitlab/main`, `git diff --exit-code gitlab/main 5bd18c1` y `git diff --exit-code 5bd18c1 c24403a` | Mismo `main`, mismos archivos de entrega. T04, T07 y T14 quedan en la historia canónica. | Divergencia `0 0`, diffs vacíos y ancestría confirmada. |
+| SQLite completo | Bloque de SQLite aislado de `docs/PLAN_PRUEBAS.md` | PDO en memoria, claves foráneas activas y regresión exitosa. | 93 pruebas, 2.230 aserciones y salida 0. |
+| PostgreSQL dirigido | `php tests/run-postgres-tests.php tests/Feature --filter 'AdminProductControllerTest|CustomUserTest|StoreAuthenticationTest|StoreNavigationTest|CartControllerTest|OrderControllerTest'` | Pasa el flujo integrado con `kicf_development` y se elimina el esquema temporal. | 42 pruebas, 1.076 aserciones, salida 0 y esquema eliminado. Se cubrió rechazo de compra anónima, permisos, carrito, pedidos, inventario y reversión. |
+| Dependencias, formato y compilación | `composer install --no-interaction --prefer-dist --no-progress`, `composer validate --no-check-publish`, `php vendor/bin/pint --test --format agent`, `npm.cmd run build` | Instalación desde el lockfile, validación, formato y artefactos correctos. | Códigos 0. Vite informó la advertencia de la dependencia opcional `fontaine`. |
+| CI del merge | [GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3161633991) y [GitHub Actions](https://github.com/JavierCruz0922/Ecomerce/actions/runs/47720020441) | Ambas plataformas ejecutan CI sobre el SHA integrado. | Ambos finalizaron con éxito. |
+
+Claude reinspeccionó `5bd18c1` y `c24403a` antes de integrar. La aprobación de GitHub observada para T04 es la revisión documental en `b590370`. GitLab registra a @barbosajc205 como aprobador en el MR !4 y su respuesta de aprobaciones no identifica el SHA revisado. Queda pendiente evidencia de la réplica visual en móvil y teclado. La matriz integral R01–R09 y la validación de concurrencia del proyecto se siguen en T09 y T13. [Registro de la reinspección](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4#note_4410251890) · [E08](evidencias/E08-validacion-posmerge-20261206.txt).
