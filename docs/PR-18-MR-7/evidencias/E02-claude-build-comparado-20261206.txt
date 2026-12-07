@@ -1,0 +1,27 @@
+T14-H04-CLAUDE-20261206 · Claude — agente de validación técnica (IA), Inspector 2 · 06/12/2026, Bogotá (UTC-5)
+SHA probado: a832bd2d213e7ac6169062ca7796189be63370cd (mismo commit en GitHub y GitLab) · base 9eb018501855eb35ac9bba5ebb27784c3e2ce039
+Copias limpias de ambos SHA con git archive. Mismo node_modules (npm ci --no-audit --no-fund, salida 0) en ambas.
+Entorno: Windows 11, Node v26.13.1, Vite 8.3.6, laravel-vite-plugin 3.2.1. La CI usa Node 24 (ver abajo).
+
+$ git diff --stat 9eb0185...a832bd2 ; git diff --check 9eb0185...a832bd2
+7 archivos. Único cambio ejecutable: vite.config.js, +1 línea (optimizedFallbacks: false). git diff --check: salida 0.
+
+Opción verificada en node_modules/laravel-vite-plugin/dist/index.js (3.2.1):
+- optimizedFallbacks se lee de la definición de la fuente.
+- El aviso solo se emite si la opción está activa y falta fontaine.
+- El ajuste métrico (fallbackMap) solo se aplica si fontaine está instalado. Sin fontaine, la opción activa no producía ningún efecto en la salida.
+
+$ npm run build   (base 9eb0185)
+Salida 0. Aviso presente: "Optimized font fallbacks require the optional "fontaine" package..." (1 coincidencia)
+$ npm run build   (a832bd2)
+Salida 0. Coincidencias de "fontaine": 0. "built in 1.78s"
+
+Comparación de la salida public/build entre base y PR:
+- fonts-manifest.json: idéntico (diff de JSON normalizado, salida 0).
+- manifest.json: idéntico (diff, salida 0).
+- assets: los 9 archivos son idénticos byte a byte (cmp). Son 6 de Instrument Sans (400, 500 y 600 en WOFF y WOFF2), fonts-C9MNnjVw.css, app-BTkAR-p0.css y app-BvRk9kiK.js.
+Conclusión: el cambio elimina el aviso sin alterar los activos publicados.
+
+CI sobre a832bd2:
+GitHub Actions (Node 24, npm ci + npm run build + PHPUnit): success · https://github.com/JavierCruz0922/Ecomerce/actions/runs/47729831510
+GitLab CI (node:24-bookworm): pipeline 3161821280 success
