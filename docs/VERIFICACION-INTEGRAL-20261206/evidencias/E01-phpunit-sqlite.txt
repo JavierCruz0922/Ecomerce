@@ -1,0 +1,10 @@
+Verificación integral · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5) · main d64654dd9320702c01ca6bbbb0f4d03dce2a729e (GitHub = GitLab)
+Copia limpia (git archive d64654d), sin .env ni cachés; composer install y npm ci con salida 0.
+Inicio 2026-12-06T19:30:14-05:00 · Fin 2026-12-06T19:31:49-05:00
+
+$ Bloque "Ejecutar PHPUnit en SQLite aislado" de docs/PLAN_PRUEBAS.md
+APROBADO: PDO SQLite :memory:, PRAGMA database_list sin archivo y foreign_keys=1; cache de Laravel y vistas aisladas.
+{"tool":"phpunit","result":"passed","tests":93,"passed":93,"assertions":2230,"duration_ms":64717}
+
+PHPUnit exit=0
+stderr: registro previsto 'Simulated order-item persistence failure' del caso de rollback de OrderControllerTest (traza omitida).

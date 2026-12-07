@@ -59,7 +59,9 @@ Para repetir los controles:
 
 ## Alcance pendiente
 
-**T13/P15 académica (T15 técnica) sigue abierta, ahora en curso.** Falta verificar:
+**Actualización del 06/12/2026.** [T13/P15](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/13) se cerró con seis migraciones verificadas, seeder idempotente y cinco escenarios concurrentes aprobados sobre `d64654d`. La suite dirigida pasó 25 pruebas y 792 aserciones y su esquema temporal se eliminó. [Informe integral](VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md) · [Concurrencia E05](VERIFICACION-INTEGRAL-20261206/evidencias/E05-postgresql-concurrencia.txt).
+
+En el corte histórico de la línea base seguían pendientes estos controles:
 
 - la confirmación transaccional de pedidos;
 - la concurrencia de dos compras;
@@ -68,4 +70,4 @@ Para repetir los controles:
 - la actualización simultánea del stock;
 - el rollback ante errores.
 
-Se verificarán en una instancia exclusiva de pruebas cuando exista el flujo de pedidos de T07. La aprobación formal de la línea base y los estados administrativos se registran aparte, en el [estado de implementación](ESTADO_IMPLEMENTACION.md).
+El [estado de implementación](ESTADO_IMPLEMENTACION.md) conserva los cierres y las observaciones vigentes.

@@ -7,6 +7,12 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Documentación del catálogo KICF
+
+- [Estado de implementación y seguimiento](docs/ESTADO_IMPLEMENTACION.md)
+- [Plan de pruebas](docs/PLAN_PRUEBAS.md)
+- [Informe de verificación integral y evidencias](docs/VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md)
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:

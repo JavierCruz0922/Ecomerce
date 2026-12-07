@@ -54,3 +54,7 @@ Resultado del Inspector 2: **CONFORME en `c69f485`**. O1 fue devuelto a Codex, c
 
 - Inspección humana del Inspector 1 (@barbosajc205 en GitLab; Juanito205 en GitHub).
 - P16 y la ejecución de CI en `main` después de la integración autorizada.
+
+## Cierre de la verificación integral · 06/12/2026
+
+T14 se cerró con ambos pipelines aprobados y el espejo GitLab hacia GitHub comprobado. El periodo anterior de divergencia queda como evidencia histórica. [Informe integral sobre d64654d](../VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).

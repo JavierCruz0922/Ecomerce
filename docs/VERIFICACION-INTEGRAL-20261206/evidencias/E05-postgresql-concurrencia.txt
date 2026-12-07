@@ -1,0 +1,32 @@
+Verificación integral · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5) · main d64654dd9320702c01ca6bbbb0f4d03dce2a729e (GitHub = GitLab)
+Script: docs/PR-16-MR-5/evidencias/scripts/conc.php y ctl.php de main; barrera de inicio común a +2,5 s.
+# B3 Concurrencia PostgreSQL (QA-19) · dos procesos y dos conexiones · 2026-12-06T19:34:03-05:00
+## A1 · esquema ecomerce_conc_37ce5b2ef5c5 · stock inicial 1 · usuarios 1/2 · mismo token: 0
+pid=2848 OK order_id=1 recien_creado=si ms=210
+pid=20472 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=256
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_37ce5b2ef5c5 eliminado.
+
+## A2 · esquema ecomerce_conc_d080ef390f54 · stock inicial 1 · usuarios 1/2 · mismo token: 0
+pid=19324 OK order_id=2 recien_creado=si ms=229
+pid=19600 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=322
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_d080ef390f54 eliminado.
+
+## A3 · esquema ecomerce_conc_b590856fb070 · stock inicial 1 · usuarios 1/2 · mismo token: 0
+pid=11792 OK order_id=1 recien_creado=si ms=219
+pid=9416 RECHAZO ValidationException {"cart":["El inventario de Producto sintético cambió. Quedan 0 unidades; ajusta el carrito."]} ms=248
+estado final: {"stock_final":0,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_b590856fb070 eliminado.
+
+## B1 · esquema ecomerce_conc_8cbd6001367c · stock inicial 5 · usuarios 1/1 · mismo token: 1
+pid=20140 OK order_id=1 recien_creado=si ms=240
+pid=10656 OK order_id=1 recien_creado=no ms=282
+estado final: {"stock_final":4,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_8cbd6001367c eliminado.
+
+## B2 · esquema ecomerce_conc_e812da253a19 · stock inicial 5 · usuarios 1/1 · mismo token: 1
+pid=15368 OK order_id=1 recien_creado=no ms=254
+pid=19648 OK order_id=1 recien_creado=si ms=242
+estado final: {"stock_final":4,"pedidos":1,"lineas":1,"unidades_vendidas":1}
+Esquema temporal ecomerce_conc_e812da253a19 eliminado.

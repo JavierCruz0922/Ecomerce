@@ -1,0 +1,15 @@
+Verificación integral · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5) · main d64654dd9320702c01ca6bbbb0f4d03dce2a729e (GitHub = GitLab)
+$ php vendor/bin/pint --test --format agent
+{"tool":"pint","result":"passed"}
+exit=0
+$ composer validate --no-check-publish
+./composer.json is valid
+exit=0
+$ composer check-platform-reqs --no-dev
+ext-session          8.5.12     success
+ext-tokenizer        8.5.12     success
+php                  8.5.12     success
+$ npm run build
+[plugin laravel:fonts] Optimized font fallbacks require the optional "fontaine" package. Install it, or set "optimizedFallbacks: false" on your fonts to disable the feature.
+✓ built in 2.56s
+exit=0

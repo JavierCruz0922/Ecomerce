@@ -2,6 +2,8 @@
 
 Este plan reúne los controles de regresión y la matriz de aceptación del catálogo. Registra el resultado de cada ejecución en el PR correspondiente. Los [avances por PR](Ecomerce/03-Desarrollo/Avances-PR-KICF.md) conservan como registro histórico las evidencias de los PR #1 a #7 y la regresión posterior a la sincronización de `main`.
 
+El [informe de verificación integral del 06/12/2026](VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md) registra los resultados de QA-01 a QA-23 sobre `d64654d`. Los controles manuales pendientes se siguen en [T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9).
+
 Las ejecuciones futuras guardan su evidencia en `docs/PR-<numero>-MR-<numero>/`, con `CONFIRMACION_PRUEBAS.md`, `RESULTADOS_PRUEBAS.md`, `NOTAS_REVISION.md` y `evidencias/INDICE.md`, según la [instrucción permanente de pruebas](../.github/skills/testing-best-practices/INSTRUCCIONES_AGENTE_PRUEBAS_APROBACION_PR_MR.md). Las carpetas y registros anteriores se conservan sin migrar.
 
 Antes de ejecutar pruebas, inspecciona las configuraciones PHPUnit, la clase TestCase, los proveedores de la aplicación y las variables y caché que puedan modificar la conexión. Comprueba la conexión efectiva sin imprimir valores sensibles. Para T04/P08 ejecuta la suite dirigida en PostgreSQL `kicf_development` con `tests/run-postgres-tests.php`; SQLite en memoria es una comprobación complementaria y no sustituye la evidencia PostgreSQL. El ejecutor crea y elimina un esquema temporal propio y no opera sobre `public`. No ejecutes migraciones destructivas en esquemas compartidos. Dirige cachés, compilación y registros a ubicaciones aisladas cuando la comprobación sea de solo lectura.

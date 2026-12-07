@@ -88,3 +88,7 @@ El delta de esta corrección es documental. Los controles de entrega son `git di
 | CI del merge | [GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/pipelines/3161633991) y [GitHub Actions](https://github.com/JavierCruz0922/Ecomerce/actions/runs/47720020441) | Ambas plataformas ejecutan CI sobre el SHA integrado. | Ambos finalizaron con éxito. |
 
 Claude reinspeccionó `5bd18c1` y `c24403a` antes de integrar. La aprobación de GitHub observada para T04 es la revisión documental en `b590370`. GitLab registra a @barbosajc205 como aprobador en el MR !4 y su respuesta de aprobaciones no identifica el SHA revisado. Queda pendiente evidencia de la réplica visual en móvil y teclado. La matriz integral R01–R09 y la validación de concurrencia del proyecto se siguen en T09 y T13. [Registro de la reinspección](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4#note_4410251890) · [E08](evidencias/E08-validacion-posmerge-20261206.txt).
+
+## Cierre de la verificación integral · 06/12/2026
+
+T04 se cerró con la autorización y la administración verificadas en la ejecución integral. El PR #15 quedó cerrado tras comprobar la integración canónica del MR !4. [Informe integral sobre d64654d](../VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).

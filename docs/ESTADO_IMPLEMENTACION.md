@@ -1,5 +1,21 @@
 # Estado de implementación del catálogo KICF
 
+## Estado vigente · 06/12/2026
+
+La verificación integral de `d64654d` acredita 93 pruebas en SQLite, 25 en PostgreSQL, 52 controles HTTP y cinco escenarios de concurrencia. Pasaron los pipelines de GitLab y GitHub. El responsable confirmó la revisión y aprobación humana de las fusiones. [Informe y evidencias](VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).
+
+| Tarea | Estado vigente | Resultado u observación |
+| --- | --- | --- |
+| [T04](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/4) | Cerrada | Autenticación, compra anónima bloqueada y administración verificadas. El PR #15 se cerró tras confirmar la integración canónica por el MR !4. Se conserva H-01 sobre la trazabilidad formal del SHA final. |
+| [T07](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/7) | Cerrada | Carrito, totales en COP, stock, revalidación, reversión, acceso a pedidos e idempotencia comprobados. |
+| [T13](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/13) | Cerrada | Seis migraciones reversibles, seeder idempotente y cinco escenarios concurrentes aprobados en PostgreSQL. |
+| [T14](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/14) | Cerrada | CI y espejo comprobados. GitLab protege `main` y la API de GitHub informa que su rama espejo carece de protección. |
+| [T09](https://gitlab.com/javiercruz0922/ecomerce/-/work_items/9) | Abierta | Quedan la comprobación manual del foco, la vista móvil en Brave y Edge y la interacción con filtros en navegador. |
+
+[Seguimiento académico](Seguimiento_Tareas_TSP_ampliado.csv) · [Cronograma e hitos](https://gitlab.com/javiercruz0922/ecomerce/-/wikis/04-Planificacion-TSP/Cronograma).
+
+## Cortes históricos
+
 **Corte 22/11/2026, Bogotá.** La revisión se realizó sobre la línea base de código `00af441afb89df5b4322c4db66e5c15cc1e97722`. La revalidación de las 13:05–13:45 usó la rama `chore/kicf-postgresql-baseline-validation` en `bcc3c9c`, con el mismo código de aplicación.
 
 El [CSV académico](Seguimiento_Tareas_TSP_ampliado.csv) conserva 14 tareas y 74 horas estimadas. T13 es la tarea académica de PostgreSQL; corresponde a P15 y al ID técnico T15. El estado de las tareas distingue implementación, evidencia técnica y aceptación humana.

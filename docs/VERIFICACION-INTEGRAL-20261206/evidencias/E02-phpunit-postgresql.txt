@@ -1,0 +1,6 @@
+Verificación integral · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5) · main d64654dd9320702c01ca6bbbb0f4d03dce2a729e (GitHub = GitLab)
+Conexión .env local a kicf_development (copiada temporalmente y eliminada; sin credenciales en la evidencia).
+$ php tests/run-postgres-tests.php
+{"tool":"phpunit","result":"passed","tests":25,"passed":25,"assertions":792,"duration_ms":27304}
+Removed temporary PostgreSQL schema ecomerce_test_af5a18e5cd9e.
+exit=0

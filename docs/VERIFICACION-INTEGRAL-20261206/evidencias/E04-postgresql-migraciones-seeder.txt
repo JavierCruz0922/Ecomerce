@@ -1,0 +1,19 @@
+Verificación integral · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5) · main d64654dd9320702c01ca6bbbb0f4d03dce2a729e (GitHub = GitLab)
+# B1 Migraciones completas, reversión total y reaplicación en PostgreSQL · 2026-12-06T19:33:12-05:00
+esquema temporal ecomerce_conc_ef45f6250eed
+migraciones aplicadas: 7
+migraciones revertidas: 6
+tablas tras revertir: migrations
+
+migraciones reaplicadas: 6
+estado Ran: 6
+# B2 Seeder KICF dos veces (QA-02/QA-03) en el mismo esquema
+seed1 exit=0
+stock PAP005 modificado a 7
+
+seed2 exit=0
+{"productos":20,"unicos":20,"primero":"PAP001","ultimo":"PAP020","categorias":4,"stock_PAP005":7}
+
+Esquema temporal ecomerce_conc_ef45f6250eed eliminado.
+
+Nota: 'aplicadas: 7' incluye la creación de la tabla migrations; son 6 migraciones.

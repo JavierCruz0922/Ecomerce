@@ -44,3 +44,7 @@
 - Inspección humana de Inspector 1 (@Juanito205) y del segundo inspector.
 - QA-20 (presentación móvil, teclado y texto alternativo), que queda para el inspector según la guía.
 - Interfaz T08 coordinada con JCBM, fuera de este alcance.
+
+## Cierre de la verificación integral · 06/12/2026
+
+T07 se cerró tras verificar carrito, precios, stock, compra autenticada, rollback e idempotencia. Pasaron los cinco escenarios de concurrencia PostgreSQL. [Informe integral sobre d64654d](../VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).
