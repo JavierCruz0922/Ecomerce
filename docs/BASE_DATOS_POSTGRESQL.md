@@ -15,14 +15,24 @@ La aplicación Laravel 13 usa PostgreSQL 18.6 en desarrollo y SQLite en memoria 
 
 La contraseña se configura en el entorno local. Mantén `.env`, respaldos, bases SQLite y registros con datos sensibles fuera de Git. Antes de ejecutar pruebas comprueba la conexión efectiva, el aislamiento de SQLite y la configuración de caché. [Procedimiento de pruebas](PLAN_PRUEBAS.md#ejecutar-phpunit-en-sqlite-aislado).
 
+### Error 42703 al confirmar un pedido
+
+Si PostgreSQL informa que falta `orders.checkout_token` después de actualizar `main`, comprueba el destino de la conexión y ejecuta `php artisan migrate:status --no-interaction`. En la base local de desarrollo se encontraron pendientes las migraciones de `users.is_admin` y `orders.checkout_token`. Se aplicaron con `php artisan migrate --no-interaction`. Se verificaron ambas columnas, el índice único sobre `(user_id, checkout_token)` y los conteos previos de los registros.
+
+La comprobación dirigida `php tests/run-postgres-tests.php tests/Feature --filter OrderControllerTest` pasó con 7 pruebas y 137 aserciones. El runner eliminó su esquema temporal.
+
+[Incidencia reportada por JLCA en la prueba de confirmación](Ecomerce/06-Errores/Incidencias-KICF.md#t07--error-500-al-confirmar-un-pedido).
+
 ## Esquema y datos
 
-Las migraciones Laravel son la fuente de evolución del esquema. `migrate:status` reportó las cuatro en el lote 1:
+Las migraciones Laravel son la fuente de evolución del esquema. En la línea base del 22/11/2026, `migrate:status` reportó cuatro migraciones en el lote 1:
 
 - `0001_01_01_000000_create_users_table`
 - `0001_01_01_000001_create_cache_table`
 - `0001_01_01_000002_create_jobs_table`
 - `2026_11_21_000001_create_catalog_and_orders_tables`
+
+Desde T04/P13 y T07/P11–P12, `main` incluye seis migraciones. En la base local, `2026_12_05_230618_add_is_admin_to_users_table` y `2026_12_05_235411_add_checkout_token_to_orders_table` se aplicaron en el lote 2 el 06/12/2026. Después de actualizar `main`, ejecuta `php artisan migrate:status --no-interaction` y aplica las pendientes antes de servir la aplicación. Una base sin `checkout_token` produce el [error 42703 al confirmar un pedido](#error-42703-al-confirmar-un-pedido).
 
 Las 13 tablas públicas se agrupan por función:
 
@@ -71,3 +81,9 @@ La migración `2026_12_05_230618_add_is_admin_to_users_table.php` agrega `users.
 El retiro usa `products.deleted_at` y mantiene la clave foránea de `order_items.product_id`, el SKU original y la copia de nombre, cantidad y precio del pedido. El SKU de un producto retirado sigue reservado. El registro nuevo usa el marcador del catálogo mientras se prepara una imagen acreditada.
 
 La instantánea SQL de línea base conserva su fecha histórica. La nueva columna y el retiro se probaron en bases aisladas. [Resultados T04/P13](PR-15-MR-4/RESULTADOS_PRUEBAS.md).
+
+## Incremento T07/P11–P12 · Confirmación idempotente
+
+La migración `2026_12_05_235411_add_checkout_token_to_orders_table.php` agrega `orders.checkout_token`, un UUID opcional, y el índice único `orders_user_id_checkout_token_unique` sobre `(user_id, checkout_token)`. Los pedidos anteriores quedan con el token en `NULL`. Al confirmar, el servicio del carrito guarda el token del resumen. Un reenvío con el mismo token devuelve el pedido existente y no descuenta inventario de nuevo. La reversión elimina el índice y la columna.
+
+La instantánea SQL de línea base conserva su fecha histórica y no incluye esta columna. La reversión y la reaplicación en PostgreSQL, junto con la concurrencia por la última unidad, constan en los [resultados de T07](PR-16-MR-5/RESULTADOS_PRUEBAS.md) y en la [verificación integral](VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).
