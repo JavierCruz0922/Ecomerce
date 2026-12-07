@@ -1,0 +1,7 @@
+T07-42703-20261206 · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5)
+Comprobación de enlaces relativos y anclas (algoritmo de anclas de GitHub) en los documentos modificados. Excluye bloques de código.
+$ python links.py <raíz> docs/Ecomerce/06-Errores/Incidencias-KICF.md docs/BASE_DATOS_POSTGRESQL.md docs/PR-19-MR-8/CONFIRMACION_PRUEBAS.md docs/PR-19-MR-8/RESULTADOS_PRUEBAS.md docs/PR-19-MR-8/NOTAS_REVISION.md docs/PR-19-MR-8/evidencias/INDICE.md
+enlaces relativos correctos: 36 · rotos: 0 · externos (no comprobados aquí): 10
+Salida 0
+
+Enlaces externos: T07 (work item 7) responde 200 sin sesión. El PR #19 y el MR !8 existen (consultados por API) y requieren sesión iniciada, porque el repositorio de GitHub es privado.

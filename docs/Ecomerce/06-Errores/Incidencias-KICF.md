@@ -43,7 +43,7 @@ La ejecución dirigida de `OrderControllerTest` en un esquema temporal de Postgr
 - **Corrección.** Tras `php artisan migrate`, el mismo carrito se confirmó con 302 a `/pedidos/1`: un PAP001 por 1.500 COP y tres PAP002 por 1.200 COP, total 5.100 COP. El stock bajó de 50 a 49 y de 60 a 57. No hubo errores nuevos en el registro. El esquema temporal se eliminó.
 - **Regresión PostgreSQL.** El comando dirigido documentado volvió a pasar con 7 pruebas y 137 aserciones, y la suite completa con 25 pruebas y 792 aserciones.
 
-No se requiere cambio de código: el fallo provenía de una base local sin migrar. JLCA debe registrar la confirmación manual en `localhost:8000`, porque la base local aún no tiene pedidos.
+No se requiere cambio de código: el fallo provenía de una base local sin migrar. JLCA debe registrar la confirmación manual en `localhost:8000`, porque la base local aún no tiene pedidos. [Evidencias del PR #19 y el MR !8](../../PR-19-MR-8/RESULTADOS_PRUEBAS.md).
 
 ## Registro de usuario sin tabla `users` en SQLite en memoria
 

@@ -1,0 +1,24 @@
+T07-42703-20261206 · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5)
+Base main 1d303eedb932803dff173508cda7d8340c7bd079 · commit documental 918451d más este commit de evidencias (índice de Git).
+Los espacios finales de las salidas capturadas se normalizaron para que pase git diff --check; el contenido no cambia.
+
+$ git diff --cached --stat 1d303ee
+ docs/BASE_DATOS_POSTGRESQL.md                      | 18 +++++-
+ docs/Ecomerce/06-Errores/Incidencias-KICF.md       | 45 +++++++++++++++
+ docs/PR-19-MR-8/CONFIRMACION_PRUEBAS.md            | 46 ++++++++++++++++
+ docs/PR-19-MR-8/NOTAS_REVISION.md                  | 18 ++++++
+ docs/PR-19-MR-8/RESULTADOS_PRUEBAS.md              | 31 +++++++++++
+ docs/PR-19-MR-8/evidencias/E01-git-diff.txt        |  0
+ .../evidencias/E02-reproduccion-42703.txt          | 32 +++++++++++
+ docs/PR-19-MR-8/evidencias/E03-postgresql.txt      | 11 ++++
+ .../evidencias/E04-base-local-solo-lectura.txt     | 17 ++++++
+ docs/PR-19-MR-8/evidencias/E05-enlaces.txt         |  7 +++
+ docs/PR-19-MR-8/evidencias/INDICE.md               | 11 ++++
+ .../evidencias/scripts/reproducir-42703.sh         | 64 ++++++++++++++++++++++
+ 12 files changed, 299 insertions(+), 1 deletion(-)
+
+$ archivos fuera de docs/
+(ninguno: no cambia código, configuración, dependencias ni pruebas)
+
+$ git diff --cached --check 1d303ee
+Salida 0

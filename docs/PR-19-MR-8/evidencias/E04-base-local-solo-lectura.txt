@@ -1,0 +1,17 @@
+T07-42703-20261206 · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5)
+Base local de desarrollo kicf_development, esquema public, consultada en solo lectura. No se ejecutaron migraciones ni escrituras.
+
+$ php artisan migrate:status --no-interaction
+ 0001_01_01_000000_create_users_table .................. [1] Ran
+ 0001_01_01_000001_create_cache_table .................. [1] Ran
+ 0001_01_01_000002_create_jobs_table ................... [1] Ran
+ 2026_11_21_000001_create_catalog_and_orders_tables .... [1] Ran
+ 2026_12_05_230618_add_is_admin_to_users_table ......... [2] Ran
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. [2] Ran
+
+$ php artisan tinker (consulta de esquema y conteos)
+{"driver":"pgsql","db":"kicf_development","schema":"public","orders.checkout_token":true,"users.is_admin":true,
+ "indices_orders":["orders_pkey","orders_user_id_index","orders_user_id_checkout_token_unique"],
+ "conteos":{"users":1,"products":20,"orders":0,"order_items":0}}
+
+Conclusión: la corrección de JLCA (lote 2) está aplicada. La base local todavía no tiene pedidos, así que falta registrar la confirmación manual en localhost:8000.
