@@ -1,0 +1,32 @@
+T07-42703-20261206 · Claude, agente de validación técnica (IA) · 06/12/2026, Bogotá (UTC-5)
+Código probado: main 1d303eedb932803dff173508cda7d8340c7bd079. La rama solo cambia documentación (ver E01), por lo que el código es idéntico.
+Copia limpia con git archive y composer install, salida 0. El .env local apunta a kicf_development; se copió temporalmente y se eliminó al terminar.
+Script: evidencias/scripts/reproducir-42703.sh. Datos sintéticos: incidencia.42703@example.test y catálogo KICF.
+
+# Reproducción T07 · 42703 · 2026-12-06T20:59:43-05:00 · SHA 1d303eedb932803dff173508cda7d8340c7bd079
+Esquema temporal: ecomerce_conc_e3887f772d5a
+Revertida para simular la base desactualizada: 2026_12_05_235411_add_checkout_token_to_orders_table
+ 2026_12_05_230618_add_is_admin_to_users_table .. [1] Ran
+ 2026_12_05_235411_add_checkout_token_to_orders_table .. Pending
+Columna orders.checkout_token: false
+Login usuario sintético -> 302 http://127.0.0.1:8772/
+
+## 1. Base sin la migración checkout_token (estado de la incidencia)
+GET /pedido -> 200  | resumen: Total del pedido $ 5.100 COP
+POST /pedido -> 500
+Registro: SQLSTATE[42703]: Undefined column: 7 ERROR:  no existe la columna «checkout_token» en la relación «orders»
+Pedidos: 0 · stock PAP001/PAP002: [50,60]
+
+## 2. Corrección: php artisan migrate
+Aplicada: 2026_12_05_235411_add_checkout_token_to_orders_table
+Columna orders.checkout_token: true · índices: ["orders_pkey","orders_user_id_index","orders_user_id_checkout_token_unique"]
+Se reintenta con el mismo carrito, que se conservó tras el error 500.
+GET /pedido -> 200  | resumen: Total del pedido $ 5.100 COP
+POST /pedido -> 302 http://127.0.0.1:8772/pedidos/1
+GET /pedidos/1 -> 200  | Total $ 5.100 COP
+Pedidos: 1 · líneas: [{"product_sku":"PAP001","quantity":1,"unit_price_cop":1500},{"product_sku":"PAP002","quantity":3,"unit_price_cop":1200}] · stock PAP001/PAP002: [49,57]
+Entradas SQLSTATE en el registro: 3 tras el paso 1, todas 42703; nuevas tras la corrección: 0
+Esquema temporal ecomerce_conc_e3887f772d5a eliminado.
+
+Registro de Laravel: el script solo lee las líneas añadidas durante la ejecución, sin vaciar el archivo.
+Puerto 8772 libre al terminar.
