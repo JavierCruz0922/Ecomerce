@@ -23,9 +23,9 @@ El checkout guarda `orders.checkout_token` para que un reintento no duplique el 
 | PostgreSQL completo | `php tests/run-postgres-tests.php` | Sin fallos | 25 pruebas y 792 aserciones, salida 0 | [E03](evidencias/E03-postgresql.txt) |
 | Base local | `migrate:status` y consulta de esquema en solo lectura | Seis migraciones, columna e índice presentes | Conforme. Lote 2 aplicado. 0 pedidos | [E04](evidencias/E04-base-local-solo-lectura.txt) |
 | Enlaces y anclas | Comprobación de enlaces relativos y anclas en los documentos modificados | Todos los destinos existen | Ver E05 | [E05](evidencias/E05-enlaces.txt) |
+| Confirmación manual (JLCA) | Compra en `localhost:8000` y consultas en pgAdmin | Pedido de 5.100 COP sin error 500, token guardado y stock descontado | Pedido #1 de 5.100 COP y pedido #2 de 3.600 COP. Stock PAP001 de 50 a 49 y PAP002 de 60 a 54. Sin 42703 nuevos | [E06](evidencias/E06-jlca-pedido-1.png), [E07](evidencias/E07-jlca-pgadmin-orders.png), [E08](evidencias/E08-jlca-confirmacion-manual.txt) |
 | CI | GitHub Actions y GitLab CI sobre el SHA final | Correctas | Se registra en las solicitudes | — |
 
 ## Pendiente
 
-- Confirmación manual de JLCA en `localhost:8000`: la base local todavía no tiene pedidos ([guía](CONFIRMACION_PRUEBAS.md#3-confirmación-manual-en-la-base-local-jlca)).
 - Inspección del Inspector 1.
