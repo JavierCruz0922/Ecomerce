@@ -2,6 +2,8 @@
 
 ## Estado vigente · 06/12/2026
 
+**Responsabilidad vigente.** Javier Leonardo Cruz Aguilar (JLCA, `@javiercruz0922`) tiene asignadas T01–T15. La revisión independiente corresponde a `@barbosajc205` en GitLab y `@Juanito205` en GitHub. El [tablero de GitLab](https://gitlab.com/javiercruz0922/ecomerce/-/issues) es la fuente para asignaciones y estados. El [CSV](Seguimiento_Tareas_TSP_ampliado.csv) refleja ese registro. Las horas ejecutadas y las aprobaciones conservan su trazabilidad histórica.
+
 La verificación integral de `d64654d` acredita 93 pruebas en SQLite, 25 en PostgreSQL, 52 controles HTTP y cinco escenarios de concurrencia. Pasaron los pipelines de GitLab y GitHub. El responsable confirmó la revisión y aprobación humana de las fusiones. [Informe y evidencias](VERIFICACION-INTEGRAL-20261206/INFORME_VERIFICACION_INTEGRAL.md).
 
 | Tarea | Estado vigente | Resultado u observación |
