@@ -6,6 +6,7 @@
 >
     <testsuites>
         <testsuite name="PostgreSQL">
+            <file>tests/Feature/AdminProductControllerTest.php</file>
             <file>tests/Feature/CustomUserTest.php</file>
             <file>tests/Feature/StoreAuthenticationTest.php</file>
             <file>tests/Feature/StoreNavigationTest.php</file>

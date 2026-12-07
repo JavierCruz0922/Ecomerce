@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminProductController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CartController;
 use App\Http\Controllers\OrderController;
@@ -25,6 +26,13 @@ Route::view('/creditos-imagenes', 'catalog.image-credits')->name('images.credits
 Route::get('/catalogo/{product:sku}', function (Product $product) {
     return view('catalog.show', ['product' => $product->loadMissing('category')]);
 })->name('catalog.show');
+
+Route::prefix('administracion')->name('admin.')->middleware(['auth', 'can:manage-products'])->group(function () {
+    Route::resource('productos', AdminProductController::class)
+        ->only(['index', 'store', 'destroy'])
+        ->parameters(['productos' => 'product'])
+        ->names('products');
+});
 
 Route::get('/carrito', [CartController::class, 'index'])->block()->name('cart.index');
 Route::post('/carrito', [CartController::class, 'store'])->block()->name('cart.store');

@@ -1,0 +1,24 @@
+php vendor/bin/pint --dirty --format agent
+{"tool":"pint","result":"passed"}
+Código de salida: 0
+
+npm.cmd run build
+vite v8.3.6 building client environment for production...
+[plugin laravel:fonts] Optimized font fallbacks require the optional "fontaine" package.
+✓ 3 modules transformed.
+✓ built in 415ms
+Código de salida: 0
+
+php artisan route:list --path=administracion -v --no-interaction
+GET|HEAD administracion/productos .. admin.products.index
+POST administracion/productos .. admin.products.store
+DELETE administracion/productos/{product} .. admin.products.destroy
+Las tres rutas aplican web, Authenticate y Authorize:manage-products.
+Código de salida: 0
+
+git diff --check BASE...HEAD (ambas ramas)
+Código de salida: 0
+
+composer validate --no-check-publish
+./composer.json is valid
+Código de salida: 0

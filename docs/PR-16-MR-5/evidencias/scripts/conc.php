@@ -64,11 +64,11 @@ if ($mode === 'buy') {
     try {
         $order = $cart->checkout((int) $userId, $token);
         $ms = round((microtime(true) - $t0) * 1000);
-        echo "pid=".getmypid()." OK order_id={$order->id} recien_creado=".($order->wasRecentlyCreated ? 'si' : 'no')." ms={$ms}\n";
+        echo 'pid='.getmypid()." OK order_id={$order->id} recien_creado=".($order->wasRecentlyCreated ? 'si' : 'no')." ms={$ms}\n";
     } catch (Throwable $e) {
         $ms = round((microtime(true) - $t0) * 1000);
         $msg = method_exists($e, 'errors') ? json_encode($e->errors(), JSON_UNESCAPED_UNICODE) : $e->getMessage();
-        echo "pid=".getmypid()." RECHAZO ".class_basename($e)." {$msg} ms={$ms}\n";
+        echo 'pid='.getmypid().' RECHAZO '.class_basename($e)." {$msg} ms={$ms}\n";
     }
     exit(0);
 }

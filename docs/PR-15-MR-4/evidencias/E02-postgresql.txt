@@ -1,0 +1,4 @@
+php tests/run-postgres-tests.php
+{"tool":"phpunit","result":"passed","tests":23,"passed":23,"assertions":766,"duration_ms":17060}
+Removed temporary PostgreSQL schema ecomerce_test_9d552cbc0a48.
+Código de salida: 0

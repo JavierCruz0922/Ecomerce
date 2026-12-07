@@ -1,0 +1,31 @@
+T04-P13-20261206 · Codex · 06/12/2026, Bogotá
+Extracto de las comprobaciones locales. El informe registra los comandos y los resultados esperados.
+
+$ git rev-list --left-right --count origin/main...gitlab/main
+0	0
+origin/main y gitlab/main: c438520f751d36e5640e84a3763783ff1cf3a05d
+
+$ Bloque PowerShell de SQLite aislado de docs/PLAN_PRUEBAS.md
+APROBADO: PDO SQLite :memory:, PRAGMA database_list sin archivo y foreign_keys=1; cache de Laravel y vistas aisladas.
+{"tool":"phpunit","result":"passed","tests":93,"passed":93,"assertions":2230,"duration_ms":13452}
+PHPUnit exit=0
+La prueba de reversión de pedidos registró el fallo simulado de persistencia previsto por el caso.
+
+$ php tests/run-postgres-tests.php
+{"tool":"phpunit","result":"passed","tests":25,"passed":25,"assertions":792,"duration_ms":8806}
+Removed temporary PostgreSQL schema ecomerce_test_714d8e037b0f.
+Salida 0.
+
+$ php artisan route:list --path=administracion -v --no-interaction
+Showing [3] routes. Authenticate y Authorize:manage-products.
+$ php artisan route:list --path=carrito -v --no-interaction
+Showing [4] routes. Middleware web.
+$ php artisan route:list --path=pedido -v --no-interaction
+Showing [3] routes. Authenticate.
+
+$ php vendor/bin/pint --test routes/web.php
+{"tool":"pint","result":"passed"}
+$ npm.cmd run build
+vite v8.3.6. Compilación exitosa. Aviso de fontaine opcional.
+$ git diff --cached --check gitlab/main
+Salida 0 en ambas ramas locales.

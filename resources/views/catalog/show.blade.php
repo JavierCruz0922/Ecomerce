@@ -10,7 +10,7 @@
             <p class="text-sm font-semibold text-muted-ink">{{ $product->category->name }} <span aria-hidden="true">·</span> {{ $product->sku }}</p>
             <h1 class="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl">{{ $product->name }}</h1>
             <div class="mt-5 flex flex-wrap items-center gap-4">
-                <p class="text-2xl font-semibold tabular-nums">$ {{ number_format($product->price_cop, 0, ',', '.') }} <span class="text-sm">COP</span></p>
+                <p class="text-2xl font-semibold tabular-nums">$ <x-cop-amount :amount="$product->price_cop" /> <span class="text-sm">COP</span></p>
                 <x-product-stock :stock="$product->stock" />
             </div>
 

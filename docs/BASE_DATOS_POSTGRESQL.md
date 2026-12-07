@@ -62,3 +62,12 @@ Como política recomendada para desarrollo, guarda un respaldo antes de cambios 
 Ante un fallo, identifica el incidente y el último respaldo válido. Verifica su huella y listado. Usa una base destino independiente, vacía y autorizada para ensayar `pg_restore --exit-on-error --single-transaction --dbname <base-independiente> <respaldo>`. Tras la carga, compara migraciones, tablas, SKU, categorías y stock con el respaldo. Cualquier cambio de conexión o recuperación sobre un entorno existente requiere un plan aprobado. Conserva la evidencia y los respaldos durante la investigación. [Documentación de pg_restore](https://www.postgresql.org/docs/18/app-pgrestore.html).
 
 La cobertura de pedidos transaccionales, bloqueos de inventario, actualización simultánea, prevención de sobreventa y rollback permanece abierta en **T13/P15 académica**, identificada como **T15** en el plan técnico. [Seguimiento operativo](ESTADO_IMPLEMENTACION.md).
+
+
+## Incremento T04/P13 · Rol de administrador y retiro de productos
+
+La migración `2026_12_05_230618_add_is_admin_to_users_table.php` agrega `users.is_admin`, booleano con valor predeterminado falso para cuentas actuales y nuevas. El registro público conserva sus campos permitidos (nombre, correo y contraseña). La asignación del rol corresponde al operador autorizado del entorno. Una reversión de esta migración elimina la columna y sus asignaciones.
+
+El retiro usa `products.deleted_at` y mantiene la clave foránea de `order_items.product_id`, el SKU original y la copia de nombre, cantidad y precio del pedido. El SKU de un producto retirado sigue reservado. El registro nuevo usa el marcador del catálogo mientras se prepara una imagen acreditada.
+
+La instantánea SQL de línea base conserva su fecha histórica. La nueva columna y el retiro se probaron en bases aisladas. [Resultados T04/P13](PR-15-MR-4/RESULTADOS_PRUEBAS.md).

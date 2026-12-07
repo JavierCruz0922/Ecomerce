@@ -8,6 +8,9 @@
         $links['login'] = 'Iniciar sesión';
         $links['register'] = 'Crear cuenta';
     }
+    if (auth()->user()?->can('manage-products')) {
+        $links['admin.products.index'] = 'Administración';
+    }
 @endphp
 
 <header class="border-b border-paper-line bg-paper">
